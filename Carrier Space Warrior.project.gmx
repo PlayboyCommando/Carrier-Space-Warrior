@@ -4,13 +4,195 @@
     <Config>Configs\Default</Config>
   </Configs>
   <NewExtensions/>
-  <sounds name="sound"/>
-  <sprites name="sprites"/>
-  <backgrounds name="background"/>
+  <sounds name="sound">
+    <sounds name="Sound_Effects">
+      <sound>sound\snd_alert_alarm</sound>
+      <sound>sound\snd_big_explosion_1</sound>
+      <sound>sound\snd_big_explosion_2</sound>
+      <sound>sound\snd_big_explosion_3</sound>
+      <sound>sound\snd_big_shot</sound>
+      <sound>sound\snd_bomb_dropping</sound>
+      <sound>sound\snd_bomb_get</sound>
+      <sound>sound\snd_medium_bullet_shot</sound>
+      <sound>sound\snd_cancel</sound>
+      <sound>sound\snd_charging_laser</sound>
+      <sound>sound\snd_coin</sound>
+      <sound>sound\snd_count</sound>
+      <sound>sound\snd_elevator</sound>
+      <sound>sound\snd_elevator_end</sound>
+      <sound>sound\snd_enter</sound>
+      <sound>sound\snd_start</sound>
+      <sound>sound\snd_missile_explosion</sound>
+      <sound>sound\snd_extra_life</sound>
+      <sound>sound\snd_firing_laser</sound>
+      <sound>sound\snd_hit</sound>
+      <sound>sound\snd_huge_explosion</sound>
+      <sound>sound\snd_laser</sound>
+      <sound>sound\snd_wave_laser</sound>
+      <sound>sound\snd_laser_shot</sound>
+      <sound>sound\snd_launch</sound>
+      <sound>sound\snd_medal_get</sound>
+      <sound>sound\snd_missile</sound>
+      <sound>sound\snd_missile_burst</sound>
+      <sound>sound\snd_napalm_missile</sound>
+      <sound>sound\snd_player_explosion</sound>
+      <sound>sound\snd_player_hit</sound>
+      <sound>sound\snd_player_shot</sound>
+      <sound>sound\snd_powerup</sound>
+      <sound>sound\snd_total_score</sound>
+      <sound>sound\snd_select</sound>
+      <sound>sound\snd_shield_get</sound>
+      <sound>sound\snd_small_explosion_1</sound>
+      <sound>sound\snd_small_explosion_2</sound>
+      <sound>sound\snd_small_shot</sound>
+      <sound>sound\snd_sonic_boom</sound>
+      <sound>sound\snd_space_ambience</sound>
+      <sound>sound\snd_jet_flyby</sound>
+      <sound>sound\snd_thermonuclear_bomb</sound>
+      <sound>sound\snd_warning</sound>
+    </sounds>
+    <sounds name="Music">
+      <sound>sound\music_boss</sound>
+      <sound>sound\music_credits</sound>
+      <sound>sound\music_ending</sound>
+      <sound>sound\music_extra_stage</sound>
+      <sound>sound\music_game_over</sound>
+      <sound>sound\music_intro</sound>
+      <sound>sound\music_menu</sound>
+      <sound>sound\music_ranking</sound>
+      <sound>sound\music_stage_1</sound>
+      <sound>sound\music_stage_2</sound>
+      <sound>sound\music_stage_3</sound>
+      <sound>sound\music_stage_4</sound>
+      <sound>sound\music_stage_5</sound>
+      <sound>sound\music_stage_6</sound>
+      <sound>sound\music_stage_7</sound>
+      <sound>sound\music_stage_8</sound>
+      <sound>sound\music_stage_9</sound>
+      <sound>sound\music_stage_10</sound>
+      <sound>sound\music_stage_clear</sound>
+      <sound>sound\music_title</sound>
+      <sound>sound\music_final_boss</sound>
+    </sounds>
+    <sounds name="Voices">
+      <sound>sound\voice_announcer_burst_missiles</sound>
+      <sound>sound\voice_announcer_congratulations</sound>
+      <sound>sound\voice_announcer_excellent</sound>
+      <sound>sound\voice_announcer_extra_life</sound>
+      <sound>sound\voice_announcer_full_power</sound>
+      <sound>sound\voice_announcer_game_over</sound>
+      <sound>sound\voice_announcer_homing_missiles</sound>
+      <sound>sound\voice_announcer_laser</sound>
+      <sound>sound\voice_announcer_max_recovery</sound>
+      <sound>sound\voice_announcer_missiles</sound>
+      <sound>sound\voice_announcer_napalm_missiles</sound>
+      <sound>sound\voice_announcer_okay</sound>
+      <sound>sound\voice_announcer_please_continue</sound>
+      <sound>sound\voice_announcer_powerup</sound>
+      <sound>sound\voice_announcer_recovery</sound>
+      <sound>sound\voice_announcer_spreadshot</sound>
+      <sound>sound\voice_announcer_stage_clear</sound>
+      <sound>sound\voice_announcer_super_recovery</sound>
+      <sound>sound\voice_announcer_thermonuclear_bomb</sound>
+      <sound>sound\voice_announcer_vulcan_cannon</sound>
+      <sound>sound\voice_announcer_warning_enemy_approaching</sound>
+      <sound>sound\voice_announcer_wave_laser</sound>
+    </sounds>
+  </sounds>
+  <sprites name="sprites">
+    <sprites name="Misc">
+      <sprite>sprites\spr_logo</sprite>
+      <sprite>sprites\spr_joystick</sprite>
+    </sprites>
+    <sprites name="Players">
+      <sprite>sprites\spr_player_1_fighter</sprite>
+      <sprite>sprites\spr_player_2_fighter</sprite>
+    </sprites>
+    <sprites name="Items">
+      <sprite>sprites\spr_silver_coin</sprite>
+      <sprite>sprites\spr_gold_coin</sprite>
+      <sprite>sprites\spr_golden_star</sprite>
+    </sprites>
+    <sprites name="Powerups">
+      <sprite>sprites\spr_powerup</sprite>
+      <sprite>sprites\spr_powerup_full</sprite>
+      <sprite>sprites\spr_powerup_weapon_vulcan_cannon</sprite>
+      <sprite>sprites\spr_powerup_weapon_laser</sprite>
+      <sprite>sprites\spr_powerup_weapon_spreadshot</sprite>
+      <sprite>sprites\spr_powerup_weapon_wave_laser</sprite>
+      <sprite>sprites\spr_powerup_subweapon_missiles</sprite>
+      <sprite>sprites\spr_powerup_subweapon_napalm_missile</sprite>
+      <sprite>sprites\spr_powerup_subweapon_burst_missiles</sprite>
+      <sprite>sprites\spr_powerup_subweapon_homing_missiles</sprite>
+      <sprite>sprites\spr_thermonuclear_bomb</sprite>
+      <sprite>sprites\spr_recovery</sprite>
+      <sprite>sprites\spr_super_recovery</sprite>
+      <sprite>sprites\spr_max_recovery</sprite>
+      <sprite>sprites\spr_extra_life</sprite>
+    </sprites>
+    <sprites name="Projectiles">
+      <sprite>sprites\spr_player_1_bullet</sprite>
+      <sprite>sprites\spr_player_1_laser</sprite>
+      <sprite>sprites\spr_player_1_wave_laser</sprite>
+      <sprite>sprites\spr_player_2_bullet</sprite>
+      <sprite>sprites\spr_player_2_laser</sprite>
+      <sprite>sprites\spr_player_2_wave_laser</sprite>
+      <sprite>sprites\spr_missile</sprite>
+      <sprite>sprites\spr_napalm_missile</sprite>
+      <sprite>sprites\spr_burst_missile</sprite>
+      <sprite>sprites\spr_homing_missile</sprite>
+      <sprite>sprites\spr_enemy_bullet_small</sprite>
+      <sprite>sprites\spr_enemy_bullet_medium</sprite>
+      <sprite>sprites\spr_enemy_fireball</sprite>
+      <sprite>sprites\spr_enemy_bullet_big</sprite>
+      <sprite>sprites\spr_enemy_bullet_flak</sprite>
+      <sprite>sprites\spr_enemy_laser</sprite>
+    </sprites>
+    <sprites name="Explosions">
+      <sprite>sprites\spr_ricochet</sprite>
+      <sprite>sprites\spr_small_explosion</sprite>
+      <sprite>sprites\spr_medium_explosion</sprite>
+      <sprite>sprites\spr_big_explosion</sprite>
+      <sprite>sprites\spr_large_explosion</sprite>
+      <sprite>sprites\spr_very_large_explosion</sprite>
+      <sprite>sprites\spr_missile_explosion</sprite>
+      <sprite>sprites\spr_napalm_missile_explosion</sprite>
+      <sprite>sprites\spr_burst_missile_explosion</sprite>
+    </sprites>
+  </sprites>
+  <backgrounds name="background">
+    <backgrounds name="Backgrounds">
+      <background>background\back_outer_space</background>
+      <background>background\back_outer_space_2</background>
+      <background>background\back_stage_1</background>
+      <background>background\back_stage_2</background>
+      <background>background\back_stage_3</background>
+      <background>background\back_stage_4</background>
+      <background>background\back_stage_4_background_alt</background>
+      <background>background\back_stage_4_background_alt_faded</background>
+      <background>background\back_stage_6</background>
+      <background>background\back_stage_7</background>
+      <background>background\back_stage_8</background>
+      <background>background\back_stage_9</background>
+      <background>background\back_ugp_background</background>
+      <background>background\back_256x224_grid_test</background>
+      <background>background\back_512x448_grid_test</background>
+      <background>background\back_color_test</background>
+    </backgrounds>
+    <backgrounds name="Tilesets">
+      <background>background\back_tileset_1</background>
+    </backgrounds>
+  </backgrounds>
   <paths name="paths"/>
   <help>
     <rtf>help.rtf</rtf>
   </help>
+  <audiogroups name="audiogroups">
+    <audiogroup name="audiogroup_default"/>
+    <audiogroup name="Sound_Effects"/>
+    <audiogroup name="Music"/>
+    <audiogroup name="Voices"/>
+  </audiogroups>
   <TutorialState>
     <IsTutorial>0</IsTutorial>
     <TutorialName></TutorialName>
