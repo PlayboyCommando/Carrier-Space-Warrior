@@ -1,0 +1,62 @@
+Carrier Space Warrior Music, supplied by OpenGameArt.org (https://opengameart.org/) and itch.io (https://itch.io/)
+Musical pieces belong to Oblidivm and doranarasi.
+
+Title Screen Music: "SkyFire" by Oblidivm
+From OpenGameArt.org: https://opengameart.org/content/space-shooter-music
+
+Demo Music: "Declining Region" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Menu Screen Music: "Brave Pilots" by Oblidivm
+From OpenGameArt.org: https://opengameart.org/content/space-shooter-music
+
+Stage 1 Music: "A ray of hope" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Stage 2 Music: "Resurgence of the guardian" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Stage 3 Music: "Firestorm" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Stage 4 Music: "Attack on devastated area" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Stage 5 Music: "Desired Strike" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Stage 6 Music: "Into the destructed base" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Stage 7 Music: "Flying to the Blue Refelection" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Stage 8 Music: "Neonlight" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Stage 9 Music: "Eclipse" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Stage 10 Music: "Terminus" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Extra Stage Music: "Final Strike" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Intermission Music: "Electrolyzed" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Ending Music: "End Code" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Credits Music: "Demised" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
+
+Stage Completion Music: "Victory Tune" by Oblidivm
+From OpenGameArt.org: https://opengameart.org/content/space-shooter-music
+
+Game Over Music: "Defeated" by Oblidivm
+From OpenGameArt.org: https://opengameart.org/content/space-shooter-music
+
+High Score Music: "Connectivity established" by doranarasi
+From itch.io: https://doranarasi.itch.io/shmup-bgm-pack
