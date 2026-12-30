@@ -1,0 +1,727 @@
+{\rtf1\ansi\ansicpg1252\deff0\deflang1033{\fonttbl{\f0\fnil MS Sans Serif;}}
+\viewkind4\uc1\pard\b\f0\fs24 Information about object: obj_multiplayer_create_game_menu_controller
+\par \b0\fs16 
+\par Sprite: <no sprite>
+\par Solid: false
+\par Visible: true
+\par Depth: -100
+\par Persistent: false
+\par Parent: <no parent>
+\par Mask: <same as sprite>
+\par 
+\par \b Create Event:
+\par \b0 set variable press_start to 0
+\par execute code:
+\par 
+\par //Variables for the solo mode menu
+\par arcade = ""
+\par score_attack_mode = ""
+\par boss_rush_play = ""
+\par score_battle_mode = ""
+\par back = ""
+\par 
+\par boss_rush_lock = ""
+\par 
+\par arcade_select = ""
+\par score_attack_mode_select = ""
+\par boss_rush_play_select = ""
+\par score_battle_mode_select = ""
+\par back_select = ""
+\par 
+\par stage_select_control = ""
+\par stage_select_check = ""
+\par 
+\par stage_unlock_check = ""
+\par 
+\par up = 0
+\par down = 0
+\par left = 0
+\par right = 0
+\par input_cursor_change = 0
+\par 
+\par global.count = 0
+\par global.select = 0
+\par global.enter = 0
+\par 
+\par stop sound music_stage_1
+\par stop sound music_stage_2
+\par stop sound music_stage_3
+\par stop sound music_stage_4
+\par stop sound music_stage_5
+\par stop sound music_stage_6
+\par stop sound music_stage_7
+\par stop sound music_stage_8
+\par stop sound music_stage_clear
+\par stop sound music_boss
+\par stop sound music_demo
+\par stop sound music_intro
+\par stop sound music_ending
+\par stop sound music_ranking
+\par stop sound music_game_over
+\par set Alarm 0 to 1
+\par 
+\par \b Alarm Event for alarm 0:
+\par \b0 set the score to 0
+\par set the number of lives to global.life
+\par execute code:
+\par 
+\par global.score_p2 = 0
+\par global.life_p2 = global.life
+\par global.cursor_appear = 0
+\par 
+\par 
+\par \b Alarm Event for alarm 1:
+\par \b0 if global.multiplayer_menu is equal to 0
+\par       if global.stage_number_multi is equal to 0
+\par             go to room rm_arcade_mode_start with transition effect <no effect>
+\par if global.multiplayer_menu is equal to 1
+\par       if global.stage_number_score_attack_multi is equal to 1
+\par             go to room rm_test with transition effect <no effect>
+\par if global.co_op_mode is equal to 4
+\par       go to room rm_main_menu with transition effect <no effect>
+\par 
+\par \b Alarm Event for alarm 2:
+\par \b0 set variable press_start to 1
+\par 
+\par \b Alarm Event for alarm 3:
+\par \b0 go to room rm_main_menu with transition effect <no effect>
+\par 
+\par \b End Step Event:
+\par \b0 execute code:
+\par 
+\par if global.multiplayer_menu = 0
+\par \{
+\par     if global.stage_number_multi = 0
+\par     \{
+\par         stage_select_check = "STAGE NUMBER: ALL"
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 0
+\par \{
+\par     if global.stage_number_multi > 0
+\par     \{
+\par         stage_select_check = "STAGE NUMBER: " + string(stage_select_control)
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 2
+\par \{
+\par     if global.stage_number_boss_rush_multi = 0
+\par     \{
+\par         stage_select_check = "STAGE NUMBER: ALL"
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 2
+\par \{
+\par     if global.stage_number_boss_rush_multi > 0
+\par     \{
+\par         stage_select_check = "STAGE NUMBER: " + string(stage_select_control)
+\par     \}
+\par \}
+\par 
+\par if global.multiplayer_menu = 0
+\par \{
+\par     arcade = "ARCADE"
+\par     arcade_select = "-->"
+\par     stage_select_control = global.stage_number_multi
+\par \}
+\par else
+\par \{
+\par     arcade = ""
+\par     arcade_select = ""
+\par \}
+\par if global.multiplayer_menu = 1
+\par \{
+\par     score_attack_mode = "SCORE ATTACK"
+\par     score_attack_mode_select = "-->"
+\par     stage_select_control = global.stage_number_score_attack_multi
+\par     stage_select_check = "STAGE NUMBER: " + string(stage_select_control)
+\par \}
+\par else
+\par \{
+\par     score_attack_mode = ""
+\par     score_attack_mode_select = ""
+\par \}
+\par if global.multiplayer_menu = 2
+\par \{
+\par     boss_rush_play = "BOSS RUSH (COMING SOON)"
+\par     boss_rush_play_select = "-->"
+\par     stage_select_control = global.stage_number_boss_rush_multi
+\par \}
+\par else
+\par \{
+\par     boss_rush_play = ""
+\par     boss_rush_play_select = ""
+\par \}
+\par if global.multiplayer_menu = 3
+\par \{
+\par     score_battle_mode = "SCORE BATTLE (COMING SOON)"
+\par     score_battle_mode_select = "-->"
+\par     stage_select_control = global.stage_number_score_battle_multi
+\par     stage_select_check = "STAGE NUMBER: " + string(stage_select_control)
+\par \}
+\par else
+\par \{
+\par     score_battle_mode = ""
+\par     score_battle_mode_select = ""
+\par \}
+\par if global.multiplayer_menu = 4
+\par \{
+\par     back = "BACK"
+\par     back_select = "-->"
+\par     stage_select_check = ""
+\par \}
+\par else
+\par \{
+\par     back = ""
+\par     back_select = ""
+\par \}
+\par 
+\par if global.unlock = 0
+\par \{
+\par     boss_rush_lock = "BOSS RUSH (COMING SOON)"
+\par \}
+\par else
+\par \{
+\par     boss_rush_lock = ""
+\par \}
+\par 
+\par if global.multiplayer_menu = 0
+\par \{
+\par     if global.stage_unlock > 1
+\par     \{
+\par         stage_unlock_check = "LEFT/RIGHT/A/D/NUM 4/NUM 6 - Select   "
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 1
+\par \{
+\par     if global.stage_unlock > 1
+\par     \{
+\par         stage_unlock_check = "LEFT/RIGHT/A/D/NUM 4/NUM 6 - Select   "
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 2
+\par \{
+\par     if global.stage_unlock > 1
+\par     if global.unlock = 1
+\par     \{
+\par         stage_unlock_check = "LEFT/RIGHT/A/D/NUM 4/NUM 6 - Select   "
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 3
+\par \{
+\par     if global.stage_unlock > 1
+\par     \{
+\par         stage_unlock_check = "LEFT/RIGHT/A/D/NUM 4/NUM 6 - Select   "
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 4
+\par \{
+\par     if global.stage_unlock > 1
+\par     \{
+\par         stage_unlock_check = ""
+\par     \}
+\par \}
+\par 
+\par 
+\par \b Keyboard Event for <Left> Key:
+\par \b0 execute code:
+\par 
+\par if right = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         left = 1
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 0
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_multi += -1
+\par         data_save("stage_number_multi",global.stage_number_multi);
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 1
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_score_attack_multi += -1
+\par         data_save("stage_number_score_attack_multi",global.stage_number_score_attack_multi);
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 2
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     if global.unlock = 1
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_boss_rush_multi += -1
+\par         data_save("stage_number_boss_rush_multi",global.stage_number_boss_rush_multi);
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 3
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_score_battle_multi += -1
+\par         data_save("stage_number_score_battle_multi",global.stage_number_score_battle_multi);
+\par     \}
+\par \}
+\par if left = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_multi += -1
+\par         data_save("stage_number_multi",global.stage_number_multi);
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 0
+\par \{
+\par     if left = 1
+\par     if global.stage_number_multi < 0
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         global.stage_number_multi = global.stage_unlock
+\par         data_save("stage_number_multi",global.stage_number_multi);
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_score_attack_multi += -1
+\par         data_save("stage_number_score_attack_multi",global.stage_number_score_attack_multi);
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 1
+\par \{
+\par     if left = 1
+\par     if global.stage_number_score_attack_multi < 1
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         global.stage_number_score_attack_multi = global.stage_unlock
+\par         data_save("stage_number_score_attack_multi",global.stage_number_score_attack_multi);
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     if global.unlock = 1
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_boss_rush_multi += -1
+\par         data_save("stage_number_boss_rush_multi",global.stage_number_boss_rush_multi);
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 2
+\par \{
+\par     if left = 1
+\par     if global.stage_number_boss_rush_multi < 0
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     if global.unlock = 1
+\par     \{
+\par         global.stage_number_boss_rush_multi = global.stage_unlock
+\par         data_save("stage_number_boss_rush_multi",global.stage_number_boss_rush_multi);
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_score_battle_multi += -1
+\par         data_save("stage_number_score_battle_multi",global.stage_number_score_battle_multi);
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 3
+\par \{
+\par     if left = 1
+\par     if global.stage_number_score_battle_multi < 1
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         global.stage_number_score_battle_multi = global.stage_unlock
+\par         data_save("stage_number_score_battle_multi",global.stage_number_score_battle_multi);
+\par     \}
+\par \}
+\par 
+\par 
+\par \b Keyboard Event for <Up> Key:
+\par \b0 if down is equal to 0
+\par       if press_start is equal to 0
+\par             set variable up to 1
+\par if input_cursor_change is equal to 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.multiplayer_menu relative to -1
+\par if up is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.multiplayer_menu relative to -1
+\par             set variable input_cursor_change to 3
+\par if global.multiplayer_menu is smaller than 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.multiplayer_menu to 4
+\par 
+\par \b Keyboard Event for <Right> Key:
+\par \b0 execute code:
+\par 
+\par if left = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         right = 1
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 0
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_multi += 1
+\par         data_save("stage_number_multi",global.stage_number_multi);
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 1
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_score_attack_multi += 1
+\par         data_save("stage_number_score_attack_multi",global.stage_number_score_attack_multi);
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 2
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     if global.unlock = 1
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_boss_rush_multi += 1
+\par         data_save("stage_number_boss_rush_multi",global.stage_number_boss_rush_multi);
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 3
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_score_battle += 1
+\par         data_save("stage_number_score_battle",global.stage_number_score_battle);
+\par     \}
+\par \}
+\par if right = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_multi += 1
+\par         data_save("stage_number_multi",global.stage_number_multi);
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 0
+\par \{
+\par     if right = 1
+\par     if global.stage_number_multi > global.stage_unlock
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         global.stage_number_multi = 0
+\par         data_save("stage_number_multi",global.stage_number_multi);
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_score_attack_multi += 1
+\par         data_save("stage_number_score_attack_multi",global.stage_number_score_attack_multi);
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 1
+\par \{
+\par     if right = 1
+\par     if global.stage_number_score_attack_multi > global.stage_unlock
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         global.stage_number_score_attack_multi = 1
+\par         data_save("stage_number_score_attack_multi",global.stage_number_score_attack_multi);
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     if global.unlock = 1
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_boss_rush_multi += 1
+\par         data_save("stage_number_boss_rush_multi",global.stage_number_boss_rush_multi);
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 2
+\par \{
+\par     if right = 1
+\par     if global.stage_number_boss_rush_multi > global.stage_unlock
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     if global.unlock = 1
+\par     \{
+\par         global.stage_number_boss_rush_multi = 0
+\par         data_save("stage_number_boss_rush_multi",global.stage_number_boss_rush_multi);
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.stage_number_score_battle_multi += 1
+\par         data_save("stage_number_score_battle_multi",global.stage_number_score_battle_multi);
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.multiplayer_menu = 3
+\par \{
+\par     if right = 1
+\par     if global.stage_number_score_battle_multi > global.stage_unlock
+\par     if global.stage_unlock > 1
+\par     if press_start = 0
+\par     \{
+\par         global.stage_number_score_battle_multi = 1
+\par         data_save("stage_number_score_battle_multi",global.stage_number_score_battle_multi);
+\par     \}
+\par \}
+\par 
+\par 
+\par \b Keyboard Event for <Down> Key:
+\par \b0 if up is equal to 0
+\par       if press_start is equal to 0
+\par             set variable down to 1
+\par if input_cursor_change is equal to 0
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.multiplayer_menu relative to 1
+\par if down is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.multiplayer_menu relative to 1
+\par             set variable input_cursor_change to 3
+\par if global.multiplayer_menu is larger than 4
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.multiplayer_menu to 0
+\par 
+\par \b Draw Event:
+\par \b0 set the font for drawing text to font_small_font_big and align center
+\par set the drawing color to 8404992
+\par execute code:
+\par 
+\par draw_text(view_xview + 257, view_yview + 161, "MULTIPLAYER");
+\par draw_text(view_xview + 256, view_yview + 177, string(stage_select_check));
+\par draw_text(view_xview + 257, view_yview + 417, "UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor    Z/K/SPACE/ENTER - Confirm#" + string(stage_unlock_check) + "ESC/X/L/BACKSPACE - Back");
+\par 
+\par set the drawing color to 16777215
+\par execute code:
+\par 
+\par draw_text(view_xview + 256, view_yview + 160, "MULTIPLAYER");
+\par draw_text(view_xview + 256, view_yview + 176, string(stage_select_check));
+\par draw_text(view_xview + 256, view_yview + 416, "UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor    Z/K/SPACE/ENTER - Confirm#" + string(stage_unlock_check) + "ESC/X/L/BACKSPACE - Back");
+\par 
+\par set the font for drawing text to font_small_font_big and align left
+\par set the drawing color to 8404992
+\par execute code:
+\par 
+\par draw_text(view_xview + 193, view_yview + 209, "ARCADE#SCORE ATTACK#BOSS RUSH (COMING SOON)#SCORE BATTLE (COMING SOON)#BACK");
+\par 
+\par set the drawing color to 33023
+\par execute code:
+\par 
+\par draw_text(view_xview + 193, view_yview + 209, string(arcade) + "#" + string(score_attack_mode) + "#" + string(boss_rush_play) + "#" + string(score_battle_mode) + "#" + string(back));
+\par draw_text(view_xview + 161, view_yview + 209, string(arcade_select) + "#" + string(score_attack_mode_select) + "#" + string(boss_rush_play_select) + "#" + string(score_battle_mode_select) + "#" + string(back_select));
+\par 
+\par set the drawing color to 16777215
+\par execute code:
+\par 
+\par draw_text(view_xview + 192, view_yview + 208, "ARCADE#SCORE ATTACK#BOSS RUSH (COMING SOON)#SCORE BATTLE (COMING SOON)#BACK");
+\par draw_text(view_xview + 160, view_yview + 208, string(arcade_select) + "#" + string(score_attack_mode_select) + "#" + string(boss_rush_play_select) + "#" + string(score_battle_mode_select) + "#" + string(back_select));
+\par 
+\par set the drawing color to 4210752
+\par execute code:
+\par 
+\par draw_text(view_xview + 193, view_yview + 209, "##" + string(boss_rush_lock));
+\par 
+\par 
+\par set the drawing color to 8421504
+\par execute code:
+\par 
+\par draw_text(view_xview + 192, view_yview + 208, "##" + string(boss_rush_lock));
+\par 
+\par 
+\par 
+\par \b Key Press Event for <Backspace> Key:
+\par \b0 if press_start is equal to 0
+\par       create instance of object obj_count at position (0,0)
+\par       set variable press_start to 1
+\par       set Alarm 3 to 1
+\par 
+\par \b Key Press Event for <Enter> Key:
+\par \b0 if global.multiplayer_menu is equal to 4
+\par       if press_start is equal to 0
+\par             set variable press_start to 1
+\par             create instance of object obj_count at position (0,0)
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for <Escape> Key:
+\par \b0 if press_start is equal to 0
+\par       create instance of object obj_count at position (0,0)
+\par       set variable press_start to 1
+\par       set Alarm 3 to 1
+\par 
+\par \b Key Press Event for L-key Key:
+\par \b0 if press_start is equal to 0
+\par       create instance of object obj_count at position (0,0)
+\par       set variable press_start to 1
+\par       set Alarm 3 to 1
+\par 
+\par \b Key Press Event for X-key Key:
+\par \b0 if press_start is equal to 0
+\par       create instance of object obj_count at position (0,0)
+\par       set variable press_start to 1
+\par       set Alarm 3 to 1
+\par 
+\par \b Key Release Event for <Left> Key:
+\par \b0 if global.stage_unlock is larger than 1
+\par       set variable left to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for <Up> Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for <Right> Key:
+\par \b0 if global.stage_unlock is larger than 1
+\par       set variable right to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for <Down> Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for A-key Key:
+\par \b0 if global.stage_unlock is larger than 1
+\par       set variable left to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for D-key Key:
+\par \b0 if global.stage_unlock is larger than 1
+\par       set variable right to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for S-key Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for W-key Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 2 Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 4 Key:
+\par \b0 if global.stage_unlock is larger than 1
+\par       set variable left to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 6 Key:
+\par \b0 if global.stage_unlock is larger than 1
+\par       set variable right to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 8 Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par }
+ 

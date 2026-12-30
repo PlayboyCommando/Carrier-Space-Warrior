@@ -1,0 +1,2473 @@
+{\rtf1\ansi\ansicpg1252\deff0\deflang1033{\fonttbl{\f0\fnil MS Sans Serif;}}
+\viewkind4\uc1\pard\b\f0\fs24 Information about object: obj_game_settings_controller
+\par \b0\fs16 
+\par Sprite: <no sprite>
+\par Solid: false
+\par Visible: true
+\par Depth: -100
+\par Persistent: false
+\par Parent: <no parent>
+\par Mask: <same as sprite>
+\par 
+\par \b Create Event:
+\par \b0 set variable press_start to 0
+\par execute code:
+\par 
+\par //Variables for the audio settings menu
+\par difficulty_setting = ""
+\par life_setting = ""
+\par bomb_setting = ""
+\par credit_setting = ""
+\par free_play_setting = ""
+\par round_setting = ""
+\par back = ""
+\par 
+\par difficulty_setting_switch = ""
+\par life_setting_switch = ""
+\par bomb_setting_switch = ""
+\par credit_setting_switch = ""
+\par free_play_setting_switch = ""
+\par round_setting_switch = ""
+\par 
+\par difficulty_setting_switch_select = ""
+\par life_setting_switch_select = ""
+\par bomb_setting_switch_select = ""
+\par credit_setting_switch_select = ""
+\par free_play_setting_switch_select = ""
+\par round_setting_switch_select = ""
+\par 
+\par difficulty_setting_select = ""
+\par life_setting_select = ""
+\par bomb_setting_select = ""
+\par credit_setting_select = ""
+\par free_play_setting_select = ""
+\par round_setting_select = ""
+\par back_select = ""
+\par 
+\par game_option_check = ""
+\par 
+\par up = 0
+\par down = 0
+\par left = 0
+\par right = 0
+\par input_cursor_change = 0
+\par 
+\par global.count = 0
+\par global.select = 0
+\par global.enter = 0
+\par 
+\par stop sound music_stage_1
+\par stop sound music_stage_2
+\par stop sound music_stage_3
+\par stop sound music_stage_4
+\par stop sound music_stage_5
+\par stop sound music_stage_6
+\par stop sound music_stage_7
+\par stop sound music_stage_8
+\par stop sound music_stage_clear
+\par stop sound music_boss
+\par stop sound music_demo
+\par stop sound music_intro
+\par stop sound music_ending
+\par stop sound music_ranking
+\par stop sound music_game_over
+\par set Alarm 0 to 1
+\par 
+\par \b Alarm Event for alarm 0:
+\par \b0 set the score to 0
+\par set the number of lives to global.life
+\par execute code:
+\par 
+\par global.score_p2 = 0
+\par global.life_p2 = global.life
+\par global.cursor_appear = 0
+\par 
+\par 
+\par \b Alarm Event for alarm 1:
+\par \b0 if global.game_setting is smaller than 6
+\par       set Alarm 2 to 1
+\par if global.game_setting is equal to 6
+\par       go to room rm_options_menu with transition effect <no effect>
+\par 
+\par \b Alarm Event for alarm 2:
+\par \b0 set variable press_start to 0
+\par 
+\par \b Alarm Event for alarm 3:
+\par \b0 go to room rm_options_menu with transition effect <no effect>
+\par 
+\par \b End Step Event:
+\par \b0 execute code:
+\par 
+\par if global.difficulty = 0
+\par \{
+\par     difficulty_setting_switch = "EASY"
+\par \}
+\par if global.difficulty = 1
+\par \{
+\par     difficulty_setting_switch = "NORMAL"
+\par \}
+\par if global.difficulty = 2
+\par \{
+\par     difficulty_setting_switch = "HARD"
+\par \}
+\par if global.difficulty = 3
+\par \{
+\par     difficulty_setting_switch = "EXTREME"
+\par \}
+\par 
+\par if global.free = 0
+\par \{
+\par     free_play_setting_switch = "OFF"
+\par \}
+\par if global.free = 1
+\par \{
+\par     free_play_setting_switch = "ON"
+\par \}
+\par 
+\par life_setting_switch = global.life
+\par bomb_setting_switch = global.number_of_bombs
+\par credit_setting_switch = global.number_of_credits
+\par round_setting_switch = global.number_of_rounds
+\par 
+\par if global.game_setting = 0
+\par \{
+\par     difficulty_setting = "DIFFICULTY"
+\par     difficulty_setting_select = "-->"
+\par     difficulty_setting_switch_select = string(difficulty_setting_switch)
+\par \}
+\par else
+\par \{
+\par     difficulty_setting = ""
+\par     difficulty_setting_select = ""
+\par     difficulty_setting_switch_select = ""
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     life_setting = "LIVES"
+\par     life_setting_select = "-->"
+\par     life_setting_switch_select = string(life_setting_switch)
+\par \}
+\par else
+\par \{
+\par     life_setting = ""
+\par     life_setting_select = ""
+\par     life_setting_switch_select = ""
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     bomb_setting = "BOMBS"
+\par     bomb_setting_select = "-->"
+\par     bomb_setting_switch_select = string(bomb_setting_switch)
+\par \}
+\par else
+\par \{
+\par     bomb_setting = ""
+\par     bomb_setting_select = ""
+\par     bomb_setting_switch_select = ""
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     credit_setting = "CREDITS"
+\par     credit_setting_select = "-->"
+\par     credit_setting_switch_select = string(credit_setting_switch)
+\par \}
+\par else
+\par \{
+\par     credit_setting = ""
+\par     credit_setting_select = ""
+\par     credit_setting_switch_select = ""
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     free_play_setting = "FREE PLAY"
+\par     free_play_setting_select = "-->"
+\par     free_play_setting_switch_select = string(free_play_setting_switch)
+\par \}
+\par else
+\par \{
+\par     free_play_setting = ""
+\par     free_play_setting_select = ""
+\par     free_play_setting_switch_select = ""
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     round_setting = "ROUNDS"
+\par     round_setting_select = "-->"
+\par     round_setting_switch_select = string(round_setting_switch)
+\par \}
+\par else
+\par \{
+\par     round_setting = ""
+\par     round_setting_select = ""
+\par     round_setting_switch_select = ""
+\par \}
+\par if global.game_setting = 6
+\par \{
+\par     back = "BACK"
+\par     back_select = "-->"
+\par \}
+\par else
+\par \{
+\par     back = ""
+\par     back_select = ""
+\par \}
+\par 
+\par if global.game_setting = 0
+\par \{
+\par     game_option_check = "#UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor#LEFT/RIGHT/Z/K/NUM 4/NUM 6/SPACE/ENTER - Change#ESC/X/L/BACKSPACE - Back"
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     game_option_check = "#UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor#LEFT/RIGHT/Z/K/NUM 4/NUM 6/SPACE/ENTER - Change#ESC/X/L/BACKSPACE - Back"
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     game_option_check = "#UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor#LEFT/RIGHT/Z/K/NUM 4/NUM 6/SPACE/ENTER - Change#ESC/X/L/BACKSPACE - Back"
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     game_option_check = "#UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor#LEFT/RIGHT/Z/K/NUM 4/NUM 6/SPACE/ENTER - Change#ESC/X/L/BACKSPACE - Back"
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     game_option_check = "#UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor#LEFT/RIGHT/Z/K/NUM 4/NUM 6/SPACE/ENTER - Change#ESC/X/L/BACKSPACE - Back"
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     game_option_check = "#UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor#LEFT/RIGHT/Z/K/NUM 4/NUM 6/SPACE/ENTER - Change#ESC/X/L/BACKSPACE - Back"
+\par \}
+\par if global.game_setting = 6
+\par \{
+\par     game_option_check = "##UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor    Z/K/SPACE/ENTER - Confirm#ESC/X/L/BACKSPACE - Back"
+\par \}
+\par 
+\par 
+\par \b Keyboard Event for <Left> Key:
+\par \b0 execute code:
+\par 
+\par if right = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         left = 1
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += -1
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += -1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += -1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += -1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free += -1
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += -2
+\par     \}
+\par \}
+\par if left = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if left = 1
+\par     if global.difficulty < 0
+\par     if press_start = 0
+\par     \{
+\par         global.difficulty = 3
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if left = 1
+\par     if global.life < 1
+\par     if press_start = 0
+\par     \{
+\par         global.life = 10
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += -1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if left = 1
+\par     if global.number_of_bombs < 1
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_bombs = 10
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += -1
+\par         global.credit = global.number_of_credits
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if left = 1
+\par     if global.number_of_credits < 1
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_credits = 10
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if left = 1
+\par     if global.free < 0
+\par     if press_start = 0
+\par     \{
+\par         global.free = 1
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += -2
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if left = 1
+\par     if global.number_of_rounds < 1
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_rounds = 5
+\par     \}
+\par \}
+\par 
+\par if global.difficulty = 0 then global.bullet_speed = 6
+\par if global.difficulty = 1 then global.bullet_speed = 8
+\par if global.difficulty = 2 then global.bullet_speed = 10
+\par if global.difficulty = 3 then global.bullet_speed = 12
+\par 
+\par if global.game_setting = 0 then data_save("difficulty",global.difficulty);
+\par if global.game_setting = 1 then data_save("life",global.life);
+\par if global.game_setting = 2 then data_save("bombs",global.number_of_bombs);;
+\par if global.game_setting = 3 then data_save("credits",global.number_of_credits);
+\par if global.game_setting = 4 then data_save("free_play",global.free);
+\par if global.game_setting = 5 then data_save("rounds",global.number_of_rounds);
+\par 
+\par 
+\par \b Keyboard Event for <Up> Key:
+\par \b0 if down is equal to 0
+\par       if press_start is equal to 0
+\par             set variable up to 1
+\par if input_cursor_change is equal to 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.game_setting relative to -1
+\par if up is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.game_setting relative to -1
+\par             set variable input_cursor_change to 3
+\par if global.game_setting is smaller than 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.game_setting to 6
+\par 
+\par \b Keyboard Event for <Right> Key:
+\par \b0 execute code:
+\par 
+\par if left = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         right = 1
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += 1
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free += 1
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += 2
+\par     \}
+\par \}
+\par if right = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if right = 1
+\par     if global.difficulty > 3
+\par     if press_start = 0
+\par     \{
+\par         global.difficulty = 0
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if right = 1
+\par     if global.life > 10
+\par     if press_start = 0
+\par     \{
+\par         global.life = 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if right = 1
+\par     if global.number_of_bombs > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_bombs = 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += 1
+\par         global.credit = global.number_of_credits
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if right = 1
+\par     if global.number_of_credits > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_credits = 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if right = 1
+\par     if global.free > 1
+\par     if press_start = 0
+\par     \{
+\par         global.free = 0
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += 2
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if right = 1
+\par     if global.number_of_rounds > 5
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_rounds = 1
+\par     \}
+\par \}
+\par 
+\par if global.difficulty = 0 then global.bullet_speed = 6
+\par if global.difficulty = 1 then global.bullet_speed = 8
+\par if global.difficulty = 2 then global.bullet_speed = 10
+\par if global.difficulty = 3 then global.bullet_speed = 12
+\par 
+\par if global.game_setting = 0 then data_save("difficulty",global.difficulty);
+\par if global.game_setting = 1 then data_save("life",global.life);
+\par if global.game_setting = 2 then data_save("bombs",global.number_of_bombs);;
+\par if global.game_setting = 3 then data_save("credits",global.number_of_credits);
+\par if global.game_setting = 4 then data_save("free_play",global.free);
+\par if global.game_setting = 5 then data_save("rounds",global.number_of_rounds);
+\par 
+\par 
+\par \b Keyboard Event for <Down> Key:
+\par \b0 if up is equal to 0
+\par       if press_start is equal to 0
+\par             set variable down to 1
+\par if input_cursor_change is equal to 0
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.game_setting relative to 1
+\par if down is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.game_setting relative to 1
+\par             set variable input_cursor_change to 3
+\par if global.game_setting is larger than 6
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.game_setting to 0
+\par 
+\par \b Keyboard Event for A-key Key:
+\par \b0 execute code:
+\par 
+\par if right = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         left = 1
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += -1
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += -1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += -1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += -1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free += -1
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += -2
+\par     \}
+\par \}
+\par if left = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if left = 1
+\par     if global.difficulty < 0
+\par     if press_start = 0
+\par     \{
+\par         global.difficulty = 3
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if left = 1
+\par     if global.life < 1
+\par     if press_start = 0
+\par     \{
+\par         global.life = 10
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += -1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if left = 1
+\par     if global.number_of_bombs < 1
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_bombs = 10
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += -1
+\par         global.credit = global.number_of_credits
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if left = 1
+\par     if global.number_of_credits < 1
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_credits = 10
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if left = 1
+\par     if global.free < 0
+\par     if press_start = 0
+\par     \{
+\par         global.free = 1
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += -2
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if left = 1
+\par     if global.number_of_rounds < 1
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_rounds = 5
+\par     \}
+\par \}
+\par 
+\par if global.difficulty = 0 then global.bullet_speed = 6
+\par if global.difficulty = 1 then global.bullet_speed = 8
+\par if global.difficulty = 2 then global.bullet_speed = 10
+\par if global.difficulty = 3 then global.bullet_speed = 12
+\par 
+\par if global.game_setting = 0 then data_save("difficulty",global.difficulty);
+\par if global.game_setting = 1 then data_save("life",global.life);
+\par if global.game_setting = 2 then data_save("bombs",global.number_of_bombs);;
+\par if global.game_setting = 3 then data_save("credits",global.number_of_credits);
+\par if global.game_setting = 4 then data_save("free_play",global.free);
+\par if global.game_setting = 5 then data_save("rounds",global.number_of_rounds);
+\par 
+\par 
+\par \b Keyboard Event for D-key Key:
+\par \b0 execute code:
+\par 
+\par if left = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         right = 1
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += 1
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free += 1
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += 2
+\par     \}
+\par \}
+\par if right = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if right = 1
+\par     if global.difficulty > 3
+\par     if press_start = 0
+\par     \{
+\par         global.difficulty = 0
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if right = 1
+\par     if global.life > 10
+\par     if press_start = 0
+\par     \{
+\par         global.life = 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if right = 1
+\par     if global.number_of_bombs > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_bombs = 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += 1
+\par         global.credit = global.number_of_credits
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if right = 1
+\par     if global.number_of_credits > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_credits = 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if right = 1
+\par     if global.free > 1
+\par     if press_start = 0
+\par     \{
+\par         global.free = 0
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += 2
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if right = 1
+\par     if global.number_of_rounds > 5
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_rounds = 1
+\par     \}
+\par \}
+\par 
+\par if global.difficulty = 0 then global.bullet_speed = 6
+\par if global.difficulty = 1 then global.bullet_speed = 8
+\par if global.difficulty = 2 then global.bullet_speed = 10
+\par if global.difficulty = 3 then global.bullet_speed = 12
+\par 
+\par if global.game_setting = 0 then data_save("difficulty",global.difficulty);
+\par if global.game_setting = 1 then data_save("life",global.life);
+\par if global.game_setting = 2 then data_save("bombs",global.number_of_bombs);;
+\par if global.game_setting = 3 then data_save("credits",global.number_of_credits);
+\par if global.game_setting = 4 then data_save("free_play",global.free);
+\par if global.game_setting = 5 then data_save("rounds",global.number_of_rounds);
+\par 
+\par 
+\par \b Keyboard Event for S-key Key:
+\par \b0 if up is equal to 0
+\par       if press_start is equal to 0
+\par             set variable down to 1
+\par if input_cursor_change is equal to 0
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.game_setting relative to 1
+\par if down is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.game_setting relative to 1
+\par             set variable input_cursor_change to 3
+\par if global.game_setting is larger than 6
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.game_setting to 0
+\par 
+\par \b Keyboard Event for W-key Key:
+\par \b0 if down is equal to 0
+\par       if press_start is equal to 0
+\par             set variable up to 1
+\par if input_cursor_change is equal to 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.game_setting relative to -1
+\par if up is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.game_setting relative to -1
+\par             set variable input_cursor_change to 3
+\par if global.game_setting is smaller than 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.game_setting to 6
+\par 
+\par \b Keyboard Event for Keypad 2 Key:
+\par \b0 if up is equal to 0
+\par       if press_start is equal to 0
+\par             set variable down to 1
+\par if input_cursor_change is equal to 0
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.game_setting relative to 1
+\par if down is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.game_setting relative to 1
+\par             set variable input_cursor_change to 3
+\par if global.game_setting is larger than 6
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.game_setting to 0
+\par 
+\par \b Keyboard Event for Keypad 4 Key:
+\par \b0 execute code:
+\par 
+\par if right = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         left = 1
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += -1
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += -1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += -1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += -1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free += -1
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += -2
+\par     \}
+\par \}
+\par if left = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if left = 1
+\par     if global.difficulty < 0
+\par     if press_start = 0
+\par     \{
+\par         global.difficulty = 3
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if left = 1
+\par     if global.life < 1
+\par     if press_start = 0
+\par     \{
+\par         global.life = 10
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += -1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if left = 1
+\par     if global.number_of_bombs < 1
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_bombs = 10
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += -1
+\par         global.credit = global.number_of_credits
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if left = 1
+\par     if global.number_of_credits < 1
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_credits = 10
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if left = 1
+\par     if global.free < 0
+\par     if press_start = 0
+\par     \{
+\par         global.free = 1
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += -2
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if left = 1
+\par     if global.number_of_rounds < 1
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_rounds = 5
+\par     \}
+\par \}
+\par 
+\par if global.difficulty = 0 then global.bullet_speed = 6
+\par if global.difficulty = 1 then global.bullet_speed = 8
+\par if global.difficulty = 2 then global.bullet_speed = 10
+\par if global.difficulty = 3 then global.bullet_speed = 12
+\par 
+\par if global.game_setting = 0 then data_save("difficulty",global.difficulty);
+\par if global.game_setting = 1 then data_save("life",global.life);
+\par if global.game_setting = 2 then data_save("bombs",global.number_of_bombs);;
+\par if global.game_setting = 3 then data_save("credits",global.number_of_credits);
+\par if global.game_setting = 4 then data_save("free_play",global.free);
+\par if global.game_setting = 5 then data_save("rounds",global.number_of_rounds);
+\par 
+\par 
+\par \b Keyboard Event for Keypad 6 Key:
+\par \b0 execute code:
+\par 
+\par if left = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         right = 1
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += 1
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free += 1
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += 2
+\par     \}
+\par \}
+\par if right = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 0
+\par \{
+\par     if right = 1
+\par     if global.difficulty > 3
+\par     if press_start = 0
+\par     \{
+\par         global.difficulty = 0
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if right = 1
+\par     if global.life > 10
+\par     if press_start = 0
+\par     \{
+\par         global.life = 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if right = 1
+\par     if global.number_of_bombs > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_bombs = 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += 1
+\par         global.credit = global.number_of_credits
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if right = 1
+\par     if global.number_of_credits > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_credits = 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if right = 1
+\par     if global.free > 1
+\par     if press_start = 0
+\par     \{
+\par         global.free = 0
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += 2
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if right = 1
+\par     if global.number_of_rounds > 5
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_rounds = 1
+\par     \}
+\par \}
+\par 
+\par if global.difficulty = 0 then global.bullet_speed = 6
+\par if global.difficulty = 1 then global.bullet_speed = 8
+\par if global.difficulty = 2 then global.bullet_speed = 10
+\par if global.difficulty = 3 then global.bullet_speed = 12
+\par 
+\par if global.game_setting = 0 then data_save("difficulty",global.difficulty);
+\par if global.game_setting = 1 then data_save("life",global.life);
+\par if global.game_setting = 2 then data_save("bombs",global.number_of_bombs);;
+\par if global.game_setting = 3 then data_save("credits",global.number_of_credits);
+\par if global.game_setting = 4 then data_save("free_play",global.free);
+\par if global.game_setting = 5 then data_save("rounds",global.number_of_rounds);
+\par 
+\par 
+\par \b Keyboard Event for Keypad 8 Key:
+\par \b0 if down is equal to 0
+\par       if press_start is equal to 0
+\par             set variable up to 1
+\par if input_cursor_change is equal to 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.game_setting relative to -1
+\par if up is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.game_setting relative to -1
+\par             set variable input_cursor_change to 3
+\par if global.game_setting is smaller than 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.game_setting to 6
+\par 
+\par \b Draw Event:
+\par \b0 set the font for drawing text to font_small_font_big and align center
+\par set the drawing color to 8404992
+\par execute code:
+\par 
+\par draw_text(view_xview + 257, view_yview + 169, "GAME SETTINGS");
+\par draw_text(view_xview + 257, view_yview + 391, string(game_option_check));
+\par draw_text(view_xview + 257, view_yview + 209, "######2-PLAYER MODE");
+\par 
+\par set the drawing color to 16777215
+\par execute code:
+\par 
+\par draw_text(view_xview + 256, view_yview + 168, "GAME SETTINGS");
+\par draw_text(view_xview + 256, view_yview + 390, string(game_option_check));
+\par draw_text(view_xview + 256, view_yview + 208, "######2-PLAYER MODE");
+\par 
+\par set the font for drawing text to font_small_font_big and align left
+\par set the drawing color to 8404992
+\par execute code:
+\par 
+\par draw_text(view_xview + 161, view_yview + 209, "DIFFICULTY#LIVES#BOMBS#CREDITS#FREE PLAY####ROUNDS##BACK");
+\par 
+\par set the drawing color to 33023
+\par execute code:
+\par 
+\par draw_text(view_xview + 161, view_yview + 209, string(difficulty_setting) + "#" + string(life_setting) + "#" + string(bomb_setting) + "#" + string(credit_setting) + "#" + string(free_play_setting) + "####" + string(round_setting) + "##" + string(back));
+\par draw_text(view_xview + 129, view_yview + 209, string(difficulty_setting_select) + "#" + string(life_setting_select) + "#" + string(bomb_setting_select) + "#" + string(credit_setting_select) + "#" + string(free_play_setting_select) + "####" + string(round_setting_select) + "##" + string(back_select));
+\par 
+\par set the drawing color to 16777215
+\par execute code:
+\par 
+\par draw_text(view_xview + 160, view_yview + 208, "DIFFICULTY#LIVES#BOMBS#CREDITS#FREE PLAY####ROUNDS##BACK");
+\par draw_text(view_xview + 128, view_yview + 208, string(difficulty_setting_select) + "#" + string(life_setting_select) + "#" + string(bomb_setting_select) + "#" + string(credit_setting_select) + "#" + string(free_play_setting_select) + "####" + string(round_setting_select) + "##" + string(back_select));
+\par 
+\par set the font for drawing text to font_small_font_big and align right
+\par set the drawing color to 8404992
+\par execute code:
+\par 
+\par draw_text(view_xview + 353, view_yview + 209, string(difficulty_setting_switch) + "#" + string(life_setting_switch) + "#" + string(bomb_setting_switch) + "#" + string(credit_setting_switch) + "#" + string(free_play_setting_switch) + "####" + string(round_setting_switch));
+\par 
+\par set the drawing color to 33023
+\par execute code:
+\par 
+\par draw_text(view_xview + 353, view_yview + 209, string(difficulty_setting_switch_select) + "#" + string(life_setting_switch_select) + "#" + string(bomb_setting_switch_select) + "#" + string(credit_setting_switch_select) + "#" + string(free_play_setting_switch_select) + "####" + string(round_setting_switch_select));
+\par 
+\par set the drawing color to 16777215
+\par execute code:
+\par 
+\par draw_text(view_xview + 352, view_yview + 208, string(difficulty_setting_switch) + "#" + string(life_setting_switch) + "#" + string(bomb_setting_switch) + "#" + string(credit_setting_switch) + "#" + string(free_play_setting_switch) + "####" + string(round_setting_switch));
+\par 
+\par 
+\par \b Key Press Event for <Backspace> Key:
+\par \b0 if press_start is equal to 0
+\par       create instance of object obj_count at position (0,0)
+\par       set variable press_start to 1
+\par       set Alarm 3 to 1
+\par 
+\par \b Key Press Event for <Enter> Key:
+\par \b0 execute code:
+\par 
+\par if global.game_setting = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += 1
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if global.free = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free = 1
+\par         exit;
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if global.free = 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free = 0
+\par         exit;
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += 2
+\par     \}
+\par \}
+\par 
+\par if global.game_setting = 0
+\par \{
+\par     if global.difficulty > 3
+\par     if press_start = 0
+\par     \{
+\par         global.difficulty = 0
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if global.life > 10
+\par     if press_start = 0
+\par     \{
+\par         global.life = 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if global.number_of_bombs > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_bombs = 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if global.number_of_credits > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_credits = 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if global.free > 1
+\par     if press_start = 0
+\par     \{
+\par         global.free = 0
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if global.number_of_rounds > 5
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_rounds = 1
+\par     \}
+\par \}
+\par 
+\par if global.difficulty = 0 then global.bullet_speed = 6
+\par if global.difficulty = 1 then global.bullet_speed = 8
+\par if global.difficulty = 2 then global.bullet_speed = 10
+\par if global.difficulty = 3 then global.bullet_speed = 12
+\par 
+\par if global.game_setting = 0 then data_save("difficulty",global.difficulty);
+\par if global.game_setting = 1 then data_save("life",global.life);
+\par if global.game_setting = 2 then data_save("bombs",global.number_of_bombs);;
+\par if global.game_setting = 3 then data_save("credits",global.number_of_credits);
+\par if global.game_setting = 4 then data_save("free_play",global.free);
+\par if global.game_setting = 5 then data_save("rounds",global.number_of_rounds);
+\par 
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 0
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 1
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 2
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 3
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 4
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 5
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 6
+\par             set variable press_start to 1
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for <Escape> Key:
+\par \b0 if press_start is equal to 0
+\par       create instance of object obj_count at position (0,0)
+\par       set variable press_start to 1
+\par       set Alarm 3 to 1
+\par 
+\par \b Key Press Event for <Space> Key:
+\par \b0 execute code:
+\par 
+\par if global.game_setting = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += 1
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if global.free = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free = 1
+\par         exit;
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if global.free = 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free = 0
+\par         exit;
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += 2
+\par     \}
+\par \}
+\par 
+\par if global.game_setting = 0
+\par \{
+\par     if global.difficulty > 3
+\par     if press_start = 0
+\par     \{
+\par         global.difficulty = 0
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if global.life > 10
+\par     if press_start = 0
+\par     \{
+\par         global.life = 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if global.number_of_bombs > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_bombs = 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if global.number_of_credits > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_credits = 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if global.free > 1
+\par     if press_start = 0
+\par     \{
+\par         global.free = 0
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if global.number_of_rounds > 5
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_rounds = 1
+\par     \}
+\par \}
+\par 
+\par if global.difficulty = 0 then global.bullet_speed = 6
+\par if global.difficulty = 1 then global.bullet_speed = 8
+\par if global.difficulty = 2 then global.bullet_speed = 10
+\par if global.difficulty = 3 then global.bullet_speed = 12
+\par 
+\par if global.game_setting = 0 then data_save("difficulty",global.difficulty);
+\par if global.game_setting = 1 then data_save("life",global.life);
+\par if global.game_setting = 2 then data_save("bombs",global.number_of_bombs);;
+\par if global.game_setting = 3 then data_save("credits",global.number_of_credits);
+\par if global.game_setting = 4 then data_save("free_play",global.free);
+\par if global.game_setting = 5 then data_save("rounds",global.number_of_rounds);
+\par 
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 0
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 1
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 2
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 3
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 4
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 5
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 6
+\par             set variable press_start to 1
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for K-key Key:
+\par \b0 execute code:
+\par 
+\par if global.game_setting = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += 1
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if global.free = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free = 1
+\par         exit;
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if global.free = 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free = 0
+\par         exit;
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += 2
+\par     \}
+\par \}
+\par 
+\par if global.game_setting = 0
+\par \{
+\par     if global.difficulty > 3
+\par     if press_start = 0
+\par     \{
+\par         global.difficulty = 0
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if global.life > 10
+\par     if press_start = 0
+\par     \{
+\par         global.life = 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if global.number_of_bombs > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_bombs = 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if global.number_of_credits > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_credits = 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if global.free > 1
+\par     if press_start = 0
+\par     \{
+\par         global.free = 0
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if global.number_of_rounds > 5
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_rounds = 1
+\par     \}
+\par \}
+\par 
+\par if global.difficulty = 0 then global.bullet_speed = 6
+\par if global.difficulty = 1 then global.bullet_speed = 8
+\par if global.difficulty = 2 then global.bullet_speed = 10
+\par if global.difficulty = 3 then global.bullet_speed = 12
+\par 
+\par if global.game_setting = 0 then data_save("difficulty",global.difficulty);
+\par if global.game_setting = 1 then data_save("life",global.life);
+\par if global.game_setting = 2 then data_save("bombs",global.number_of_bombs);;
+\par if global.game_setting = 3 then data_save("credits",global.number_of_credits);
+\par if global.game_setting = 4 then data_save("free_play",global.free);
+\par if global.game_setting = 5 then data_save("rounds",global.number_of_rounds);
+\par 
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 0
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 1
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 2
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 3
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 4
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 5
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 6
+\par             set variable press_start to 1
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for L-key Key:
+\par \b0 if press_start is equal to 0
+\par       if global.audio_setting is equal to 0
+\par             create instance of object obj_count at position (0,0)
+\par             set variable press_start to 1
+\par             set Alarm 3 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 1
+\par             create instance of object obj_count at position (0,0)
+\par             set variable press_start to 1
+\par             set Alarm 3 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 2
+\par             set variable press_start to 1
+\par             set Alarm 2 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 3
+\par             set variable press_start to 1
+\par             set Alarm 2 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 4
+\par             create instance of object obj_count at position (0,0)
+\par             set variable press_start to 1
+\par             set Alarm 3 to 1
+\par 
+\par \b Key Press Event for X-key Key:
+\par \b0 if press_start is equal to 0
+\par       if global.audio_setting is equal to 0
+\par             create instance of object obj_count at position (0,0)
+\par             set variable press_start to 1
+\par             set Alarm 3 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 1
+\par             create instance of object obj_count at position (0,0)
+\par             set variable press_start to 1
+\par             set Alarm 3 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 2
+\par             set variable press_start to 1
+\par             set Alarm 2 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 3
+\par             set variable press_start to 1
+\par             set Alarm 2 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 4
+\par             create instance of object obj_count at position (0,0)
+\par             set variable press_start to 1
+\par             set Alarm 3 to 1
+\par 
+\par \b Key Press Event for Z-key Key:
+\par \b0 execute code:
+\par 
+\par if global.game_setting = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.difficulty += 1
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.life += 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_bombs += 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_credits += 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if global.free = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free = 1
+\par         exit;
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if global.free = 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.free = 0
+\par         exit;
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.number_of_rounds += 2
+\par     \}
+\par \}
+\par 
+\par if global.game_setting = 0
+\par \{
+\par     if global.difficulty > 3
+\par     if press_start = 0
+\par     \{
+\par         global.difficulty = 0
+\par     \}
+\par \}
+\par if global.game_setting = 1
+\par \{
+\par     if global.life > 10
+\par     if press_start = 0
+\par     \{
+\par         global.life = 1
+\par     \}
+\par \}
+\par if global.game_setting = 2
+\par \{
+\par     if global.number_of_bombs > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_bombs = 1
+\par         global.bomb = global.number_of_bombs
+\par         global.bomb_p2 = global.number_of_bombs
+\par     \}
+\par \}
+\par if global.game_setting = 3
+\par \{
+\par     if global.number_of_credits > 10
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_credits = 1
+\par         global.credit = global.number_of_credits
+\par     \}
+\par \}
+\par if global.game_setting = 4
+\par \{
+\par     if global.free > 1
+\par     if press_start = 0
+\par     \{
+\par         global.free = 0
+\par     \}
+\par \}
+\par if global.game_setting = 5
+\par \{
+\par     if global.number_of_rounds > 5
+\par     if press_start = 0
+\par     \{
+\par         global.number_of_rounds = 1
+\par     \}
+\par \}
+\par 
+\par if global.difficulty = 0 then global.bullet_speed = 6
+\par if global.difficulty = 1 then global.bullet_speed = 8
+\par if global.difficulty = 2 then global.bullet_speed = 10
+\par if global.difficulty = 3 then global.bullet_speed = 12
+\par 
+\par if global.game_setting = 0 then data_save("difficulty",global.difficulty);
+\par if global.game_setting = 1 then data_save("life",global.life);
+\par if global.game_setting = 2 then data_save("bombs",global.number_of_bombs);;
+\par if global.game_setting = 3 then data_save("credits",global.number_of_credits);
+\par if global.game_setting = 4 then data_save("free_play",global.free);
+\par if global.game_setting = 5 then data_save("rounds",global.number_of_rounds);
+\par 
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 0
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 1
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 2
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 3
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 4
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 5
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.game_setting is equal to 6
+\par             set variable press_start to 1
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Release Event for <Left> Key:
+\par \b0 if global.game_setting is not equal to 6
+\par       set variable left to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for <Up> Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for <Right> Key:
+\par \b0 if global.game_setting is not equal to 6
+\par       set variable right to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for <Down> Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for A-key Key:
+\par \b0 if global.game_setting is not equal to 6
+\par       set variable left to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for D-key Key:
+\par \b0 if global.game_setting is not equal to 6
+\par       set variable right to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for S-key Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for W-key Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 2 Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 4 Key:
+\par \b0 if global.game_setting is not equal to 6
+\par       set variable left to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 6 Key:
+\par \b0 if global.game_setting is not equal to 6
+\par       set variable right to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 8 Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par }
+ 

@@ -1,0 +1,447 @@
+//0 = PC/Arcade
+//1 = Nintendo Switch
+//2 = PlayStation
+//3 = Xbox
+global.platform = 0
+
+global.demo_stage_number = 0
+global.arcade_platform = true
+global.version = "BETA 1.0.0"
+global.gameplay = false
+
+if global.platform > 0
+{
+    global.arcade_platform = false
+}
+
+//Arcade-exclusive variables
+global.arcade_credits = 0
+global.coins_inserted = 0
+global.coin_per_play = 1
+global.required_coin = 0
+global.coin_slot_1 = 0
+global.coin_slot_2 = 0
+global.coin_slot_3 = 0
+global.coin_slot_4 = 0
+global.coin_slot_service = 0
+global.plays = 0
+global.total_credit = 0
+global.demo_sound = 1
+global.payment_setting = 0
+global.payment_method = 0
+global.currency = 0
+
+//Initializing currency values
+global.currency_name = ""
+global.currency_acronym = ""
+global.currency_cost = 0.00
+global.currency_value = 0
+global.max_currency_value = 2
+
+//Initializing global variables
+script_execute(view_variables)
+
+global.screen_size_x = global.view_wview
+global.screen_size_y = global.view_hview
+global.screen_size_x_ext = global.view_wview * 2
+global.screen_size_y_ext = global.view_hview * 2
+
+global.x_left = 8
+global.x_right = 248
+global.y_up = 12
+global.y_down = 216
+global.x_center = 128
+global.y_center = 112
+global.max_text_length = 240
+global.x_left_ext = 16
+global.x_right_ext = 496
+global.y_up_ext = 24
+global.y_down_ext = 432
+global.x_center_ext = 256
+global.y_center_ext = 224
+global.max_text_length_ext = 480
+
+global.sprite_x_axis = 8
+global.sprite_y_axis = 8
+global.neg_sprite_x_axis = -8
+global.neg_sprite_y_axis = -8
+global.sprite_x_axis_ext = 16
+global.sprite_y_axis_ext = 16
+global.neg_sprite_x_axis_ext = -16
+global.neg_sprite_y_axis_ext = -16
+
+global.font_1 = font_small_fonts
+global.font_2 = font_small_fonts_2
+global.font_3 = font_small_font_big
+global.font_4 = font_smal_terminal
+global.font_5 = font_small_font_large
+
+global.cursor_appear = 0
+global.music = 1
+global.sfx = 1
+global.voiceover = 1
+global.language = 0
+global.difficulty = 1
+global.number_of_credits = 3
+global.credit = global.number_of_credits
+global.free = 0
+global.life = 3
+global.screen_mode = 0
+global.show_tutorial = 1
+global.hi_score = 10000000
+global.bullet_speed = 4
+global.number_of_bombs = 3
+global.number_of_rounds = 3
+global.demo_value = 0
+global.tcp_ip = ""
+global.extra_stage = false
+
+global.menu = 0
+global.option = 0
+global.game_setting = 0
+global.video_setting = 0
+global.audio_setting = 0
+global.language_setting = 0
+global.music_test = 0
+global.sound_test = 0
+global.voice_test = 0
+global.resolution = 0
+global.grid_test = 0
+global.multiplayer = 0
+global.multiplayer_menu = 0
+global.co_op_mode = 0
+global.score_battle = 0
+global.boss_rush = 0
+global.boss_rush_mode = 0
+global.offline = 0
+global.master = 0
+global.menu_fade = 0
+global.tutorial = 0
+global.score_attack = 0
+global.stage_unlock = 0
+global.unlock = 0
+global.set_default = 0
+global.clear_data = 0
+global.multiplayer_connection = 0
+global.multiplayer_session = 0
+global.multiplayer_join_game = 0
+global.item_info = 0
+
+global.port_size = 3
+global.port_width = 640
+global.port_heigth = 480
+
+global.stage_number = 0
+global.stage_number_score_attack = 1
+global.stage_number_boss_rush = 0
+
+global.stage_number_coop = 0
+global.stage_number_score_attack_coop = 1
+global.stage_number_boss_rush_coop = 0
+global.stage_number_score_battle = 1
+
+global.stage_number_multi = 0
+global.stage_number_score_attack_multi = 1
+global.stage_number_boss_rush_multi = 0
+global.stage_number_score_battle_multi = 1
+
+global.stage_number_same = 0
+global.stage_number_score_attack_same = 1
+global.stage_number_boss_rush_same = 0
+global.stage_number_score_battle_same = 1
+
+global.stage_number_same_p2 = 0
+global.stage_number_score_attack_same_p2 = 1
+global.stage_number_boss_rush_same_p2 = 0
+global.stage_number_score_battle_same_p2 = 1
+
+global.multiplayer_menu_same = 0
+global.multiplayer_menu_same_p2 = 0
+
+global.player_one_multiplayer = 0
+global.player_two_multiplayer = 0
+
+global.boss_1_time = 0
+global.boss_2_time = 0
+global.boss_3_time = 0
+global.boss_4_time = 0
+global.boss_5_time = 0
+global.boss_6_time = 0
+global.boss_7_time = 0
+global.boss_8_time = 0
+global.boss_9_time = 0
+global.boss_10_time = 0
+
+global.player_one_round = 0
+global.player_two_round = 0
+global.round_number = 1
+
+global.round_1_score_p1 = 0
+global.round_2_score_p1 = 0
+global.round_3_score_p1 = 0
+global.round_4_score_p1 = 0
+global.round_5_score_p1 = 0
+global.round_1_score_p2 = 0
+global.round_2_score_p2 = 0
+global.round_3_score_p2 = 0
+global.round_4_score_p2 = 0
+global.round_5_score_p2 = 0
+
+global.small_explosion = 0
+global.big_explosion = 0
+global.boss_explosion = 0
+global.missile_explosion = 0
+global.missile_launch = 0
+global.burst_missile = 0
+global.player_explosion = 0
+global.player_hit = 0
+global.enemy_hit = 0
+global.laser = 0
+global.wave_laser = 0
+global.player_shot = 0
+global.enemy_shot = 0
+global.enemy_big_shot = 0
+global.enemy_laser = 0
+global.bomb_fall = 0
+global.nuke = 0
+global.coin = 0
+global.powerup_get = 0
+global.life_get = 0
+global.bomb_get = 0
+global.shield_get = 0
+global.count = 0
+global.select = 0
+global.enter = 0
+global.enemy_large_shot = 0
+global.enter_beep = 0
+global.enemy_behind_warning = 0
+
+global.weapon_color = 0
+global.subweapon_color = 0
+global.scroll = -1
+global.pos_scroll = 1
+global.scrollx = 1
+global.neg_scrollx = -1
+global.complete = 0
+global.dual_play = 0
+global.player_seek = 0
+global.player_seek_p2 = 0
+global.stage = 1
+global.demo = 0
+global.press_start_button = 0
+global.shoot_player = 0
+
+global.score = 0
+global.lives = global.life + -1
+global.powerup = 0
+global.missile_powerup = 0
+global.player_speed = 4
+global.neg_player_speed = -4
+global.max_powerup = 5
+global.max_missile_powerup = 2
+global.weapon = 0
+global.shield = 100
+global.max_shield = 100
+global.missile = 0
+global.missile_type = 0
+global.missile_side = 0
+global.ammo = 2
+global.subweapon = 0
+global.bomb = global.number_of_bombs
+global.bomb_total = 0
+global.combo = 0
+global.last_combo = 0
+global.point_combo = 0
+global.last_point_combo = 0
+global.bomb_drop = 0
+global.max_combo = 0
+global.max_point_combo = 0
+global.silver_medal = 0
+global.gold_medal = 0
+global.star_medal = 0
+global.enemy_destroyed = 0
+global.item_collect = 0
+global.medal = 0
+global.total = 0
+global.no_miss = 0
+global.no_hit = 0
+global.no_continue = 0
+global.continue_count = 0
+global.bomb_use = 0
+global.max_combo_all = 0
+global.max_point_combo_all = 0
+global.last_max_combo_all = 0
+global.last_max_point_combo_all = 0
+global.enemy_destroyed_all = 0
+global.item_collect_all = 0
+global.silver_medal_all = 0
+global.gold_medal_all = 0
+global.star_medal_all = 0
+global.medal_all = 0
+global.total_all = 0
+global.hit = 0
+global.life_lost = 0
+global.no_miss_all = 0
+global.no_hit_all = 0
+global.player_x = 0
+global.player_flight = 0
+global.player_stage = 1
+global.player_x_axis = 0
+global.game_over_name_entered = 0
+global.continue_count_bonus = 500000
+global.bomb_use_bonus = 500000
+global.hit_bonus = 500000
+global.life_lost_bonus = 500000
+global.next_stage = 0
+global.player_start = 0
+global.vulcan_ammo = 4
+global.extensive_score = 10000000
+global.super_bomb = 0
+global.weapon_item = false
+global.subweapon_item = false
+global.combo_timer = 300
+global.point_combo_timer = 300
+global.no_hit_count = 0
+global.no_miss_count = 0
+
+global.co_op = 0
+global.resume = 0
+global.over = 0
+global.player_over = 0
+global.player_one = 0
+global.player_two = 0
+global.player_one_active = 0
+global.player_two_active = 0
+global.overlapping_objects = 0
+
+global.score_p2 = 0
+global.life_p2 = global.life + -1
+global.powerup_p2 = 0
+global.missile_powerup_p2 = 0
+global.player_speed_p2 = 4
+global.neg_player_speed_p2 = -4
+global.max_powerup_p2 = 5
+global.max_missile_powerup_p2 = 2
+global.weapon_p2 = 0
+global.shield_p2 = 100
+global.max_shield_p2 = 100
+global.missile_p2 = 0
+global.missile_type_p2 = 0
+global.missile_side_p2 = 0
+global.ammo_p2 = 2
+global.subweapon_p2 = 0
+global.bomb_p2 = global.number_of_bombs
+global.bomb_total_p2 = 0
+global.combo_p2 = 0
+global.last_combo_p2 = 0
+global.point_combo_p2 = 0
+global.last_point_combo_p2 = 0
+global.bomb_drop_p2 = 0
+global.max_combo_p2 = 0
+global.max_point_combo_p2 = 0
+global.silver_medal_p2 = 0
+global.gold_medal_p2 = 0
+global.star_medal_p2 = 0
+global.enemy_destroyed_p2 = 0
+global.item_collect_p2 = 0
+global.medal_p2 = 0
+global.total_p2 = 0
+global.no_miss_p2 = 0
+global.no_hit_p2 = 0
+global.no_continue_p2 = 0
+global.continue_count_p2 = 0
+global.bomb_use_p2 = 0
+global.max_combo_all_p2 = 0
+global.max_point_combo_all_p2 = 0
+global.last_max_combo_all_p2 = 0
+global.last_max_point_combo_all_p2 = 0
+global.enemy_destroyed_all_p2 = 0
+global.item_collect_all_p2 = 0
+global.silver_medal_all_p2 = 0
+global.gold_medal_all_p2 = 0
+global.star_medal_all_p2 = 0
+global.medal_all_p2 = 0
+global.total_all_p2 = 0
+global.hit_p2 = 0
+global.life_lost_p2 = 0
+global.no_miss_all_p2 = 0
+global.no_hit_all_p2 = 0
+global.player_over_p2 = 0
+global.player_x_p2 = 0
+global.player_flight_p2 = 0
+global.player_stage_p2 = 1
+global.player_x_axis_p2 = 0
+global.game_over_name_entered_p2 = 0
+global.continue_count_bonus_p2 = 500000
+global.bomb_use_bonus_p2 = 500000
+global.hit_bonus_p2 = 500000
+global.life_lost_bonus_p2 = 500000
+global.next_stage_p2 = 0
+global.player_start_p2 = 0
+global.vulcan_ammo_p2 = 4
+global.extensive_score_p2 = 10000000
+global.super_bomb_p2 = 0
+global.weapon_item_p2 = false
+global.subweapon_item_p2 = false
+global.combo_timer_p2 = 300
+global.point_combo_timer_p2 = 300
+global.no_hit_count_p2 = 0
+global.no_miss_count_p2 = 0
+
+global.boss = false
+global.final_boss = false
+global.scrolling = true
+global.boss_alert = false
+global.boss_hp = 0
+global.boss_name = ""
+global.boss_shot_pattern = 0
+global.boss_sub_image = 0
+global.boss_form = 0
+global.space = true
+global.name_timer = 1800
+global.default_combo_timer = 180
+
+data_load();
+if global.sfx!=0 show=1; else show=0;
+if global.music!=0 show=1; else show=0;
+if global.voiceover!=0 show=1; else show=0;
+if global.difficulty!=0 show=1; else show=0;
+if global.number_of_credits!=0 show=1; else show=0;
+if global.free!=0 show=1; else show=0;
+if global.life!=0 show=1; else show=0;
+if global.screen_mode!=0 show=1; else show=0;
+if global.show_tutorial!=0 show=1; else show=0;
+if global.language!=0 show=1; else show=0;
+if global.hi_score!=0 show=1; else show=0;
+if global.number_of_bombs!=0 show=1; else show=0;
+if global.number_of_rounds!=0 show=1; else show=0;
+if global.stage_unlock!=0 show=1; else show=0;
+if global.unlock!=0 show=1; else show=0;
+if global.stage_number!=0 show=1; else show=0;
+if global.stage_number_score_attack!=0 show=1; else show=0;
+if global.stage_number_boss_rush!=0 show=1; else show=0;
+if global.stage_number_coop!=0 show=1; else show=0;
+if global.stage_number_score_attack_coop!=0 show=1; else show=0;
+if global.stage_number_boss_rush_coop!=0 show=1; else show=0;
+if global.stage_number_score_battle!=0 show=1; else show=0;
+if global.stage_number_multi!=0 show=1; else show=0;
+if global.stage_number_score_attack_multi!=0 show=1; else show=0;
+if global.stage_number_boss_rush_multi!=0 show=1; else show=0;
+if global.stage_number_score_battle_multi!=0 show=1; else show=0;
+if global.tcp_ip!=0 show=1; else show=0;
+if global.stage_number_same!=0 show=1; else show=0;
+if global.stage_number_score_attack_same!=0 show=1; else show=0;
+if global.stage_number_boss_rush_same!=0 show=1; else show=0;
+if global.stage_number_score_battle_same!=0 show=1; else show=0;
+if global.port_size!=0 show=1; else show=0;
+
+script_execute(bullet_speed_per_difficulty)
+
+if global.arcade_platform == true
+{
+    if global.demo_sound!=0 show=1; else show=0;
+    global.credit = global.arcade_credits
+}
+
+if global.screen_mode = 0 then window_set_fullscreen(false)
+if global.screen_mode = 1 then window_set_fullscreen(true)

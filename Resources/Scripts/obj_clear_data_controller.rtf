@@ -1,0 +1,511 @@
+{\rtf1\ansi\ansicpg1252\deff0\deflang1033{\fonttbl{\f0\fnil MS Sans Serif;}}
+\viewkind4\uc1\pard\b\f0\fs24 Information about object: obj_clear_data_controller
+\par \b0\fs16 
+\par Sprite: <no sprite>
+\par Solid: false
+\par Visible: true
+\par Depth: -100
+\par Persistent: false
+\par Parent: <no parent>
+\par Mask: <same as sprite>
+\par 
+\par \b Create Event:
+\par \b0 set variable press_start to 0
+\par execute code:
+\par 
+\par //Variables for the audio settings menu
+\par yes = ""
+\par no = ""
+\par 
+\par yes_select = ""
+\par no_select = ""
+\par 
+\par up = 0
+\par down = 0
+\par left = 0
+\par right = 0
+\par input_cursor_change = 0
+\par 
+\par global.count = 0
+\par global.select = 0
+\par global.enter = 0
+\par 
+\par stop sound music_stage_1
+\par stop sound music_stage_2
+\par stop sound music_stage_3
+\par stop sound music_stage_4
+\par stop sound music_stage_5
+\par stop sound music_stage_6
+\par stop sound music_stage_7
+\par stop sound music_stage_8
+\par stop sound music_stage_clear
+\par stop sound music_boss
+\par stop sound music_demo
+\par stop sound music_intro
+\par stop sound music_ending
+\par stop sound music_ranking
+\par stop sound music_game_over
+\par set Alarm 0 to 1
+\par 
+\par \b Alarm Event for alarm 0:
+\par \b0 set the score to 0
+\par set the number of lives to global.life
+\par execute code:
+\par 
+\par global.score_p2 = 0
+\par global.life_p2 = global.life
+\par global.cursor_appear = 0
+\par 
+\par 
+\par \b Alarm Event for alarm 1:
+\par \b0 if global.set_default is equal to 0
+\par       go to room rm_options_menu with transition effect <no effect>
+\par if global.set_default is equal to 1
+\par       go to room rm_options_menu with transition effect <no effect>
+\par 
+\par \b Alarm Event for alarm 2:
+\par \b0 set variable press_start to 0
+\par 
+\par \b Alarm Event for alarm 3:
+\par \b0 go to room rm_options_menu with transition effect <no effect>
+\par 
+\par \b End Step Event:
+\par \b0 execute code:
+\par 
+\par if global.clear_data = 0
+\par \{
+\par     yes = "YES"
+\par     yes_select = "-->"
+\par \}
+\par else
+\par \{
+\par     yes = ""
+\par     yes_select = ""
+\par \}
+\par if global.clear_data = 1
+\par \{
+\par     no = "NO"
+\par     no_select = "-->"
+\par \}
+\par else
+\par \{
+\par     no = ""
+\par     no_select = ""
+\par \}
+\par 
+\par 
+\par \b Keyboard Event for <Up> Key:
+\par \b0 if down is equal to 0
+\par       if press_start is equal to 0
+\par             set variable up to 1
+\par if input_cursor_change is equal to 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.clear_data relative to -1
+\par if up is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.clear_data relative to -1
+\par             set variable input_cursor_change to 3
+\par if global.clear_data is smaller than 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.clear_data to 1
+\par 
+\par \b Keyboard Event for <Down> Key:
+\par \b0 if up is equal to 0
+\par       if press_start is equal to 0
+\par             set variable down to 1
+\par if input_cursor_change is equal to 0
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.clear_data relative to 1
+\par if down is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.clear_data relative to 1
+\par             set variable input_cursor_change to 3
+\par if global.clear_data is larger than 1
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.clear_data to 0
+\par 
+\par \b Keyboard Event for S-key Key:
+\par \b0 if up is equal to 0
+\par       if press_start is equal to 0
+\par             set variable down to 1
+\par if input_cursor_change is equal to 0
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.clear_data relative to 1
+\par if down is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.clear_data relative to 1
+\par             set variable input_cursor_change to 3
+\par if global.clear_data is larger than 1
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.clear_data to 0
+\par 
+\par \b Keyboard Event for W-key Key:
+\par \b0 if down is equal to 0
+\par       if press_start is equal to 0
+\par             set variable up to 1
+\par if input_cursor_change is equal to 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.clear_data relative to -1
+\par if up is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.clear_data relative to -1
+\par             set variable input_cursor_change to 3
+\par if global.clear_data is smaller than 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.clear_data to 1
+\par 
+\par \b Keyboard Event for Keypad 2 Key:
+\par \b0 if up is equal to 0
+\par       if press_start is equal to 0
+\par             set variable down to 1
+\par if input_cursor_change is equal to 0
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.clear_data relative to 1
+\par if down is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.clear_data relative to 1
+\par             set variable input_cursor_change to 3
+\par if global.clear_data is larger than 1
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.clear_data to 0
+\par 
+\par \b Keyboard Event for Keypad 8 Key:
+\par \b0 if down is equal to 0
+\par       if press_start is equal to 0
+\par             set variable up to 1
+\par if input_cursor_change is equal to 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.clear_data relative to -1
+\par if up is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.clear_data relative to -1
+\par             set variable input_cursor_change to 3
+\par if global.clear_data is smaller than 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.clear_data to 1
+\par 
+\par \b Draw Event:
+\par \b0 set the font for drawing text to font_small_font_big and align center
+\par set the drawing color to 8404992
+\par execute code:
+\par 
+\par draw_text(view_xview + 257, view_yview + 169, "YOU WANT TO CLEAR ALL DATA IN THIS GAME?");
+\par draw_text(view_xview + 257, view_yview + 417, "UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor    Z/K/SPACE/ENTER - Confirm#ESC/X/L/BACKSPACE - Back");
+\par 
+\par set the drawing color to 16777215
+\par execute code:
+\par 
+\par draw_text(view_xview + 256, view_yview + 168, "YOU WANT TO CLEAR ALL DATA IN THIS GAME?");
+\par draw_text(view_xview + 256, view_yview + 416, "UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor    Z/K/SPACE/ENTER - Confirm#ESC/X/L/BACKSPACE - Back");
+\par 
+\par set the font for drawing text to font_small_font_big and align left
+\par set the drawing color to 8404992
+\par execute code:
+\par 
+\par draw_text(view_xview + 193, view_yview + 209, "YES#NO");
+\par 
+\par set the drawing color to 33023
+\par execute code:
+\par 
+\par draw_text(view_xview + 193, view_yview + 209, string(yes) + "#" + string(no));
+\par draw_text(view_xview + 161, view_yview + 209, string(yes_select) + "#" + string(no_select));
+\par 
+\par set the drawing color to 16777215
+\par execute code:
+\par 
+\par draw_text(view_xview + 192, view_yview + 208, "YES#NO");
+\par draw_text(view_xview + 160, view_yview + 208, string(yes_select) + "#" + string(no_select));
+\par 
+\par 
+\par \b Key Press Event for <Backspace> Key:
+\par \b0 if press_start is equal to 0
+\par       create instance of object obj_count at position (0,0)
+\par       set variable press_start to 1
+\par       set Alarm 3 to 1
+\par 
+\par \b Key Press Event for <Enter> Key:
+\par \b0 if press_start is equal to 0
+\par       if global.clear_data is equal to 0
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par global.hi_score = 500000
+\par global.stage_unlock = 0
+\par global.unlock = 0
+\par 
+\par global.stage_number = 0
+\par global.stage_number_score_attack = 1
+\par global.stage_number_boss_rush = 0
+\par 
+\par global.stage_number_coop = 0
+\par global.stage_number_score_attack_coop = 1
+\par global.stage_number_boss_rush_coop = 0
+\par global.stage_number_score_battle = 1
+\par 
+\par global.stage_number_multi = 0
+\par global.stage_number_score_attack_multi = 1
+\par global.stage_number_boss_rush_multi = 0
+\par global.stage_number_score_battle_multi = 1
+\par 
+\par data_save("hi_score",global.hi_score);
+\par data_save("number_of_stages_unlocked",global.stage_unlock);
+\par data_save("unlock",global.unlock);
+\par 
+\par data_save("stage_number",global.stage_number);
+\par data_save("stage_number_score_attack",global.stage_number_score_attack);
+\par data_save("stage_number_boss_rush",global.stage_number_boss_rush);
+\par data_save("stage_number_coop",global.stage_number_coop);
+\par data_save("stage_number_score_attack_coop",global.stage_number_score_attack_coop);
+\par data_save("stage_number_boss_rush_coop",global.stage_number_boss_rush_coop);
+\par data_save("stage_number_score_battle",global.stage_number_score_battle);
+\par data_save("stage_number_multi",global.stage_number_multi);
+\par data_save("stage_number_score_attack_multi",global.stage_number_score_attack_multi);
+\par data_save("stage_number_boss_rush_multi",global.stage_number_boss_rush_multi);
+\par data_save("stage_number_score_battle_multi",global.stage_number_score_battle_multi);
+\par 
+\par             clear the highscore table
+\par             execute script script_highscore_fill with arguments (10000,0,0,0,0)
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.clear_data is equal to 1
+\par             set variable press_start to 1
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for <Escape> Key:
+\par \b0 if press_start is equal to 0
+\par       create instance of object obj_count at position (0,0)
+\par       set variable press_start to 1
+\par       set Alarm 3 to 1
+\par 
+\par \b Key Press Event for <Space> Key:
+\par \b0 if press_start is equal to 0
+\par       if global.clear_data is equal to 0
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par global.hi_score = 500000
+\par global.stage_unlock = 0
+\par global.unlock = 0
+\par 
+\par global.stage_number = 0
+\par global.stage_number_score_attack = 1
+\par global.stage_number_boss_rush = 0
+\par 
+\par global.stage_number_coop = 0
+\par global.stage_number_score_attack_coop = 1
+\par global.stage_number_boss_rush_coop = 0
+\par global.stage_number_score_battle = 1
+\par 
+\par global.stage_number_multi = 0
+\par global.stage_number_score_attack_multi = 1
+\par global.stage_number_boss_rush_multi = 0
+\par global.stage_number_score_battle_multi = 1
+\par 
+\par data_save("hi_score",global.hi_score);
+\par data_save("number_of_stages_unlocked",global.stage_unlock);
+\par data_save("unlock",global.unlock);
+\par 
+\par data_save("stage_number",global.stage_number);
+\par data_save("stage_number_score_attack",global.stage_number_score_attack);
+\par data_save("stage_number_boss_rush",global.stage_number_boss_rush);
+\par data_save("stage_number_coop",global.stage_number_coop);
+\par data_save("stage_number_score_attack_coop",global.stage_number_score_attack_coop);
+\par data_save("stage_number_boss_rush_coop",global.stage_number_boss_rush_coop);
+\par data_save("stage_number_score_battle",global.stage_number_score_battle);
+\par data_save("stage_number_multi",global.stage_number_multi);
+\par data_save("stage_number_score_attack_multi",global.stage_number_score_attack_multi);
+\par data_save("stage_number_boss_rush_multi",global.stage_number_boss_rush_multi);
+\par data_save("stage_number_score_battle_multi",global.stage_number_score_battle_multi);
+\par 
+\par             clear the highscore table
+\par             execute script script_highscore_fill with arguments (10000,0,0,0,0)
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.clear_data is equal to 1
+\par             set variable press_start to 1
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for K-key Key:
+\par \b0 if press_start is equal to 0
+\par       if global.clear_data is equal to 0
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par global.hi_score = 500000
+\par global.stage_unlock = 0
+\par global.unlock = 0
+\par 
+\par global.stage_number = 0
+\par global.stage_number_score_attack = 1
+\par global.stage_number_boss_rush = 0
+\par 
+\par global.stage_number_coop = 0
+\par global.stage_number_score_attack_coop = 1
+\par global.stage_number_boss_rush_coop = 0
+\par global.stage_number_score_battle = 1
+\par 
+\par global.stage_number_multi = 0
+\par global.stage_number_score_attack_multi = 1
+\par global.stage_number_boss_rush_multi = 0
+\par global.stage_number_score_battle_multi = 1
+\par 
+\par data_save("hi_score",global.hi_score);
+\par data_save("number_of_stages_unlocked",global.stage_unlock);
+\par data_save("unlock",global.unlock);
+\par 
+\par data_save("stage_number",global.stage_number);
+\par data_save("stage_number_score_attack",global.stage_number_score_attack);
+\par data_save("stage_number_boss_rush",global.stage_number_boss_rush);
+\par data_save("stage_number_coop",global.stage_number_coop);
+\par data_save("stage_number_score_attack_coop",global.stage_number_score_attack_coop);
+\par data_save("stage_number_boss_rush_coop",global.stage_number_boss_rush_coop);
+\par data_save("stage_number_score_battle",global.stage_number_score_battle);
+\par data_save("stage_number_multi",global.stage_number_multi);
+\par data_save("stage_number_score_attack_multi",global.stage_number_score_attack_multi);
+\par data_save("stage_number_boss_rush_multi",global.stage_number_boss_rush_multi);
+\par data_save("stage_number_score_battle_multi",global.stage_number_score_battle_multi);
+\par 
+\par             clear the highscore table
+\par             execute script script_highscore_fill with arguments (10000,0,0,0,0)
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.clear_data is equal to 1
+\par             set variable press_start to 1
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for L-key Key:
+\par \b0 if press_start is equal to 0
+\par       create instance of object obj_count at position (0,0)
+\par       set variable press_start to 1
+\par       set Alarm 3 to 1
+\par 
+\par \b Key Press Event for X-key Key:
+\par \b0 if press_start is equal to 0
+\par       create instance of object obj_count at position (0,0)
+\par       set variable press_start to 1
+\par       set Alarm 3 to 1
+\par 
+\par \b Key Press Event for Z-key Key:
+\par \b0 if press_start is equal to 0
+\par       if global.clear_data is equal to 0
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par global.hi_score = 500000
+\par global.stage_unlock = 0
+\par global.unlock = 0
+\par 
+\par global.stage_number = 0
+\par global.stage_number_score_attack = 1
+\par global.stage_number_boss_rush = 0
+\par 
+\par global.stage_number_coop = 0
+\par global.stage_number_score_attack_coop = 1
+\par global.stage_number_boss_rush_coop = 0
+\par global.stage_number_score_battle = 1
+\par 
+\par global.stage_number_multi = 0
+\par global.stage_number_score_attack_multi = 1
+\par global.stage_number_boss_rush_multi = 0
+\par global.stage_number_score_battle_multi = 1
+\par 
+\par data_save("hi_score",global.hi_score);
+\par data_save("number_of_stages_unlocked",global.stage_unlock);
+\par data_save("unlock",global.unlock);
+\par 
+\par data_save("stage_number",global.stage_number);
+\par data_save("stage_number_score_attack",global.stage_number_score_attack);
+\par data_save("stage_number_boss_rush",global.stage_number_boss_rush);
+\par data_save("stage_number_coop",global.stage_number_coop);
+\par data_save("stage_number_score_attack_coop",global.stage_number_score_attack_coop);
+\par data_save("stage_number_boss_rush_coop",global.stage_number_boss_rush_coop);
+\par data_save("stage_number_score_battle",global.stage_number_score_battle);
+\par data_save("stage_number_multi",global.stage_number_multi);
+\par data_save("stage_number_score_attack_multi",global.stage_number_score_attack_multi);
+\par data_save("stage_number_boss_rush_multi",global.stage_number_boss_rush_multi);
+\par data_save("stage_number_score_battle_multi",global.stage_number_score_battle_multi);
+\par 
+\par             clear the highscore table
+\par             execute script script_highscore_fill with arguments (10000,0,0,0,0)
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.clear_data is equal to 1
+\par             set variable press_start to 1
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Release Event for <Up> Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for <Down> Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for S-key Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for W-key Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 2 Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 8 Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par }
+ 

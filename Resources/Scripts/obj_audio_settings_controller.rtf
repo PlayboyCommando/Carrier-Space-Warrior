@@ -1,0 +1,2139 @@
+{\rtf1\ansi\ansicpg1252\deff0\deflang1033{\fonttbl{\f0\fnil MS Sans Serif;}}
+\viewkind4\uc1\pard\b\f0\fs24 Information about object: obj_audio_settings_controller
+\par \b0\fs16 
+\par Sprite: <no sprite>
+\par Solid: false
+\par Visible: true
+\par Depth: -100
+\par Persistent: false
+\par Parent: <no parent>
+\par Mask: <same as sprite>
+\par 
+\par \b Create Event:
+\par \b0 set variable press_start to 0
+\par execute code:
+\par 
+\par //Variables for the audio settings menu
+\par music_option = ""
+\par sound = ""
+\par music_test_option = ""
+\par sound_test_option = ""
+\par back = ""
+\par 
+\par music_option_switch = ""
+\par sound_switch = ""
+\par 
+\par music_option_switch_select = ""
+\par sound_switch_select = ""
+\par 
+\par music_test_select = ""
+\par sound_test_select = ""
+\par 
+\par music_option_select = ""
+\par sound_select = ""
+\par music_test_option_select = ""
+\par sound_test_option_select = ""
+\par back_select = ""
+\par 
+\par audio_option_check = ""
+\par 
+\par up = 0
+\par down = 0
+\par left = 0
+\par right = 0
+\par input_cursor_change = 0
+\par 
+\par global.count = 0
+\par global.select = 0
+\par global.enter = 0
+\par 
+\par stop sound music_stage_1
+\par stop sound music_stage_2
+\par stop sound music_stage_3
+\par stop sound music_stage_4
+\par stop sound music_stage_5
+\par stop sound music_stage_6
+\par stop sound music_stage_7
+\par stop sound music_stage_8
+\par stop sound music_stage_clear
+\par stop sound music_boss
+\par stop sound music_demo
+\par stop sound music_intro
+\par stop sound music_ending
+\par stop sound music_ranking
+\par stop sound music_game_over
+\par set Alarm 0 to 1
+\par 
+\par \b Alarm Event for alarm 0:
+\par \b0 set the score to 0
+\par set the number of lives to global.life
+\par execute code:
+\par 
+\par global.score_p2 = 0
+\par global.life_p2 = global.life
+\par global.cursor_appear = 0
+\par 
+\par 
+\par \b Alarm Event for alarm 1:
+\par \b0 execute code:
+\par 
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 0
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(music_intro)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 1
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 2
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(music_stage_1)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 3
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(music_stage_2)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 4
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 5
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(music_stage_3)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 6
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(music_stage_4)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 7
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(music_stage_5)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 8
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(music_stage_6)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 9
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 10
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(music_stage_7)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 11
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(music_stage_8)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 12
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(music_boss)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 13
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 14
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(music_stage_clear)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 15
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(music_demo)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 16
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(music_game_over)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 17
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(music_ending)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 18
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 19
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(music_ranking)
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if global.music_test = 20
+\par     if global.music = 0
+\par     \{
+\par         sound_stop_all()
+\par     \}
+\par \}
+\par 
+\par execute code:
+\par 
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 0
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_player_shot)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 1
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_player_powerup)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 2
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_extra_life)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 3
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_hit)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 4
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_missile_explosion)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 5
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_count)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 6
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_bomb_throw)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 7
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(snd_laser_beam)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 8
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_loop(snd_wave_laser)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 9
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_thrust)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 10
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_medal_get)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 11
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_select)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 12
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_enter)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 13
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_player_hit)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 14
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_player_explosion)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 15
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_small_explosion_1)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 16
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_small_explosion_2)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 17
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_thermonuclear_bomb)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 18
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_big_explosion_1)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 19
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_big_explosion_2)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 20
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_big_explosion_3)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 21
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_missile)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 22
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_napalm_missile)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 23
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_enemy_bullet)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 24
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_enemy_bullet_2)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 25
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_enemy_bullet_3)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 26
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_enemy_laser)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 27
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_missile_hit)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 28
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_shield_get)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 29
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par         sound_play(snd_bomb_get)
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if global.sound_test = 30
+\par     if global.sfx = 0
+\par     \{
+\par         sound_stop_all()
+\par     \}
+\par \}
+\par 
+\par if global.audio_setting is smaller than 4
+\par       set Alarm 2 to 1
+\par if global.audio_setting is equal to 4
+\par       go to room rm_options_menu with transition effect <no effect>
+\par 
+\par \b Alarm Event for alarm 2:
+\par \b0 set variable press_start to 0
+\par 
+\par \b Alarm Event for alarm 3:
+\par \b0 go to room rm_options_menu with transition effect <no effect>
+\par 
+\par \b End Step Event:
+\par \b0 execute code:
+\par 
+\par if global.music = 0
+\par \{
+\par     music_option_switch = "ON"
+\par \}
+\par if global.music = 1
+\par \{
+\par     music_option_switch = "OFF"
+\par \}
+\par if global.sfx = 0
+\par \{
+\par     sound_switch = "ON"
+\par \}
+\par if global.sfx = 1
+\par \{
+\par     sound_switch = "OFF"
+\par \}
+\par 
+\par if global.audio_setting = 0
+\par \{
+\par     music_option = "MUSIC"
+\par     music_option_select = "-->"
+\par     music_option_switch_select = string(music_option_switch)
+\par \}
+\par else
+\par \{
+\par     music_option = ""
+\par     music_option_select = ""
+\par     music_option_switch_select = ""
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     sound = "SOUND EFFECTS"
+\par     sound_select = "-->"
+\par     sound_switch_select = string(sound_switch)
+\par \}
+\par else
+\par \{
+\par     sound = ""
+\par     sound_select = ""
+\par     sound_switch_select = ""
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     music_test_option = "MUSIC TEST"
+\par     music_test_option_select = "-->"
+\par     music_test_select = string(global.music_test)
+\par \}
+\par else
+\par \{
+\par     music_test_option = ""
+\par     music_test_option_select = ""
+\par     music_test_select = ""
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     sound_test_option = "SOUND TEST"
+\par     sound_test_option_select = "-->"
+\par     sound_test_select = string(global.sound_test)
+\par \}
+\par else
+\par \{
+\par     sound_test_option = ""
+\par     sound_test_option_select = ""
+\par     sound_test_select = ""
+\par \}
+\par if global.audio_setting = 4
+\par \{
+\par     back = "BACK"
+\par     back_select = "-->"
+\par \}
+\par else
+\par \{
+\par     back = ""
+\par     back_select = ""
+\par \}
+\par 
+\par if global.audio_setting = 0
+\par \{
+\par     audio_option_check = "#UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor#LEFT/RIGHT/Z/K/NUM 4/NUM 6/SPACE/ENTER - Change#ESC/X/L/BACKSPACE - Back"
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     audio_option_check = "#UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor#LEFT/RIGHT/Z/K/NUM 4/NUM 6/SPACE/ENTER - Change#ESC/X/L/BACKSPACE - Back"
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     audio_option_check = "UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor    #LEFT/RIGHT/A/D/NUM 4/NUM 6 - Select#Z/K/SPACE/ENTER - Play     X/L - Stop#ESC/BACKSPACE - Back"
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     audio_option_check = "UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor    #LEFT/RIGHT/A/D/NUM 4/NUM 6 - Select#Z/K/SPACE/ENTER - Play     X/L - Stop#ESC/BACKSPACE - Back"
+\par \}
+\par if global.audio_setting = 4
+\par \{
+\par     audio_option_check = "##UP/DOWN/W/S/NUM 8/NUM 2 - Move Cursor    Z/K/SPACE/ENTER - Confirm#ESC/X/L/BACKSPACE - Back"
+\par \}
+\par 
+\par 
+\par \b Keyboard Event for <Left> Key:
+\par \b0 execute code:
+\par 
+\par if right = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         left = 1
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music += -1
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx += -1
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music_test += -1
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sound_test += -1
+\par     \}
+\par \}
+\par if left = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if left = 1
+\par     if global.music < 0
+\par     if press_start = 0
+\par     \{
+\par         global.music = 1
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if left = 1
+\par     if global.sfx < 0
+\par     if press_start = 0
+\par     \{
+\par         global.sfx = 1
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music_test += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if left = 1
+\par     if global.music_test < 0
+\par     if press_start = 0
+\par     \{
+\par         global.music_test = 20
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sound_test += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if left = 1
+\par     if global.sound_test < 0
+\par     if press_start = 0
+\par     \{
+\par         global.sound_test = 30
+\par     \}
+\par \}
+\par 
+\par if global.audio_setting = 0 then data_save("music_option",global.music);
+\par if global.audio_setting = 1 then data_save("sound_effects",global.sfx);
+\par 
+\par 
+\par \b Keyboard Event for <Up> Key:
+\par \b0 if down is equal to 0
+\par       if press_start is equal to 0
+\par             set variable up to 1
+\par if input_cursor_change is equal to 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.audio_setting relative to -1
+\par if up is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.audio_setting relative to -1
+\par             set variable input_cursor_change to 3
+\par if global.audio_setting is smaller than 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.audio_setting to 4
+\par 
+\par \b Keyboard Event for <Right> Key:
+\par \b0 execute code:
+\par 
+\par if left = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         right = 1
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music_test += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sound_test += 1
+\par     \}
+\par \}
+\par if right = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if right = 1
+\par     if global.music > 1
+\par     if press_start = 0
+\par     \{
+\par         global.music = 0
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if right = 1
+\par     if global.sfx > 1
+\par     if press_start = 0
+\par     \{
+\par         global.sfx = 0
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music_test += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if right = 1
+\par     if global.music_test > 20
+\par     if press_start = 0
+\par     \{
+\par         global.music_test = 0
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sound_test += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if right = 1
+\par     if global.sound_test > 30
+\par     if press_start = 0
+\par     \{
+\par         global.sound_test = 0
+\par     \}
+\par \}
+\par 
+\par if global.audio_setting = 0 then data_save("music_option",global.music);
+\par if global.audio_setting = 1 then data_save("sound_effects",global.sfx);
+\par 
+\par 
+\par \b Keyboard Event for <Down> Key:
+\par \b0 if up is equal to 0
+\par       if press_start is equal to 0
+\par             set variable down to 1
+\par if input_cursor_change is equal to 0
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.audio_setting relative to 1
+\par if down is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.audio_setting relative to 1
+\par             set variable input_cursor_change to 3
+\par if global.audio_setting is larger than 4
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.audio_setting to 0
+\par 
+\par \b Keyboard Event for A-key Key:
+\par \b0 execute code:
+\par 
+\par if right = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         left = 1
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music += -1
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx += -1
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music_test += -1
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sound_test += -1
+\par     \}
+\par \}
+\par if left = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if left = 1
+\par     if global.music < 0
+\par     if press_start = 0
+\par     \{
+\par         global.music = 1
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if left = 1
+\par     if global.sfx < 0
+\par     if press_start = 0
+\par     \{
+\par         global.sfx = 1
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music_test += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if left = 1
+\par     if global.music_test < 0
+\par     if press_start = 0
+\par     \{
+\par         global.music_test = 20
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sound_test += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if left = 1
+\par     if global.sound_test < 0
+\par     if press_start = 0
+\par     \{
+\par         global.sound_test = 30
+\par     \}
+\par \}
+\par 
+\par if global.audio_setting = 0 then data_save("music_option",global.music);
+\par if global.audio_setting = 1 then data_save("sound_effects",global.sfx);
+\par 
+\par 
+\par \b Keyboard Event for D-key Key:
+\par \b0 execute code:
+\par 
+\par if left = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         right = 1
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music_test += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sound_test += 1
+\par     \}
+\par \}
+\par if right = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if right = 1
+\par     if global.music > 1
+\par     if press_start = 0
+\par     \{
+\par         global.music = 0
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if right = 1
+\par     if global.sfx > 1
+\par     if press_start = 0
+\par     \{
+\par         global.sfx = 0
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music_test += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if right = 1
+\par     if global.music_test > 20
+\par     if press_start = 0
+\par     \{
+\par         global.music_test = 0
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sound_test += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if right = 1
+\par     if global.sound_test > 30
+\par     if press_start = 0
+\par     \{
+\par         global.sound_test = 0
+\par     \}
+\par \}
+\par 
+\par if global.audio_setting = 0 then data_save("music_option",global.music);
+\par if global.audio_setting = 1 then data_save("sound_effects",global.sfx);
+\par 
+\par 
+\par \b Keyboard Event for S-key Key:
+\par \b0 if up is equal to 0
+\par       if press_start is equal to 0
+\par             set variable down to 1
+\par if input_cursor_change is equal to 0
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.audio_setting relative to 1
+\par if down is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.audio_setting relative to 1
+\par             set variable input_cursor_change to 3
+\par if global.audio_setting is larger than 4
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.audio_setting to 0
+\par 
+\par \b Keyboard Event for W-key Key:
+\par \b0 if down is equal to 0
+\par       if press_start is equal to 0
+\par             set variable up to 1
+\par if input_cursor_change is equal to 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.audio_setting relative to -1
+\par if up is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.audio_setting relative to -1
+\par             set variable input_cursor_change to 3
+\par if global.audio_setting is smaller than 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.audio_setting to 4
+\par 
+\par \b Keyboard Event for Keypad 2 Key:
+\par \b0 if up is equal to 0
+\par       if press_start is equal to 0
+\par             set variable down to 1
+\par if input_cursor_change is equal to 0
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.audio_setting relative to 1
+\par if down is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.audio_setting relative to 1
+\par             set variable input_cursor_change to 3
+\par if global.audio_setting is larger than 4
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.audio_setting to 0
+\par 
+\par \b Keyboard Event for Keypad 4 Key:
+\par \b0 execute code:
+\par 
+\par if right = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         left = 1
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music += -1
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx += -1
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music_test += -1
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if left = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sound_test += -1
+\par     \}
+\par \}
+\par if left = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if left = 1
+\par     if global.music < 0
+\par     if press_start = 0
+\par     \{
+\par         global.music = 1
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if left = 1
+\par     if global.sfx < 0
+\par     if press_start = 0
+\par     \{
+\par         global.sfx = 1
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music_test += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if left = 1
+\par     if global.music_test < 0
+\par     if press_start = 0
+\par     \{
+\par         global.music_test = 20
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sound_test += -1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if left = 1
+\par     if global.sound_test < 0
+\par     if press_start = 0
+\par     \{
+\par         global.sound_test = 30
+\par     \}
+\par \}
+\par 
+\par if global.audio_setting = 0 then data_save("music_option",global.music);
+\par if global.audio_setting = 1 then data_save("sound_effects",global.sfx);
+\par 
+\par 
+\par \b Keyboard Event for Keypad 6 Key:
+\par \b0 execute code:
+\par 
+\par if left = 0
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         right = 1
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music_test += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if right = 1
+\par     if input_cursor_change = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sound_test += 1
+\par     \}
+\par \}
+\par if right = 1
+\par \{
+\par     if press_start = 0
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if right = 1
+\par     if global.music > 1
+\par     if press_start = 0
+\par     \{
+\par         global.music = 0
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if right = 1
+\par     if global.sfx > 1
+\par     if press_start = 0
+\par     \{
+\par         global.sfx = 0
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music_test += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 2
+\par \{
+\par     if right = 1
+\par     if global.music_test > 20
+\par     if press_start = 0
+\par     \{
+\par         global.music_test = 0
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if input_cursor_change > 6
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sound_test += 1
+\par         input_cursor_change = 3
+\par     \}
+\par \}
+\par if global.audio_setting = 3
+\par \{
+\par     if right = 1
+\par     if global.sound_test > 30
+\par     if press_start = 0
+\par     \{
+\par         global.sound_test = 0
+\par     \}
+\par \}
+\par 
+\par if global.audio_setting = 0 then data_save("music_option",global.music);
+\par if global.audio_setting = 1 then data_save("sound_effects",global.sfx);
+\par 
+\par 
+\par \b Keyboard Event for Keypad 8 Key:
+\par \b0 if down is equal to 0
+\par       if press_start is equal to 0
+\par             set variable up to 1
+\par if input_cursor_change is equal to 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.audio_setting relative to -1
+\par if up is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.audio_setting relative to -1
+\par             set variable input_cursor_change to 3
+\par if global.audio_setting is smaller than 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.audio_setting to 4
+\par 
+\par \b Draw Event:
+\par \b0 set the font for drawing text to font_small_font_big and align center
+\par set the drawing color to 8404992
+\par execute code:
+\par 
+\par draw_text(view_xview + 257, view_yview + 169, "AUDIO SETTINGS");
+\par draw_text(view_xview + 257, view_yview + 391, string(audio_option_check));
+\par 
+\par set the drawing color to 16777215
+\par execute code:
+\par 
+\par draw_text(view_xview + 256, view_yview + 168, "AUDIO SETTINGS");
+\par draw_text(view_xview + 256, view_yview + 390, string(audio_option_check));
+\par 
+\par set the font for drawing text to font_small_font_big and align left
+\par set the drawing color to 8404992
+\par execute code:
+\par 
+\par draw_text(view_xview + 161, view_yview + 209, "MUSIC#SOUND EFFECTS#MUSIC TEST#SOUND TEST#BACK");
+\par 
+\par set the drawing color to 33023
+\par execute code:
+\par 
+\par draw_text(view_xview + 161, view_yview + 209, string(music_option) + "#" + string(sound) + "#" + string(music_test_option) + "#" + string(sound_test_option) + "#" + string(back));
+\par draw_text(view_xview + 129, view_yview + 209, string(music_option_select) + "#" + string(sound_select) + "#" + string(music_test_option_select) + "#" + string(sound_test_option_select) + "#" + string(back_select));
+\par 
+\par set the drawing color to 16777215
+\par execute code:
+\par 
+\par draw_text(view_xview + 160, view_yview + 208, "MUSIC#SOUND EFFECTS#MUSIC TEST#SOUND TEST#BACK");
+\par draw_text(view_xview + 128, view_yview + 208, string(music_option_select) + "#" + string(sound_select) + "#" + string(music_test_option_select) + "#" + string(sound_test_option_select) + "#" + string(back_select));
+\par 
+\par set the font for drawing text to font_small_font_big and align right
+\par set the drawing color to 8404992
+\par execute code:
+\par 
+\par draw_text(view_xview + 353, view_yview + 209, string(music_option_switch) + "#" + string(sound_switch) + "#" + string(global.music_test) + "#" + string(global.sound_test));
+\par 
+\par set the drawing color to 33023
+\par execute code:
+\par 
+\par draw_text(view_xview + 353, view_yview + 209, string(music_option_switch_select) + "#" + string(sound_switch_select) + "#" + string(music_test_select) + "#" + string(sound_test_select));
+\par 
+\par set the drawing color to 16777215
+\par execute code:
+\par 
+\par draw_text(view_xview + 352, view_yview + 208, string(music_option_switch) + "#" + string(sound_switch) + "#" + string(global.music_test) + "#" + string(global.sound_test));
+\par 
+\par 
+\par \b Key Press Event for <Backspace> Key:
+\par \b0 if press_start is equal to 0
+\par       create instance of object obj_count at position (0,0)
+\par       set variable press_start to 1
+\par       execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par       set Alarm 3 to 1
+\par 
+\par \b Key Press Event for <Enter> Key:
+\par \b0 execute code:
+\par 
+\par if global.audio_setting = 0
+\par \{
+\par     if global.music = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music = 1
+\par         data_save("music_option",global.music);
+\par         exit;
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if global.music = 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music = 0
+\par         data_save("music_option",global.music);
+\par         exit;
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if global.sfx = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx = 1
+\par         data_save("sound_effects",global.sfx);
+\par         exit;
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if global.sfx = 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx = 0
+\par         data_save("sound_effects",global.sfx);
+\par         exit;
+\par     \}
+\par \}
+\par 
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 0
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 1
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 2
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 3
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 4
+\par             set variable press_start to 1
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for <Escape> Key:
+\par \b0 if press_start is equal to 0
+\par       create instance of object obj_count at position (0,0)
+\par       set variable press_start to 1
+\par       execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par       set Alarm 3 to 1
+\par 
+\par \b Key Press Event for <Space> Key:
+\par \b0 execute code:
+\par 
+\par if global.audio_setting = 0
+\par \{
+\par     if global.music = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music = 1
+\par         data_save("music_option",global.music);
+\par         exit;
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if global.music = 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music = 0
+\par         data_save("music_option",global.music);
+\par         exit;
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if global.sfx = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx = 1
+\par         data_save("sound_effects",global.sfx);
+\par         exit;
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if global.sfx = 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx = 0
+\par         data_save("sound_effects",global.sfx);
+\par         exit;
+\par     \}
+\par \}
+\par 
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 0
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 1
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 2
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 3
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 4
+\par             set variable press_start to 1
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for <Up> Key:
+\par \b0 if global.music is equal to 0
+\par       if global.audio_setting is not equal to 2
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par if global.sfx is equal to 0
+\par       if global.audio_setting is not equal to 3
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par 
+\par \b Key Press Event for <Down> Key:
+\par \b0 if global.music is equal to 0
+\par       if global.audio_setting is not equal to 2
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par if global.sfx is equal to 0
+\par       if global.audio_setting is not equal to 3
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par 
+\par \b Key Press Event for K-key Key:
+\par \b0 execute code:
+\par 
+\par if global.audio_setting = 0
+\par \{
+\par     if global.music = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music = 1
+\par         data_save("music_option",global.music);
+\par         exit;
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if global.music = 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music = 0
+\par         data_save("music_option",global.music);
+\par         exit;
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if global.sfx = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx = 1
+\par         data_save("sound_effects",global.sfx);
+\par         exit;
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if global.sfx = 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx = 0
+\par         data_save("sound_effects",global.sfx);
+\par         exit;
+\par     \}
+\par \}
+\par 
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 0
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 1
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 2
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 3
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 4
+\par             set variable press_start to 1
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for L-key Key:
+\par \b0 if press_start is equal to 0
+\par       if global.audio_setting is equal to 0
+\par             create instance of object obj_count at position (0,0)
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par             set Alarm 3 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 1
+\par             create instance of object obj_count at position (0,0)
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par             set Alarm 3 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 2
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par             set Alarm 2 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 3
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par             set Alarm 2 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 4
+\par             create instance of object obj_count at position (0,0)
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par             set Alarm 3 to 1
+\par 
+\par \b Key Press Event for X-key Key:
+\par \b0 if press_start is equal to 0
+\par       if global.audio_setting is equal to 0
+\par             create instance of object obj_count at position (0,0)
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par             set Alarm 3 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 1
+\par             create instance of object obj_count at position (0,0)
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par             set Alarm 3 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 2
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par             set Alarm 2 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 3
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par             set Alarm 2 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 4
+\par             create instance of object obj_count at position (0,0)
+\par             set variable press_start to 1
+\par             execute code:
+\par 
+\par sound_stop_all()
+\par 
+\par             set Alarm 3 to 1
+\par 
+\par \b Key Press Event for Z-key Key:
+\par \b0 execute code:
+\par 
+\par if global.audio_setting = 0
+\par \{
+\par     if global.music = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music = 1
+\par         data_save("music_option",global.music);
+\par         exit;
+\par     \}
+\par \}
+\par if global.audio_setting = 0
+\par \{
+\par     if global.music = 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.music = 0
+\par         data_save("music_option",global.music);
+\par         exit;
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if global.sfx = 0
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx = 1
+\par         data_save("sound_effects",global.sfx);
+\par         exit;
+\par     \}
+\par \}
+\par if global.audio_setting = 1
+\par \{
+\par     if global.sfx = 1
+\par     if press_start = 0
+\par     \{
+\par         instance_create(x, y, obj_select)
+\par         global.sfx = 0
+\par         data_save("sound_effects",global.sfx);
+\par         exit;
+\par     \}
+\par \}
+\par 
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 0
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 1
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 2
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 3
+\par             set variable press_start to 1
+\par             set Alarm 1 to 1
+\par if press_start is equal to 0
+\par       if global.audio_setting is equal to 4
+\par             set variable press_start to 1
+\par             create instance of object obj_enter at position (0,0)
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Release Event for <Left> Key:
+\par \b0 if global.audio_setting is not equal to 4
+\par       set variable left to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for <Up> Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for <Right> Key:
+\par \b0 if global.audio_setting is not equal to 4
+\par       set variable right to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for <Down> Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for A-key Key:
+\par \b0 if global.audio_setting is not equal to 4
+\par       set variable left to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for D-key Key:
+\par \b0 if global.audio_setting is not equal to 4
+\par       set variable right to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for S-key Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for W-key Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 2 Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 4 Key:
+\par \b0 if global.audio_setting is not equal to 4
+\par       set variable left to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 6 Key:
+\par \b0 if global.audio_setting is not equal to 4
+\par       set variable right to 0
+\par       set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 8 Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par }
+ 

@@ -1,0 +1,259 @@
+{\rtf1\ansi\ansicpg1252\deff0\deflang1033{\fonttbl{\f0\fnil MS Sans Serif;}}
+\viewkind4\uc1\pard\b\f0\fs24 Information about object: obj_options_menu_controller
+\par \b0\fs16 
+\par Sprite: <no sprite>
+\par Solid: false
+\par Visible: true
+\par Depth: -100
+\par Persistent: false
+\par Parent: <no parent>
+\par Mask: <same as sprite>
+\par 
+\par \b Create Event:
+\par \b0 set variable press_start to 0
+\par execute code:
+\par 
+\par //Variables for the arcade mode menu
+\par audio = ""
+\par video = ""
+\par game_settings = ""
+\par set_default = ""
+\par clear_data = ""
+\par back = ""
+\par 
+\par audio_select = ""
+\par video_select = ""
+\par game_settings_select = ""
+\par set_default_select = ""
+\par clear_data_select = ""
+\par back_select = ""
+\par 
+\par up = 0
+\par down = 0
+\par left = 0
+\par right = 0
+\par input_cursor_change = 0
+\par 
+\par global.count = 0
+\par global.select = 0
+\par global.enter = 0
+\par 
+\par stop sound music_stage_1
+\par stop sound music_stage_2
+\par stop sound music_stage_3
+\par stop sound music_stage_4
+\par stop sound music_stage_5
+\par stop sound music_stage_6
+\par stop sound music_stage_7
+\par stop sound music_stage_8
+\par stop sound music_stage_clear
+\par stop sound music_boss
+\par stop sound music_demo
+\par stop sound music_intro
+\par stop sound music_ending
+\par stop sound music_ranking
+\par stop sound music_game_over
+\par set Alarm 0 to 1
+\par 
+\par \b Alarm Event for alarm 0:
+\par \b0 set the score to 0
+\par set the number of lives to global.life
+\par execute code:
+\par 
+\par global.score_p2 = 0
+\par global.life_p2 = global.life
+\par global.cursor_appear = 0
+\par 
+\par 
+\par \b Alarm Event for alarm 1:
+\par \b0 if global.option is equal to 0
+\par       go to room rm_audio_options with transition effect <no effect>
+\par if global.option is equal to 5
+\par       go to room rm_main_menu with transition effect <no effect>
+\par 
+\par \b Alarm Event for alarm 2:
+\par \b0 set variable press_start to 1
+\par 
+\par \b Alarm Event for alarm 3:
+\par \b0 go to room rm_main_menu with transition effect <no effect>
+\par 
+\par \b End Step Event:
+\par \b0 execute code:
+\par 
+\par if global.option = 0
+\par \{
+\par     audio = "AUDIO"
+\par     audio_select = "-->"
+\par \}
+\par else
+\par \{
+\par     audio = ""
+\par     audio_select = ""
+\par \}
+\par if global.option = 1
+\par \{
+\par     video = "VIDEO"
+\par     video_select = "-->"
+\par \}
+\par else
+\par \{
+\par     video = ""
+\par     video_select = ""
+\par \}
+\par if global.option = 2
+\par \{
+\par     game_settings = "GAME SETTINGS"
+\par     game_settings_select = "-->"
+\par \}
+\par else
+\par \{
+\par     game_settings = ""
+\par     game_settings_select = ""
+\par \}
+\par if global.option = 3
+\par \{
+\par     set_default = "SET DEFAULT"
+\par     set_default_select = "-->"
+\par \}
+\par else
+\par \{
+\par     set_default = ""
+\par     set_default_select = ""
+\par \}
+\par if global.option = 4
+\par \{
+\par     clear_data = "CLEAR DATA"
+\par     clear_data_select = "-->"
+\par \}
+\par else
+\par \{
+\par     clear_data = ""
+\par     clear_data_select = ""
+\par \}
+\par if global.option = 5
+\par \{
+\par     back = "BACK"
+\par     back_select = "-->"
+\par \}
+\par else
+\par \{
+\par     back = ""
+\par     back_select = ""
+\par \}
+\par 
+\par 
+\par \b Keyboard Event for <Up> Key:
+\par \b0 if down is equal to 0
+\par       if press_start is equal to 0
+\par             set variable up to 1
+\par if input_cursor_change is equal to 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.option relative to -1
+\par if up is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.option relative to -1
+\par             set variable input_cursor_change to 3
+\par if global.option is smaller than 0
+\par       if up is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.option to 5
+\par 
+\par \b Keyboard Event for <Down> Key:
+\par \b0 if up is equal to 0
+\par       if press_start is equal to 0
+\par             set variable down to 1
+\par if input_cursor_change is equal to 0
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.option relative to 1
+\par if down is equal to 1
+\par       if press_start is equal to 0
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if press_start is equal to 0
+\par             create instance of object obj_select at position (0,0)
+\par             set variable global.option relative to 1
+\par             set variable input_cursor_change to 3
+\par if global.option is larger than 5
+\par       if down is equal to 1
+\par             if press_start is equal to 0
+\par             set variable global.option to 0
+\par 
+\par \b Draw Event:
+\par \b0 set the font for drawing text to font_small_font_big and align center
+\par set the drawing color to 8404992
+\par execute code:
+\par 
+\par draw_text(view_xview + 257, view_yview + 169, "OPTIONS");
+\par draw_text(view_xview + 257, view_yview + 417, "UP/DOWN/W/S - Move Cursor    Z/K/SPACE/ENTER - Confirm#LEFT/RIGHT/A/D/NUM 8/NUM 2 - Select   ESC/X/L/BACKSPACE - Back");
+\par 
+\par set the drawing color to 16777215
+\par execute code:
+\par 
+\par draw_text(view_xview + 256, view_yview + 168, "OPTIONS");
+\par draw_text(view_xview + 256, view_yview + 416, "UP/DOWN/W/S - Move Cursor    Z/K/SPACE/ENTER - Confirm#LEFT/RIGHT/A/D/NUM 8/NUM 2 - Select   ESC/X/L/BACKSPACE - Back");
+\par 
+\par set the font for drawing text to font_small_font_big and align left
+\par set the drawing color to 8404992
+\par execute code:
+\par 
+\par draw_text(view_xview + 193, view_yview + 209, "ARCADE#SCORE ATTACK (COMING SOON)#BOSS RUSH (COMING SOON)#BACK");
+\par 
+\par set the drawing color to 33023
+\par execute code:
+\par 
+\par draw_text(view_xview + 193, view_yview + 209, string(arcade) + "#" + string(score_attack_mode) + "#" + string(boss_rush_play) + "#" + string(back));
+\par draw_text(view_xview + 161, view_yview + 209, string(arcade_select) + "#" + string(score_attack_mode_select) + "#" + string(boss_rush_play_select) + "#" + string(back_select));
+\par 
+\par set the drawing color to 16777215
+\par execute code:
+\par 
+\par draw_text(view_xview + 192, view_yview + 208, "ARCADE#SCORE ATTACK (COMING SOON)#BOSS RUSH (COMING SOON)#BACK");
+\par draw_text(view_xview + 160, view_yview + 208, string(arcade_select) + "#" + string(score_attack_mode_select) + "#" + string(boss_rush_play_select) + "#" + string(back_select));
+\par 
+\par 
+\par \b Key Press Event for <Enter> Key:
+\par \b0 if press_start is equal to 0
+\par       set variable press_start to 1
+\par       create instance of object obj_count at position (0,0)
+\par       set Alarm 1 to 1
+\par 
+\par \b Key Press Event for <Escape> Key:
+\par \b0 if press_start is equal to 0
+\par       create instance of object obj_count at position (0,0)
+\par       set variable press_start to 1
+\par       set Alarm 3 to 1
+\par 
+\par \b Key Release Event for <Up> Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for <Down> Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for S-key Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for W-key Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 2 Key:
+\par \b0 set variable down to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for Keypad 8 Key:
+\par \b0 set variable up to 0
+\par set variable input_cursor_change to 0
+\par 
+\par }
+ 

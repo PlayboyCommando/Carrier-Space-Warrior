@@ -1,0 +1,5043 @@
+{\rtf1\ansi\ansicpg1252\deff0\deflang1033{\fonttbl{\f0\fnil MS Sans Serif;}}
+\viewkind4\uc1\pard\b\f0\fs24 Information about object: obj_controller
+\par \b0\fs16 
+\par Sprite: <no sprite>
+\par Solid: false
+\par Visible: true
+\par Depth: -100
+\par Persistent: false
+\par Parent: <no parent>
+\par Mask: <same as sprite>
+\par 
+\par \b Create Event:
+\par \b0 stop sound music_stage_clear
+\par stop sound music_boss
+\par stop sound music_demo
+\par stop sound music_intro
+\par stop sound music_game_over
+\par stop sound snd_laser_beam
+\par stop sound snd_wave_laser
+\par execute code:
+\par 
+\par bomb_stock = ""
+\par dialogue = 0
+\par countdown = 9
+\par cont = ""
+\par contcheck = 0
+\par cred = ""
+\par stage_number = ""
+\par stage_number_check = 0
+\par stage_name = ""
+\par stage_name_check = 0
+\par game_over = 0
+\par player_one_button = 0
+\par player_two_button = 0
+\par out_of_life = 0
+\par continue_play = 0
+\par continue_play_p1 = 0
+\par continue_play_p2 = 0
+\par player_left_p1 = 0
+\par player_left_p2 = 0
+\par simul = 0
+\par player_entry = 0
+\par player_entry_p2 = 0
+\par player_word_value = 0
+\par player_word_value_p2 = 0
+\par player_name_countdown = 1801
+\par player_name_countdown_p2 = 1801
+\par player_key_appear = 0
+\par player_key_appear_p2 = 0
+\par player_name_input = ""
+\par player_name_input_p2 = ""
+\par player_word = "A"
+\par player_word_p2 = "A"
+\par player_name = ""
+\par player_name_p2 = ""
+\par player_name_delete = ""
+\par player_name_delete_p2 = ""
+\par player_name_length = 0
+\par player_name_length_p2 = 0
+\par player_name_entry = ""
+\par player_name_entry_p2 = ""
+\par player_name_cursor = "_"
+\par player_name_cursor_p2 = "_"
+\par player_name_end = 0
+\par player_name_end_p2 = 0
+\par global.cursor_appear = 0
+\par input_cursor_change = 0
+\par input_cursor_change_p2 = 0
+\par left = 0
+\par left_p2 = 0
+\par right = 0
+\par right_p2 = 0
+\par player_name_enter = 0
+\par player_name_enter_p2 = 0
+\par player_name_halt = 0
+\par player_name_halt_p2 = 0
+\par end_game = 0
+\par player_board_entry = 0
+\par player_board_countdown = 1801
+\par game_over_music = 0
+\par score_place = ""
+\par score_place_p2 = ""
+\par highscore_entry = 0
+\par highscore_entry_p2 = 0
+\par player_entry_message = ""
+\par player_entry_message_p2 = ""
+\par player_score_message = ""
+\par player_score_message_p2 = ""
+\par player_entry_screen = ""
+\par player_entry_screen_p2 = ""
+\par player_score_screen = ""
+\par player_score_screen_p2 = ""
+\par player_title = ""
+\par player_title_p2 = ""
+\par score_place_entry = score_place
+\par score_place_entry_p2 = score_place_p2
+\par score_place_appear = ""
+\par score_place_appear_p2 = ""
+\par highscore_enter = 0
+\par highscore_enter_p2 = 0
+\par highscore_enter_end = 0
+\par highscore_enter_end_p2 = 0
+\par player_entry_co_op = 0
+\par game_over_value = 5
+\par press_once = 0
+\par wait_once = 0
+\par highscore_entry_end = 0
+\par highscore_entry_end_p2 = 0
+\par countdown_p1 = 9
+\par countdown_p2 = 9
+\par 
+\par dialogue_p1 = 0
+\par cont_p1 = 0
+\par contcheck_p1 = 0
+\par score_check = ""
+\par life_check = ""
+\par shield_check = ""
+\par bomb_check = ""
+\par player_check = 0
+\par dialogue_check_p1 = ""
+\par player_dialogue = "P1: "
+\par game_over_p1 = 0
+\par combo_p1 = ""
+\par medal_combo_p1 = ""
+\par 
+\par bomb_stock_p2 = ""
+\par dialogue_p2 = 0
+\par cont_p2 = 0
+\par contcheck_p2 = 0
+\par score_check_p2 = ""
+\par life_check_p2 = ""
+\par shield_check_p2 = ""
+\par bomb_check_p2 = ""
+\par player_check_p2 = 0
+\par dialogue_check_p2 = ""
+\par player_dialogue_p2 = "P2: "
+\par game_over_p2 = 0
+\par combo_p2 = ""
+\par medal_combo_p2 = ""
+\par 
+\par if global.game_over_name_entered = 0
+\par \{
+\par     countdown_p1 = 9
+\par \}
+\par if global.game_over_name_entered_p2 = 0
+\par \{
+\par     countdown_p2 = 9
+\par \}
+\par if global.game_over_name_entered = 1
+\par \{
+\par     countdown_p1 = -1
+\par \}
+\par if global.game_over_name_entered_p2 = 1
+\par \{
+\par     countdown_p2 = -1
+\par \}
+\par 
+\par global.small_explosion = 0
+\par global.big_explosion = 0
+\par global.boss_explosion = 0
+\par global.missile_explosion = 0
+\par global.missile_launch = 0
+\par global.burst_missile = 0
+\par global.player_explosion = 0
+\par global.player_hit = 0
+\par global.enemy_hit = 0
+\par global.laser = 0
+\par global.wave_laser = 0
+\par global.player_shot = 0
+\par global.enemy_shot = 0
+\par global.enemy_big_shot = 0
+\par global.enemy_laser = 0
+\par global.bomb_fall = 0
+\par global.nuke = 0
+\par global.coin = 0
+\par global.powerup_get = 0
+\par global.life_get = 0
+\par global.bomb_get = 0
+\par global.shield_get = 0
+\par global.count = 0
+\par global.select = 0
+\par global.enter = 0
+\par global.enemy_large_shot = 0
+\par 
+\par global.scroll = -1
+\par global.pos_scroll = 1
+\par global.scrollx = 1
+\par global.neg_scrollx = -1
+\par global.complete = 0
+\par 
+\par global.combo = 0
+\par global.last_combo = 0
+\par global.point_combo = 0
+\par global.last_point_combo = 0
+\par global.bomb_drop = 0
+\par global.max_combo = 0
+\par global.max_point_combo = 0
+\par global.silver_medal = 0
+\par global.gold_medal = 0
+\par global.star_medal = 0
+\par global.enemy_destroyed = 0
+\par global.item_collect = 0
+\par global.medal = 0
+\par global.total = 0
+\par global.no_miss = 0
+\par global.no_hit = 0
+\par global.bomb_total = 0
+\par 
+\par global.combo_score = global.combo * 250
+\par global.point_combo_score = global.point_combo * 500
+\par global.next_stage = 0
+\par global.player_start = 0
+\par 
+\par global.combo_p2 = 0
+\par global.last_combo_p2 = 0
+\par global.point_combo_p2 = 0
+\par global.last_point_combo_p2 = 0
+\par global.bomb_drop_p2 = 0
+\par global.max_combo_p2 = 0
+\par global.max_point_combo_p2 = 0
+\par global.silver_medal_p2 = 0
+\par global.gold_medal_p2 = 0
+\par global.star_medal_p2 = 0
+\par global.enemy_destroyed_p2 = 0
+\par global.item_collect_p2 = 0
+\par global.medal_p2 = 0
+\par global.total_p2 = 0
+\par global.no_miss_p2 = 0
+\par global.no_hit_p2 = 0
+\par global.bomb_total_p2 = 0
+\par global.combo_score_p2 = global.combo_p2 * 250
+\par global.point_combo_score_p2 = global.point_combo_p2 * 500
+\par global.next_stage_p2 = 0
+\par global.player_start_p2 = 0
+\par 
+\par create instance of object obj_enemy_creator at position (view_xview + 128,view_yview + 112)
+\par create instance of object obj_item_destroyer at position (view_xview + 128,view_yview + 240)
+\par create instance of object obj_fader_in at relative position (view_xview + 128,view_yview + 112)
+\par create instance of object obj_player_ship_missile at relative position (0,0)
+\par create instance of object obj_player_2_ship_missile at relative position (0,0)
+\par create instance of object obj_player_1_enemy_checker at relative position (0,0)
+\par create instance of object obj_player_2_enemy_checker at relative position (0,0)
+\par create instance of object obj__player_1_enemy_checker_reverse at position (view_xview + 128,view_yview + 112)
+\par create instance of object obj__player_2_enemy_checker_reverse at position (view_xview + 128,view_yview + 112)
+\par set Alarm 0 to 1
+\par set Alarm 7 to 1
+\par set Alarm 9 to 1
+\par set Alarm 10 to 1
+\par 
+\par \b Alarm Event for alarm 0:
+\par \b0 if out_of_life is equal to 0
+\par       set Alarm 7 to 1
+\par if dialogue is equal to 0
+\par       set Alarm 0 to 1
+\par If lives are smaller than 0
+\par       if global.player_one is equal to 1
+\par             set variable global.player_one_active to 0
+\par             set variable out_of_life to 1
+\par             set variable continue_play_p1 to 1
+\par if global.life_p2 is smaller than 0
+\par       if global.player_two is equal to 1
+\par             set variable global.player_two_active to 0
+\par             set variable out_of_life to 1
+\par             set variable continue_play_p2 to 1
+\par If lives are smaller than 0
+\par       if global.player_one is equal to 1
+\par             if global.credit is smaller than 1
+\par             if global.player_over is equal to 0
+\par             set variable global.player_over to 1
+\par if global.life_p2 is smaller than 0
+\par       if global.player_two is equal to 1
+\par             if global.credit is smaller than 1
+\par             if global.player_over_p2 is equal to 0
+\par             set variable global.player_over_p2 to 1
+\par if dialogue is equal to 1
+\par       set Alarm 1 to 30
+\par if global.game_over_name_entered is equal to 0
+\par       if dialogue is equal to 1
+\par             set variable countdown_p1 to 9
+\par if global.game_over_name_entered_p2 is equal to 0
+\par       if dialogue is equal to 1
+\par             set variable countdown_p2 to 9
+\par if global.game_over_name_entered is equal to 1
+\par       if dialogue is equal to 1
+\par             set variable countdown_p1 to -1
+\par if global.game_over_name_entered_p2 is equal to 1
+\par       if dialogue is equal to 1
+\par             set variable countdown_p2 to -1
+\par if global.credit is smaller than 0
+\par       if game_over is equal to 0
+\par             if global.co_op is equal to 0
+\par             stop sound music_stage_1
+\par             stop sound music_stage_2
+\par             stop sound music_stage_3
+\par             stop sound music_stage_4
+\par             stop sound music_stage_5
+\par             stop sound music_stage_6
+\par             stop sound music_stage_7
+\par             stop sound music_stage_8
+\par             stop sound music_stage_clear
+\par             stop sound music_boss
+\par             stop sound music_demo
+\par             stop sound music_intro
+\par             stop sound music_ending
+\par             stop sound music_ranking
+\par             set variable dialogue to 3
+\par             set variable global.over to 1
+\par             set variable game_over to 1
+\par             set variable contcheck to 0
+\par             set Alarm 2 to 30
+\par if global.credit is smaller than 0
+\par       if game_over is equal to 0
+\par             if global.co_op is equal to 1
+\par             stop sound music_stage_1
+\par             stop sound music_stage_2
+\par             stop sound music_stage_3
+\par             stop sound music_stage_4
+\par             stop sound music_stage_5
+\par             stop sound music_stage_6
+\par             stop sound music_stage_7
+\par             stop sound music_stage_8
+\par             stop sound music_stage_clear
+\par             stop sound music_boss
+\par             stop sound music_demo
+\par             stop sound music_intro
+\par             stop sound music_ending
+\par             stop sound music_ranking
+\par             set variable dialogue to 3
+\par             set variable global.over to 1
+\par             set variable game_over to 1
+\par             set variable contcheck to 0
+\par             set Alarm 2 to 30
+\par 
+\par \b Alarm Event for alarm 1:
+\par \b0 if dialogue is equal to 1
+\par       set Alarm 1 to 30
+\par       set variable countdown relative to -1
+\par if countdown is smaller than 0
+\par       if game_over is equal to 0
+\par             if end_game is equal to 0
+\par             set variable contcheck to 0
+\par             set variable dialogue to 3
+\par             set variable global.over to 1
+\par             set variable game_over to 1
+\par             set Alarm 1 to 1
+\par if countdown is smaller than 0
+\par       if game_over is equal to 1
+\par             if player_entry is equal to 1
+\par             if end_game is equal to 0
+\par             set Alarm 1 to 1
+\par if countdown is smaller than 0
+\par       if game_over is equal to 1
+\par             if player_entry_p2 is equal to 1
+\par             if end_game is equal to 0
+\par             set Alarm 1 to 1
+\par if countdown is smaller than 0
+\par       if game_over is equal to 1
+\par             if player_entry is equal to 1
+\par             if player_entry_p2 is equal to 1
+\par             if end_game is equal to 0
+\par             set Alarm 1 to 1
+\par if countdown is smaller than 0
+\par       if player_entry is equal to 0
+\par             if player_entry_p2 is equal to 0
+\par             if end_game is equal to 0
+\par             if game_over is equal to 1
+\par             stop sound music_stage_1
+\par             stop sound music_stage_2
+\par             stop sound music_stage_3
+\par             stop sound music_stage_4
+\par             stop sound music_stage_5
+\par             stop sound music_stage_6
+\par             stop sound music_stage_7
+\par             stop sound music_stage_8
+\par             stop sound music_stage_clear
+\par             stop sound music_boss
+\par             stop sound music_demo
+\par             stop sound music_intro
+\par             stop sound music_ending
+\par             stop sound music_ranking
+\par             set variable contcheck to 0
+\par             set variable dialogue to 3
+\par             set variable global.over to 1
+\par             set variable game_over to 1
+\par             set variable end_game to 1
+\par             set Alarm 2 to 30
+\par 
+\par \b Alarm Event for alarm 2:
+\par \b0 if end_game is equal to 1
+\par       if game_over is equal to 1
+\par             if game_over_value is larger than 3
+\par             set variable dialogue to 2
+\par             set Alarm 2 to 450
+\par if game_over_value is larger than 3
+\par       if dialogue is equal to 2
+\par             set variable game_over_value relative to -1
+\par if player_entry_co_op is equal to 0
+\par       if score is not larger than highscore_value(10)
+\par             if global.score_p2 is not larger than highscore_value(10)
+\par             set variable player_entry_co_op to 1
+\par if player_entry_co_op is equal to 0
+\par       if score is larger than highscore_value(10)
+\par             if global.score_p2 is larger than highscore_value(10)
+\par             set variable player_entry_co_op to 1
+\par if dialogue is equal to 2
+\par       if game_over_value is equal to 3
+\par             if player_entry_co_op is equal to 1
+\par             if score is larger than highscore_value(10)
+\par             if global.score_p2 is larger than highscore_value(10)
+\par             if game_over is equal to 1
+\par             if player_board_entry is equal to 0
+\par             set variable player_board_entry to 1
+\par             set variable dialogue to 4
+\par             set variable game_over_value relative to -1
+\par             set Alarm 2 to 1
+\par if dialogue is equal to 2
+\par       if game_over_value is equal to 3
+\par             if player_entry_co_op is equal to 0
+\par             if score is larger than highscore_value(10)
+\par             if game_over is equal to 1
+\par             if player_board_entry is equal to 0
+\par             set variable player_board_entry to 1
+\par             set variable dialogue to 4
+\par             set variable game_over_value relative to -1
+\par             set Alarm 2 to 1
+\par if dialogue is equal to 2
+\par       if game_over_value is equal to 3
+\par             if player_entry_co_op is equal to 0
+\par             if global.score_p2 is larger than highscore_value(10)
+\par             if game_over is equal to 1
+\par             if player_board_entry is equal to 0
+\par             set variable player_board_entry to 1
+\par             set variable dialogue to 4
+\par             set variable game_over_value relative to -1
+\par             set Alarm 2 to 1
+\par if game_over_value is equal to 3
+\par       if dialogue is equal to 2
+\par             if player_entry_co_op is equal to 1
+\par             if score is not larger than highscore_value(10)
+\par             if global.score_p2 is not larger than highscore_value(10)
+\par             if game_over is equal to 1
+\par             if player_board_entry is equal to 0
+\par             set time line tl_not_highscore_fade at position 0, Start Immediately and Don't Loop
+\par             create instance of object obj_fader_out at relative position (view_xview + 128,view_yview + 112)
+\par if game_over_value is equal to 3
+\par       if dialogue is equal to 2
+\par             if player_entry_co_op is equal to 0
+\par             if score is not larger than highscore_value(10)
+\par             if game_over is equal to 1
+\par             if player_board_entry is equal to 0
+\par             set time line tl_not_highscore_fade at position 0, Start Immediately and Don't Loop
+\par             create instance of object obj_fader_out at relative position (view_xview + 128,view_yview + 112)
+\par if game_over_value is equal to 3
+\par       if dialogue is equal to 2
+\par             if player_entry_co_op is equal to 0
+\par             if global.score_p2 is not larger than highscore_value(10)
+\par             if game_over is equal to 1
+\par             if player_board_entry is equal to 0
+\par             set time line tl_not_highscore_fade at position 0, Start Immediately and Don't Loop
+\par             create instance of object obj_fader_out at relative position (view_xview + 128,view_yview + 112)
+\par If lives are smaller than 0
+\par       if player_board_entry is equal to 1
+\par             if score is larger than highscore_value(10)
+\par             if highscore_entry is equal to 0
+\par             execute code:
+\par 
+\par global.powerup = 0
+\par global.missile_powerup = 0
+\par global.weapon = 0
+\par global.shield = 100
+\par global.missile = 0
+\par global.missile_type = 0
+\par global.missile_side = 0
+\par global.ammo = 2
+\par global.subweapon = 0
+\par global.bomb = global.number_of_bombs
+\par global.bomb_total = 0
+\par global.combo = 0
+\par global.last_combo = 0
+\par global.point_combo = 0
+\par global.last_point_combo = 0
+\par global.bomb_drop = 0
+\par global.max_combo = 0
+\par global.max_point_combo = 0
+\par global.silver_medal = 0
+\par global.gold_medal = 0
+\par global.star_medal = 0
+\par global.enemy_destroyed = 0
+\par global.item_collect = 0
+\par global.medal = 0
+\par global.total = 0
+\par global.no_miss = 0
+\par global.no_hit = 0
+\par global.no_continue = 0
+\par global.continue_count = 0
+\par global.bomb_use = 0
+\par global.max_combo_all = 0
+\par global.max_point_combo_all = 0
+\par global.last_max_combo_all = 0
+\par global.last_max_point_combo_all = 0
+\par global.enemy_destroyed_all = 0
+\par global.item_collect_all = 0
+\par global.medal_all = 0
+\par global.hit = 0
+\par global.life_lost = 0
+\par global.no_miss_all = 0
+\par global.no_hit_all = 0
+\par highscore_entry = 1
+\par player_name_entry = player_name_input
+\par 
+\par             set Alarm 2 to 1
+\par if global.life_p2 is smaller than 0
+\par       if player_board_entry is equal to 1
+\par             if global.score_p2 is larger than highscore_value(10)
+\par             if highscore_entry_p2 is equal to 0
+\par             execute code:
+\par 
+\par global.powerup_p2 = 0
+\par global.missile_powerup_p2 = 0
+\par global.weapon_p2 = 0
+\par global.shield_p2 = 100
+\par global.missile_p2 = 0
+\par global.missile_type_p2 = 0
+\par global.missile_side_p2 = 0
+\par global.ammo_p2 = 2
+\par global.subweapon_p2 = 0
+\par global.bomb_p2 = global.number_of_bombs
+\par global.bomb_total_p2 = 0
+\par global.combo_p2 = 0
+\par global.last_combo_p2 = 0
+\par global.point_combo_p2 = 0
+\par global.last_point_combo_p2 = 0
+\par global.bomb_drop_p2 = 0
+\par global.max_combo_p2 = 0
+\par global.max_point_combo_p2 = 0
+\par global.silver_medal_p2 = 0
+\par global.gold_medal_p2 = 0
+\par global.star_medal_p2 = 0
+\par global.enemy_destroyed_p2 = 0
+\par global.item_collect_p2 = 0
+\par global.medal_p2 = 0
+\par global.total_p2 = 0
+\par global.no_miss_p2 = 0
+\par global.no_hit_p2 = 0
+\par global.no_continue_p2 = 0
+\par global.continue_count_p2 = 0
+\par global.bomb_use_p2 = 0
+\par global.max_combo_all_p2 = 0
+\par global.max_point_combo_all_p2 = 0
+\par global.last_max_combo_all_p2 = 0
+\par global.last_max_point_combo_all_p2 = 0
+\par global.enemy_destroyed_all_p2 = 0
+\par global.item_collect_all_p2 = 0
+\par global.medal_all_p2 = 0
+\par global.hit_p2 = 0
+\par global.life_lost_p2 = 0
+\par global.no_miss_all_p2 = 0
+\par global.no_hit_all_p2 = 0
+\par global.player_over_p2 = 0
+\par highscore_entry_p2 = 1
+\par player_name_entry_p2 = player_name_input_p2
+\par 
+\par             set Alarm 2 to 1
+\par if dialogue is equal to 4
+\par       if highscore_entry is equal to 1
+\par             if highscore_entry_p2 is equal to 1
+\par             if player_board_entry is equal to 1
+\par             if player_entry_co_op is equal to 1
+\par             execute code:
+\par 
+\par player_entry_message = "Please enter your name."
+\par player_entry_message_p2 = "Please enter your name."
+\par player_score_message = "P1 SCORE: " + string(player_score_screen)
+\par player_score_message_p2 = "P2 SCORE: " + string(player_score_screen_p2)
+\par player_entry_screen = string(player_name_entry)
+\par player_entry_screen_p2 = string(player_name_entry_p2)
+\par player_score_screen = string(score)
+\par player_score_screen_p2 = string(global.score_p2)
+\par player_title = "PLAYER 1"
+\par player_title_p2 = "PLAYER 2"
+\par 
+\par if dialogue is equal to 4
+\par       if highscore_entry is equal to 1
+\par             if player_board_entry is equal to 1
+\par             if player_entry_co_op is equal to 0
+\par             execute code:
+\par 
+\par player_entry_message = "Please enter your name."
+\par player_score_message = "P1 SCORE: " + string(player_score_screen)
+\par player_entry_screen = string(player_name_entry)
+\par player_score_screen = string(score)
+\par player_title = "PLAYER 1"
+\par 
+\par if dialogue is equal to 4
+\par       if highscore_entry_p2 is equal to 1
+\par             if player_board_entry is equal to 1
+\par             if player_entry_co_op is equal to 0
+\par             execute code:
+\par 
+\par player_entry_message_p2 = "Please enter your name."
+\par player_score_message_p2 = "P2 SCORE: " + string(player_score_screen_p2)
+\par player_entry_screen_p2 = string(player_name_entry_p2)
+\par player_score_screen_p2 = string(global.score_p2)
+\par player_title_p2 = "PLAYER 2"
+\par 
+\par if player_board_entry is equal to 1
+\par       if highscore_enter_end is equal to 0
+\par             set variable player_board_countdown relative to -1
+\par             set Alarm 2 to 1
+\par if player_board_entry is equal to 1
+\par       if highscore_entry is equal to 1
+\par             if player_name_end is equal to 0
+\par             execute code:
+\par 
+\par player_name_entry = player_name + player_name_input
+\par 
+\par if player_board_entry is equal to 1
+\par       if highscore_entry_p2 is equal to 1
+\par             if player_name_end_p2 is equal to 0
+\par             execute code:
+\par 
+\par player_name_entry_p2 = player_name_p2 + player_name_input_p2
+\par 
+\par execute code:
+\par 
+\par if player_name_length > 0
+\par \{
+\par     if player_word_value < 84
+\par     if player_board_countdown < 0
+\par     if highscore_entry = 1
+\par     if player_name_end = 0
+\par     if player_name_enter = 0
+\par     if player_board_entry = 1
+\par     \{
+\par         player_name += player_word
+\par         player_name_length += 1
+\par     \}
+\par \}
+\par if player_name_length = 0
+\par \{
+\par     if player_word_value < 84
+\par     if player_board_countdown < 0
+\par     if highscore_entry = 1
+\par     if player_name_end = 0
+\par     if player_board_entry = 1
+\par     \{
+\par         player_name += player_word
+\par         player_name_length += 1
+\par     \}
+\par \}
+\par 
+\par if player_name_length_p2 = 0
+\par \{
+\par    if player_word_value_p2 < 84
+\par    if player_board_countdown < 0
+\par    if highscore_entry_p2 = 1
+\par    if player_name_end_p2 = 0
+\par    if player_board_entry = 1
+\par    \{
+\par       player_name_p2 += player_word_p2
+\par       player_name_length_p2 += 1
+\par    \}
+\par \}
+\par if player_name_length_p2 > 0
+\par \{
+\par    if player_word_value_p2 < 84
+\par    if player_board_countdown < 0
+\par    if highscore_entry_p2 = 1
+\par    if player_name_end_p2 = 0
+\par    if player_name_enter_p2 = 0
+\par    if player_board_entry = 1
+\par    \{
+\par       player_name_p2 += player_word_p2
+\par       player_name_length_p2 += 1
+\par    \}
+\par \}
+\par 
+\par if player_board_entry is equal to 1
+\par       if highscore_entry is equal to 1
+\par             if highscore_enter is equal to 1
+\par             if player_name_end is equal to 0
+\par             execute code:
+\par 
+\par player_name_entry = player_name
+\par player_name_entry += "Ed"
+\par player_name_end = 1
+\par player_key_appear = 0
+\par highscore_add(player_name, score);
+\par highscore_entry_end = 1
+\par player_word_value = 0
+\par 
+\par if player_board_entry is equal to 1
+\par       if highscore_entry_p2 is equal to 1
+\par             if highscore_enter_p2 is equal to 1
+\par             if player_name_end_p2 is equal to 0
+\par             execute code:
+\par 
+\par player_name_entry_p2 = player_name_p2
+\par player_name_entry_p2 += "Ed"
+\par player_name_end_p2 = 1
+\par player_key_appear_p2 = 0
+\par highscore_add(player_name_p2, global.score_p2);
+\par highscore_entry_end_p2 = 1
+\par player_word_value_p2 = 0
+\par 
+\par if player_board_entry is equal to 1
+\par       if highscore_entry is equal to 1
+\par             if player_board_countdown is smaller than 0
+\par             if player_name_end is equal to 0
+\par             if highscore_enter is equal to 0
+\par             execute code:
+\par 
+\par player_name_entry = player_name
+\par player_name_entry += "Ed"
+\par player_name_end = 1
+\par player_key_appear = 0
+\par highscore_add(player_name, score);
+\par highscore_entry_end = 1
+\par player_word_value = 0
+\par 
+\par if player_board_entry is equal to 1
+\par       if highscore_entry_p2 is equal to 1
+\par             if player_board_countdown is smaller than 0
+\par             if player_name_end_p2 is equal to 0
+\par             if highscore_enter_p2 is equal to 0
+\par             execute code:
+\par 
+\par player_name_entry_p2 = player_name_p2
+\par player_name_entry_p2 += "Ed"
+\par player_name_end_p2 = 1
+\par player_key_appear_p2 = 0
+\par highscore_add(player_name_p2, global.score_p2);
+\par highscore_entry_end_p2 = 1
+\par player_word_value_p2 = 0
+\par 
+\par if player_entry_co_op is equal to 1
+\par       if player_board_entry is equal to 1
+\par             if highscore_enter is equal to 1
+\par             if highscore_enter_p2 is equal to 1
+\par             if highscore_enter_end is equal to 0
+\par             if highscore_entry is equal to 1
+\par             if highscore_entry_p2 is equal to 1
+\par             set variable highscore_enter_end to 1
+\par             set variable player_board_countdown to -1
+\par if player_entry_co_op is equal to 0
+\par       if player_board_entry is equal to 1
+\par             if highscore_enter is equal to 1
+\par             if highscore_enter_end is equal to 0
+\par             if highscore_entry is equal to 1
+\par             set variable highscore_enter_end to 1
+\par             set variable player_board_countdown to -1
+\par if player_entry_co_op is equal to 0
+\par       if player_board_entry is equal to 1
+\par             if highscore_enter_p2 is equal to 1
+\par             if highscore_enter_end is equal to 0
+\par             if highscore_entry_p2 is equal to 1
+\par             set variable highscore_enter_end to 1
+\par             set variable player_board_countdown to -1
+\par if player_board_entry is equal to 1
+\par       if player_entry_co_op is equal to 1
+\par             if player_name_end is equal to 1
+\par             if player_name_end_p2 is equal to 1
+\par             set variable player_board_countdown relative to -1
+\par             set Alarm 2 to 1
+\par if player_board_entry is equal to 1
+\par       if player_entry_co_op is equal to 0
+\par             if player_name_end is equal to 1
+\par             set variable player_board_countdown relative to -1
+\par             set Alarm 2 to 1
+\par if player_board_entry is equal to 1
+\par       if player_entry_co_op is equal to 0
+\par             if player_name_end_p2 is equal to 1
+\par             set variable player_board_countdown relative to -1
+\par             set Alarm 2 to 1
+\par if highscore_entry is equal to 1
+\par       if highscore_entry_p2 is equal to 1
+\par             if player_board_entry is equal to 1
+\par             if player_board_countdown is smaller than -60
+\par             if highscore_enter_end is equal to 1
+\par             if player_entry_co_op is equal to 1
+\par             execute code:
+\par 
+\par highscore_entry = 0
+\par highscore_entry_p2 = 0
+\par game_over_value += -1
+\par dialogue = 5
+\par player_board_entry = 0
+\par score_place = ""
+\par player_entry_message = ""
+\par player_score_message = ""
+\par player_entry_screen = ""
+\par player_score_screen = ""
+\par player_title = ""
+\par player_name_end = 0
+\par player_name_enter = 0
+\par score_place_p2 = ""
+\par player_entry_message_p2 = ""
+\par player_score_message_p2 = ""
+\par player_entry_screen_p2 = ""
+\par player_score_screen_p2 = ""
+\par player_title_p2 = ""
+\par player_name_end_p2 = 0
+\par player_name_enter_p2 = 0
+\par highscore_enter_end = 0
+\par 
+\par             set Alarm 2 to 1
+\par if highscore_entry is equal to 1
+\par       if player_board_entry is equal to 1
+\par             if player_board_countdown is smaller than -60
+\par             if highscore_enter_end is equal to 1
+\par             if player_entry_co_op is equal to 0
+\par             execute code:
+\par 
+\par highscore_entry = 0
+\par game_over_value += -1
+\par dialogue = 5
+\par player_board_entry = 0
+\par score_place = ""
+\par player_entry_message = ""
+\par player_score_message = ""
+\par player_entry_screen = ""
+\par player_score_screen = ""
+\par player_title = ""
+\par player_name_end = 0
+\par player_name_enter = 0
+\par highscore_enter_end = 0
+\par 
+\par             set Alarm 2 to 1
+\par if highscore_entry_p2 is equal to 1
+\par       if player_board_entry is equal to 1
+\par             if player_board_countdown is smaller than -60
+\par             if highscore_enter_end is equal to 1
+\par             if player_entry_co_op is equal to 0
+\par             execute code:
+\par 
+\par highscore_entry_p2 = 0
+\par game_over_value += -1
+\par dialogue = 5
+\par player_board_entry = 0
+\par score_place_p2 = ""
+\par player_entry_message_p2 = ""
+\par player_score_message_p2 = ""
+\par player_entry_screen_p2 = ""
+\par player_score_screen_p2 = ""
+\par player_title_p2 = ""
+\par player_name_end_p2 = 0
+\par player_name_enter_p2 = 0
+\par highscore_enter_end = 0
+\par 
+\par             set Alarm 2 to 1
+\par if dialogue is equal to 5
+\par       if game_over_value is smaller than 3
+\par             set variable player_board_countdown to 1801
+\par             set variable game_over_value relative to -1
+\par             set Alarm 2 to 300
+\par if dialogue is equal to 5
+\par       if game_over_value is equal to 0
+\par             set time line tl_highscore_fade at position 0, Start Immediately and Don't Loop
+\par if global.music is equal to 0
+\par       if game_over_music is equal to 0
+\par             set variable game_over_music to 1
+\par             play sound music_game_over; looping: false
+\par 
+\par \b Alarm Event for alarm 3:
+\par \b0 set Alarm 0 to 2
+\par set variable global.player_start to 0
+\par if global.co_op is equal to 0
+\par       create instance of object obj_player_ship_fade at position (view_xview + 128,view_yview + 224)
+\par if global.co_op is equal to 1
+\par       create instance of object obj_player_ship_fade at position (view_xview + 64,view_yview + 224)
+\par 
+\par \b Alarm Event for alarm 4:
+\par \b0 set Alarm 0 to 2
+\par set variable global.player_start_p2 to 0
+\par if global.co_op is equal to 0
+\par       create instance of object obj_player_2_ship_fade at position (view_xview + 128,view_yview + 224)
+\par if global.co_op is equal to 1
+\par       create instance of object obj_player_2_ship_fade at position (view_xview + 192,view_yview + 224)
+\par 
+\par \b Alarm Event for alarm 5:
+\par \b0 execute code:
+\par 
+\par player_one_button = 0
+\par player_two_button = 0
+\par 
+\par 
+\par \b Alarm Event for alarm 6:
+\par \b0 If lives are smaller than 0
+\par       if global.player_one_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if player_entry is equal to 0
+\par             if global.complete is equal to 0
+\par             set variable countdown_p1 relative to -1
+\par             set Alarm 6 to 30
+\par if global.life_p2 is smaller than 0
+\par       if global.player_two_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if player_entry_p2 is equal to 0
+\par             if global.complete is equal to 0
+\par             set variable countdown_p2 relative to -1
+\par             set Alarm 6 to 30
+\par If lives are smaller than 0
+\par       if countdown_p1 is smaller than 0
+\par             if global.player_one_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if game_over_p1 is equal to 0
+\par             if score is larger than highscore_value(10)
+\par             if player_entry is equal to 0
+\par             set variable contcheck_p1 to 0
+\par             set variable continue_play_p1 to 0
+\par             execute code:
+\par 
+\par global.powerup = 0
+\par global.missile_powerup = 0
+\par global.weapon = 0
+\par global.shield = 100
+\par global.missile = 0
+\par global.missile_type = 0
+\par global.missile_side = 0
+\par global.ammo = 2
+\par global.subweapon = 0
+\par global.bomb = global.number_of_bombs
+\par global.bomb_total = 0
+\par global.combo = 0
+\par global.last_combo = 0
+\par global.point_combo = 0
+\par global.last_point_combo = 0
+\par global.bomb_drop = 0
+\par global.max_combo = 0
+\par global.max_point_combo = 0
+\par global.silver_medal = 0
+\par global.gold_medal = 0
+\par global.star_medal = 0
+\par global.enemy_destroyed = 0
+\par global.item_collect = 0
+\par global.medal = 0
+\par global.total = 0
+\par global.player_over = 0
+\par player_entry = 1
+\par player_name_halt = 1
+\par player_name_entry = player_name_input
+\par global.game_over_name_entered = 1
+\par global.next_stage = 1
+\par 
+\par             set Alarm 6 to 1
+\par if global.life_p2 is smaller than 0
+\par       if countdown_p2 is smaller than 0
+\par             if global.player_two_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if game_over_p2 is equal to 0
+\par             if global.score_p2 is larger than highscore_value(10)
+\par             if player_entry_p2 is equal to 0
+\par             set variable contcheck_p2 to 0
+\par             set variable continue_play_p2 to 0
+\par             execute code:
+\par 
+\par global.powerup_p2 = 0
+\par global.missile_powerup_p2 = 0
+\par global.weapon_p2 = 0
+\par global.shield_p2 = 100
+\par global.missile_p2 = 0
+\par global.missile_type_p2 = 0
+\par global.missile_side_p2 = 0
+\par global.ammo_p2 = 2
+\par global.subweapon_p2 = 0
+\par global.bomb_p2 = global.number_of_bombs
+\par global.bomb_total_p2 = 0
+\par global.combo_p2 = 0
+\par global.last_combo_p2 = 0
+\par global.point_combo_p2 = 0
+\par global.last_point_combo_p2 = 0
+\par global.bomb_drop_p2 = 0
+\par global.max_combo_p2 = 0
+\par global.max_point_combo_p2 = 0
+\par global.silver_medal_p2 = 0
+\par global.gold_medal_p2 = 0
+\par global.star_medal_p2 = 0
+\par global.enemy_destroyed_p2 = 0
+\par global.item_collect_p2 = 0
+\par global.medal_p2 = 0
+\par global.total_p2 = 0
+\par global.player_over_p2 = 0
+\par player_entry_p2 = 1
+\par player_name_halt_p2 = 1
+\par player_name_entry_p2 = player_name_input_p2
+\par global.game_over_name_entered_p2 = 1
+\par global.next_stage_p2 = 1
+\par 
+\par             set Alarm 6 to 1
+\par if player_entry is equal to 1
+\par       if player_name_end is equal to 0
+\par             execute code:
+\par 
+\par player_name_entry = player_name + player_name_input
+\par 
+\par             set variable player_name_countdown relative to -1
+\par             set Alarm 6 to 1
+\par if player_entry_p2 is equal to 1
+\par       if player_name_end_p2 is equal to 0
+\par             execute code:
+\par 
+\par player_name_entry_p2 = player_name_p2 + player_name_input_p2
+\par 
+\par             set variable player_name_countdown_p2 relative to -1
+\par             set Alarm 6 to 1
+\par execute code:
+\par 
+\par if player_name_length > 0
+\par \{
+\par     if player_word_value < 84
+\par     if player_name_countdown < 0
+\par     if player_entry = 1
+\par     if player_name_end = 0
+\par     if player_name_enter = 0
+\par     \{
+\par         player_name += player_word
+\par         player_name_length += 1
+\par     \}
+\par \}
+\par if player_name_length = 0
+\par \{
+\par     if player_word_value < 84
+\par     if player_name_countdown < 0
+\par     if player_entry = 1
+\par     if player_name_end = 0
+\par     \{
+\par         player_name += player_word
+\par         player_name_length += 1
+\par     \}
+\par \}
+\par 
+\par if player_name_length_p2 = 0
+\par \{
+\par    if player_word_value_p2 < 84
+\par    if player_name_countdown_p2 < 0
+\par    if player_entry_p2 = 1
+\par    if player_name_end_p2 = 0
+\par    \{
+\par       player_name_p2 += player_word_p2
+\par       player_name_length_p2 += 1
+\par    \}
+\par \}
+\par if player_name_length_p2 > 0
+\par \{
+\par    if player_word_value_p2 < 84
+\par    if player_name_countdown_p2 < 0
+\par    if player_entry_p2 = 1
+\par    if player_name_end_p2 = 0
+\par    if player_name_enter_p2 = 0
+\par    \{
+\par       player_name_p2 += player_word_p2
+\par       player_name_length_p2 += 1
+\par    \}
+\par \}
+\par 
+\par if player_entry is equal to 1
+\par       if player_name_countdown is smaller than 0
+\par             if player_name_end is equal to 0
+\par             execute code:
+\par 
+\par player_name_entry = player_name
+\par player_name_entry += "Ed"
+\par player_name_end = 1
+\par player_key_appear = 0
+\par highscore_add(player_name, score);
+\par player_word_value = 0
+\par 
+\par if player_entry_p2 is equal to 1
+\par       if player_name_countdown_p2 is smaller than 0
+\par             if player_name_end_p2 is equal to 0
+\par             execute code:
+\par 
+\par player_name_entry_p2 = player_name_p2
+\par player_name_entry_p2 += "Ed"
+\par player_name_end_p2 = 1
+\par player_key_appear_p2 = 0
+\par highscore_add(player_name_p2, global.score_p2);
+\par player_word_value_p2 = 0
+\par 
+\par if player_entry is equal to 1
+\par       if player_name_end is equal to 1
+\par             set variable player_name_countdown relative to -1
+\par             set Alarm 6 to 1
+\par if player_entry_p2 is equal to 1
+\par       if player_name_end_p2 is equal to 1
+\par             set variable player_name_countdown_p2 relative to -1
+\par             set Alarm 6 to 1
+\par if player_entry is equal to 1
+\par       if player_name_countdown is smaller than -60
+\par             if player_name_end is equal to 1
+\par             execute code:
+\par 
+\par player_entry = 0
+\par score = 0
+\par player_word_value = 0
+\par 
+\par if player_entry_p2 is equal to 1
+\par       if player_name_countdown_p2 is smaller than -60
+\par             if player_name_end_p2 is equal to 1
+\par             execute code:
+\par 
+\par player_entry_p2 = 0
+\par global.score_p2 = 0
+\par player_word_value_p2 = 0
+\par 
+\par If lives are smaller than 0
+\par       if countdown_p1 is smaller than 0
+\par             if global.player_one_active is equal to 0
+\par             if game_over_p1 is equal to 0
+\par             if player_entry is equal to 0
+\par             if score is not larger than highscore_value(10)
+\par             if global.game_over_name_entered is smaller than 2
+\par             set variable contcheck_p1 to 0
+\par             set variable game_over_p1 to 1
+\par             set variable player_check to 3
+\par             set variable global.co_op to 0
+\par             set variable continue_play_p1 to 0
+\par             execute code:
+\par 
+\par global.powerup = 0
+\par global.missile_powerup = 0
+\par global.weapon = 0
+\par global.shield = 100
+\par global.missile = 0
+\par global.missile_type = 0
+\par global.missile_side = 0
+\par global.ammo = 2
+\par global.subweapon = 0
+\par global.bomb = global.number_of_bombs
+\par global.bomb_total = 0
+\par global.combo = 0
+\par global.last_combo = 0
+\par global.point_combo = 0
+\par global.last_point_combo = 0
+\par global.bomb_drop = 0
+\par global.max_combo = 0
+\par global.max_point_combo = 0
+\par global.silver_medal = 0
+\par global.gold_medal = 0
+\par global.star_medal = 0
+\par global.enemy_destroyed = 0
+\par global.item_collect = 0
+\par global.medal = 0
+\par global.total = 0
+\par global.player_over = 0
+\par score = 0
+\par lives = global.life
+\par player_name = ""
+\par player_name_entry = ""
+\par player_name_countdown = 1801
+\par player_name_end = 0
+\par player_name_delete = ""
+\par player_name_length = 0
+\par player_name_enter = 0
+\par global.game_over_name_entered = 1
+\par 
+\par             set Alarm 11 to 1
+\par if global.life_p2 is smaller than 0
+\par       if countdown_p2 is smaller than 0
+\par             if global.player_two_active is equal to 0
+\par             if game_over_p2 is equal to 0
+\par             if player_entry_p2 is equal to 0
+\par             if global.score_p2 is not larger than highscore_value(10)
+\par             if global.game_over_name_entered_p2 is smaller than 2
+\par             set variable contcheck_p2 to 0
+\par             set variable game_over_p2 to 1
+\par             set variable player_check_p2 to 3
+\par             set variable global.co_op to 0
+\par             set variable continue_play_p2 to 0
+\par             execute code:
+\par 
+\par global.powerup_p2 = 0
+\par global.missile_powerup_p2 = 0
+\par global.weapon_p2 = 0
+\par global.shield_p2 = 100
+\par global.missile_p2 = 0
+\par global.missile_type_p2 = 0
+\par global.missile_side_p2 = 0
+\par global.ammo_p2 = 2
+\par global.subweapon_p2 = 0
+\par global.bomb_p2 = global.number_of_bombs
+\par global.bomb_total_p2 = 0
+\par global.combo_p2 = 0
+\par global.last_combo_p2 = 0
+\par global.point_combo_p2 = 0
+\par global.last_point_combo_p2 = 0
+\par global.bomb_drop_p2 = 0
+\par global.max_combo_p2 = 0
+\par global.max_point_combo_p2 = 0
+\par global.silver_medal_p2 = 0
+\par global.gold_medal_p2 = 0
+\par global.star_medal_p2 = 0
+\par global.enemy_destroyed_p2 = 0
+\par global.item_collect_p2 = 0
+\par global.medal_p2 = 0
+\par global.total_p2 = 0
+\par global.player_over_p2 = 0
+\par global.score_p2 = 0
+\par global.life_p2 = global.life
+\par player_name_p2 = ""
+\par player_name_entry_p2 = ""
+\par player_name_countdown_p2 = 1801
+\par player_name_end_p2 = 0
+\par player_name_delete_p2 = ""
+\par player_name_length_p2 = 0
+\par player_name_enter_p2 = 0
+\par global.game_over_name_entered_p2 = 1
+\par 
+\par             set Alarm 11 to 1
+\par 
+\par \b Alarm Event for alarm 7:
+\par \b0 if out_of_life is equal to 0
+\par       set Alarm 7 to 1
+\par If lives are smaller than 0
+\par       if global.player_one_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if player_entry is equal to 0
+\par             set Alarm 6 to 30
+\par if global.life_p2 is smaller than 0
+\par       if global.player_two_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if player_entry_p2 is equal to 0
+\par             set Alarm 6 to 30
+\par 
+\par \b Alarm Event for alarm 8:
+\par \b0 set Alarm 9 to 15
+\par execute code:
+\par 
+\par global.cursor_appear = 1
+\par player_key_appear = 1
+\par player_key_appear_p2 = 1
+\par 
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 0
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 0
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 0
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 0
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        if !(score > highscore_value(10))
+\par        \{
+\par        dialogue_p1 = 1
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        if !(score > highscore_value(10))
+\par        \{
+\par        dialogue_p1 = 1
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        if score > highscore_value(10)
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        if score > highscore_value(10)
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit <= 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit <= 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 0
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 2
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 0
+\par        if global.credit <= 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 2
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 0
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 2
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 0
+\par        if global.credit <= 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 2
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.complete = 1
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p1 = 4
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.complete = 1
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p1 = 4
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit <= 0
+\par        if player_left_p1 < 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit <= 0
+\par        if player_left_p1 < 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par //For player 2
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 0
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 0
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 0
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 0
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        if !(global.score_p2 > highscore_value(10))
+\par        \{
+\par        dialogue_p2 = 1
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        if !(global.score_p2 > highscore_value(10))
+\par        \{
+\par        dialogue_p2 = 1
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        if global.score_p2 > highscore_value(10)
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        if global.score_p2 > highscore_value(10)
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit <= 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit <= 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 0
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 2
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 0
+\par        if global.credit <= 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 2
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 0
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 2
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 0
+\par        if global.credit <= 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 2
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.complete = 1
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p2 = 4
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.complete = 1
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p2 = 4
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit <= 0
+\par        if player_left_p2 < 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit <= 0
+\par        if player_left_p2 < 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par 
+\par 
+\par \b Alarm Event for alarm 9:
+\par \b0 set Alarm 8 to 15
+\par execute code:
+\par 
+\par global.cursor_appear = 0
+\par player_key_appear = 0
+\par player_key_appear_p2 = 0
+\par 
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 0
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 0
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 0
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 0
+\par        if dialogue < 4
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        if !(score > highscore_value(10))
+\par        \{
+\par        dialogue_p1 = 1
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        if !(score > highscore_value(10))
+\par        \{
+\par        dialogue_p1 = 1
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        if score > highscore_value(10)
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        if score > highscore_value(10)
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        if !(score > highscore_value(10))
+\par        \{
+\par        dialogue_p1 = 1
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit <= 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        if !(score > highscore_value(10))
+\par        \{
+\par        dialogue_p1 = 1
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        if !(score > highscore_value(10))
+\par        \{
+\par        dialogue_p1 = 1
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit <= 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        if player_entry = 0
+\par        if !(score > highscore_value(10))
+\par        \{
+\par        dialogue_p1 = 1
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 0
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p1 = 3
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 0
+\par        if global.credit <= 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p1 = 3
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 0
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p1 = 3
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 0
+\par        if global.credit <= 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p1 = 3
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.complete = 1
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p1 = 5
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.complete = 1
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p1 = 5
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit <= 0
+\par        if player_left_p1 < 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 < 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit <= 0
+\par        if player_left_p1 < 1
+\par        if dialogue < 4
+\par        if player_entry = 1
+\par        \{
+\par        dialogue_p1 = 7
+\par        \}
+\par \}
+\par //For player 2
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 0
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 0
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 0
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 0
+\par        if dialogue < 4
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 0
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        if !(global.score_p2 > highscore_value(10))
+\par        \{
+\par        dialogue_p2 = 1
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        if !(global.score_p2 > highscore_value(10))
+\par        \{
+\par        dialogue_p2 = 1
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        if global.score_p2 > highscore_value(10)
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        if global.score_p2 > highscore_value(10)
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        if !(global.score_p2 > highscore_value(10))
+\par        \{
+\par        dialogue_p2 = 1
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit <= 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        if !(global.score_p2 > highscore_value(10))
+\par        \{
+\par        dialogue_p2 = 1
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        if !(global.score_p2 > highscore_value(10))
+\par        \{
+\par        dialogue_p2 = 1
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit <= 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        if player_entry_p2 = 0
+\par        if !(global.score_p2 > highscore_value(10))
+\par        \{
+\par        dialogue_p2 = 1
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 0
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p2 = 3
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 0
+\par        if global.credit <= 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p2 = 3
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 0
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p2 = 3
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 0
+\par        if global.credit <= 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p2 = 3
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.complete = 1
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p2 = 5
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.complete = 1
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue = 0
+\par        \{
+\par        dialogue_p2 = 5
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit <= 0
+\par        if player_left_p2 < 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 < 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit <= 0
+\par        if player_left_p2 < 1
+\par        if dialogue < 4
+\par        if player_entry_p2 = 1
+\par        \{
+\par        dialogue_p2 = 7
+\par        \}
+\par \}
+\par 
+\par 
+\par \b Alarm Event for alarm 10:
+\par \b0 If lives are larger than -1
+\par       if global.co_op is equal to 0
+\par             if global.player_one is equal to 1
+\par             create instance of object obj_player_ship_start at position (view_xview + 128,view_yview + 224)
+\par if global.life_p2 is larger than -1
+\par       if global.co_op is equal to 0
+\par             if global.player_two is equal to 1
+\par             create instance of object obj_player_2_ship_start at position (view_xview + 128,view_yview + 224)
+\par If lives are larger than -1
+\par       if global.co_op is equal to 1
+\par             if global.player_one is equal to 1
+\par             create instance of object obj_player_ship_start at position (view_xview + 64,view_yview + 224)
+\par if global.life_p2 is larger than -1
+\par       if global.co_op is equal to 1
+\par             if global.player_two is equal to 1
+\par             create instance of object obj_player_2_ship_start at position (view_xview + 192,view_yview + 224)
+\par 
+\par \b Alarm Event for alarm 11:
+\par \b0 if player_left_p1 is equal to 0
+\par       if global.player_one is equal to 1
+\par             if global.player_one_active is equal to 0
+\par             if score is not larger than highscore_value(10)
+\par             if player_entry is equal to 0
+\par             set variable player_left_p1 to 1
+\par             set Alarm 11 to 120
+\par             exit this event
+\par execute code:
+\par 
+\par if global.co_op = 0
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue = 0
+\par        if score != highscore_value(10)
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 1
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_one = 1
+\par        if global.credit > 0
+\par        if player_left_p1 = 1
+\par        if dialogue = 0
+\par        if score != highscore_value(10)
+\par        if player_entry = 0
+\par        \{
+\par        dialogue_p1 = 1
+\par        \}
+\par \}
+\par 
+\par if player_left_p1 is equal to 1
+\par       if global.player_one is equal to 1
+\par             if global.player_one_active is equal to 0
+\par             if score is not larger than highscore_value(10)
+\par             if player_entry is equal to 0
+\par             set variable game_over_p1 to 0
+\par             set variable player_left_p1 to -1
+\par             set variable global.player_one to 0
+\par             set variable player_name_halt to 0
+\par             set variable global.game_over_name_entered to 0
+\par             set variable global.next_stage to 0
+\par             exit this event
+\par if player_left_p2 is equal to 0
+\par       if global.player_two is equal to 1
+\par             if global.player_two_active is equal to 0
+\par             if global.score_p2 is not larger than highscore_value(10)
+\par             if player_entry_p2 is equal to 0
+\par             set variable player_left_p2 to 1
+\par             set Alarm 11 to 120
+\par             exit this event
+\par execute code:
+\par 
+\par if global.co_op = 0
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue = 0
+\par        if global.score_p2 != highscore_value(10)
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 1
+\par        \}
+\par \}
+\par if global.co_op = 1
+\par \{
+\par        if global.player_two = 1
+\par        if global.credit > 0
+\par        if player_left_p2 = 1
+\par        if dialogue = 0
+\par        if global.score_p2 != highscore_value(10)
+\par        if player_entry_p2 = 0
+\par        \{
+\par        dialogue_p2 = 1
+\par        \}
+\par \}
+\par 
+\par if player_left_p2 is equal to 1
+\par       if global.player_two is equal to 1
+\par             if global.player_two_active is equal to 0
+\par             if global.score_p2 is not larger than highscore_value(10)
+\par             if player_entry_p2 is equal to 0
+\par             set variable game_over_p2 to 0
+\par             set variable player_left_p2 to -1
+\par             set variable global.player_two to 0
+\par             set variable player_name_halt_p2 to 0
+\par             set variable global.game_over_name_entered_p2 to 0
+\par             set variable global.next_stage_p2 to 0
+\par             exit this event
+\par 
+\par \b  Step Event:
+\par \b0 execute code:
+\par 
+\par background_x[0] = view_xview[0]/4;
+\par background_x[1] = view_xview[0]/2;
+\par 
+\par background_y[0] = view_yview[0]/4;
+\par background_y[1] = view_yview[0]/2;
+\par 
+\par view_yview += global.scroll
+\par 
+\par 
+\par \b End Step Event:
+\par \b0 execute code:
+\par 
+\par if instance_number(obj_player_ship) > 0
+\par \{
+\par     global.player_x_axis = obj_player_ship.x
+\par \}
+\par if instance_number(obj_player_ship_fade) > 0
+\par \{
+\par     global.player_x_axis = obj_player_ship_fade.x
+\par \}
+\par if instance_number(obj_player_ship_start) > 0
+\par \{
+\par     global.player_x_axis = obj_player_ship_start.x
+\par \}
+\par if instance_number(obj_player_2_ship) > 0
+\par \{
+\par     global.player_x_axis_p2 = obj_player_2_ship.x
+\par \}
+\par if instance_number(obj_player_2_ship_fade) > 0
+\par \{
+\par     global.player_x_axis_p2 = obj_player_2_ship_fade.x
+\par \}
+\par if instance_number(obj_player_2_ship_start) > 0
+\par \{
+\par     global.player_x_axis_p2 = obj_player_2_ship_start.x
+\par \}
+\par 
+\par if dialogue == 0 then cont = "";
+\par if dialogue == 1 then cont = "CONTINUE? " + "(" + string(countdown) + ")"
+\par if dialogue == 2 then cont = "GAME OVER";
+\par if dialogue == 3 then cont = "";
+\par if dialogue == 4 then cont = "";
+\par if dialogue == 5 then cont = "";
+\par 
+\par if contcheck == 0 then cred = "";
+\par if contcheck == 1
+\par \{
+\par     if global.free = 0
+\par     \{
+\par         cred = "CREDIT(S) " + string(global.credit)
+\par     \}
+\par \}
+\par 
+\par if global.bomb == 0 then bomb_stock = "";
+\par if global.bomb == 1 then bomb_stock = "B";
+\par if global.bomb == 2 then bomb_stock = "BB";
+\par if global.bomb == 3 then bomb_stock = "BBB";
+\par if global.bomb == 4 then bomb_stock = "BBBB";
+\par if global.bomb == 5 then bomb_stock = "BBBBB";
+\par if global.bomb == 6 then bomb_stock = "BBBBBB";
+\par if global.bomb == 7 then bomb_stock = "BBBBBBB";
+\par if global.bomb == 8 then bomb_stock = "BBBBBBBB";
+\par if global.bomb == 9 then bomb_stock = "BBBBBBBBB";
+\par if global.bomb == 10 then bomb_stock = "BBBBBBBBBB";
+\par 
+\par if global.bomb_p2 == 0 then bomb_stock_p2 = "";
+\par if global.bomb_p2 == 1 then bomb_stock_p2 = "B";
+\par if global.bomb_p2 == 2 then bomb_stock_p2 = "BB";
+\par if global.bomb_p2 == 3 then bomb_stock_p2 = "BBB";
+\par if global.bomb_p2 == 4 then bomb_stock_p2 = "BBBB";
+\par if global.bomb_p2 == 5 then bomb_stock_p2 = "BBBBB";
+\par if global.bomb_p2 == 6 then bomb_stock_p2 = "BBBBBB";
+\par if global.bomb_p2 == 7 then bomb_stock_p2 = "BBBBBBB";
+\par if global.bomb_p2 == 8 then bomb_stock_p2 = "BBBBBBBB";
+\par if global.bomb_p2 == 9 then bomb_stock_p2 = "BBBBBBBBB";
+\par if global.bomb_p2 == 10 then bomb_stock_p2 = "BBBBBBBBBB";
+\par 
+\par if lives > -1
+\par \{
+\par     if game_over_p1 = 0
+\par     \{
+\par         player_check = 0
+\par     \}
+\par \}
+\par if lives < 0 
+\par \{
+\par     if global.credit > 0
+\par     \{
+\par         player_check = 1
+\par     \}
+\par \}
+\par if lives < 0 
+\par \{
+\par     if global.credit <= 0
+\par     \{
+\par         player_check = 2
+\par     \}
+\par \}
+\par if lives < 0 
+\par \{
+\par     if global.credit > 0
+\par     if global.player_one = 0
+\par     if global.co_op = 0
+\par     \{
+\par         player_check = 3
+\par     \}
+\par \}
+\par if lives > -1 
+\par \{
+\par     if global.credit > 0
+\par     if global.player_one = 0
+\par     if global.co_op = 0
+\par     \{
+\par         player_check = 3
+\par     \}
+\par \}
+\par 
+\par if global.life_p2 > -1 
+\par \{
+\par     if game_over_p2 = 0
+\par     \{
+\par         player_check_p2 = 0
+\par     \}
+\par \}
+\par if global.life_p2 < 0 
+\par \{
+\par     if global.credit > 0
+\par     \{
+\par         player_check_p2 = 1
+\par     \}
+\par \}
+\par if global.life_p2 < 0 
+\par \{
+\par     if global.credit <= 0
+\par     \{
+\par         player_check_p2 = 2
+\par     \}
+\par \}
+\par if global.life_p2 < 0 
+\par \{
+\par     if global.credit > 0
+\par     if global.player_two = 0
+\par     if global.co_op = 0
+\par     \{
+\par         player_check_p2 = 3
+\par     \}
+\par \}
+\par if global.life_p2 > -1 
+\par \{
+\par     if global.credit > 0
+\par     if global.player_two = 0
+\par     if global.co_op = 0
+\par     \{
+\par         player_check_p2 = 3
+\par     \}
+\par \}
+\par 
+\par if global.player_one = 0
+\par \{
+\par     if global.co_op = 0
+\par     \{
+\par         player_check = 3
+\par     \}
+\par \}
+\par if global.player_two = 0
+\par \{
+\par     if global.co_op = 0
+\par     \{
+\par         player_check_p2 = 3
+\par     \}
+\par \}
+\par 
+\par if lives < 0 
+\par \{
+\par     if global.credit > 0
+\par     if global.co_op = 1
+\par     if player_entry = 0
+\par     if global.complete = 0
+\par     \{
+\par         cont_p1 = "CONTINUE? " + "(" + string(countdown_p1) + ")"
+\par     \}
+\par \}
+\par if lives < 0 
+\par \{
+\par     if global.credit > 0
+\par     if global.co_op = 1
+\par     if player_entry = 0
+\par     if global.complete = 1
+\par     \{
+\par         cont_p1 = dialogue_check_p1
+\par     \}
+\par \}
+\par if lives < 0 
+\par \{
+\par     if global.credit > 0
+\par     if global.co_op = 1
+\par     if player_entry = 1
+\par     \{
+\par         cont_p1 = dialogue_check_p1
+\par     \}
+\par \}
+\par if lives < 0 
+\par \{
+\par     if global.credit <= 0
+\par     if global.co_op = 1
+\par     if player_entry = 0
+\par     \{
+\par         cont_p1 = dialogue_check_p1
+\par     \}
+\par \}
+\par if global.life_p2 < 0 
+\par \{
+\par     if global.credit > 0
+\par     if global.co_op = 1
+\par     if player_entry_p2 = 0
+\par     if global.complete = 0
+\par     \{
+\par         cont_p2 = "CONTINUE? " + "(" + string(countdown_p2) + ")"
+\par     \}
+\par \}
+\par if global.life_p2 < 0 
+\par \{
+\par     if global.credit > 0
+\par     if global.co_op = 1
+\par     if player_entry_p2 = 0
+\par     if global.complete = 1
+\par     \{
+\par         cont_p2 = dialogue_check_p2
+\par     \}
+\par \}
+\par if global.life_p2 < 0 
+\par \{
+\par     if global.credit > 0
+\par     if global.co_op = 1
+\par     if player_entry_p2 = 1
+\par     \{
+\par         cont_p2 = dialogue_check_p2
+\par     \}
+\par \}
+\par if global.life_p2 < 0 
+\par \{
+\par     if global.credit <= 0
+\par     if global.co_op = 1
+\par     if player_entry_p2 = 0
+\par     \{
+\par         cont_p2 = dialogue_check_p2
+\par     \}
+\par \}
+\par 
+\par if dialogue_p1 = 0 then dialogue_check_p1 = ""
+\par if dialogue_p1 = 1 then dialogue_check_p1 = "GAME OVER"
+\par if dialogue_p1 = 2 then dialogue_check_p1 = ""
+\par if dialogue_p1 = 3 then dialogue_check_p1 = "PRESS START"
+\par if dialogue_p1 = 4 then dialogue_check_p1 = ""
+\par if dialogue_p1 = 5 then dialogue_check_p1 = "PLEASE WAIT"
+\par if dialogue_p1 = 6 then dialogue_check_p1 = ""
+\par if dialogue_p1 = 7 then dialogue_check_p1 = string(player_name_entry)
+\par if dialogue_p1 = 8 then dialogue_check_p1 = ""
+\par 
+\par 
+\par if dialogue_p2 = 0 then dialogue_check_p2 = ""
+\par if dialogue_p2 = 1 then dialogue_check_p2 = "GAME OVER"
+\par if dialogue_p2 = 2 then dialogue_check_p2 = ""
+\par if dialogue_p2 = 3 then dialogue_check_p2 = "PRESS START"
+\par if dialogue_p2 = 4 then dialogue_check_p2 = ""
+\par if dialogue_p2 = 5 then dialogue_check_p2 = "PLEASE WAIT"
+\par if dialogue_p2 = 6 then dialogue_check_p2 = ""
+\par if dialogue_p2 = 7 then dialogue_check_p2 = string(player_name_entry_p2)
+\par if dialogue_p2 = 8 then dialogue_check_p2 = ""
+\par 
+\par if lives < 0 
+\par \{
+\par     if dialogue > 0
+\par     if global.co_op = 1
+\par     if global.life_p2 < 0 
+\par     if player_entry = 0
+\par     if player_entry_p2 = 0
+\par     \{
+\par         cont_p1 = ""
+\par         cont_p2 = ""
+\par     \}
+\par \}
+\par if lives < 0 
+\par \{
+\par     if dialogue > 0
+\par     if global.co_op = 0
+\par     if player_entry = 0
+\par     \{
+\par         cont_p1 = ""
+\par         cont_p2 = ""
+\par     \}
+\par \}
+\par if global.life_p2 < 0 
+\par \{
+\par     if dialogue > 0
+\par     if global.co_op = 0
+\par     if player_entry_p2 = 0
+\par     \{
+\par         cont_p1 = ""
+\par         cont_p2 = ""
+\par     \}
+\par \}
+\par if lives < 0 
+\par \{
+\par     if dialogue > 0
+\par     if global.co_op = 1
+\par     if global.life_p2 < 0 
+\par     if player_entry = 1
+\par     if player_entry_p2 = 1
+\par     \{
+\par         cont_p1 = dialogue_check_p1
+\par         cont_p2 = dialogue_check_p2
+\par     \}
+\par \}
+\par if lives < 0 
+\par \{
+\par     if dialogue > 0
+\par     if global.co_op = 1
+\par     if player_entry = 1
+\par     if player_entry_p2 = 0
+\par     \{
+\par         cont_p1 = dialogue_check_p1
+\par         cont_p2 = ""
+\par     \}
+\par \}
+\par if global.life_p2 < 0  
+\par \{
+\par     if dialogue > 0
+\par     if global.co_op = 1 
+\par     if player_entry = 0
+\par     if player_entry_p2 = 1
+\par     \{
+\par         cont_p1 = ""
+\par         cont_p2 = dialogue_check_p2
+\par     \}
+\par \}
+\par if lives < 0 
+\par \{
+\par     if dialogue = 0
+\par     if global.co_op = 0
+\par     if player_entry = 1
+\par     \{
+\par         cont_p1 = dialogue_check_p1
+\par         cont_p2 = ""
+\par     \}
+\par \}
+\par if global.life_p2 < 0 
+\par \{
+\par     if dialogue = 0
+\par     if global.co_op = 0
+\par     if player_entry_p2 = 1
+\par     \{
+\par         cont_p1 = ""
+\par         cont_p2 = dialogue_check_p2
+\par     \}
+\par \}
+\par 
+\par if player_check = 0
+\par \{
+\par     score_check = string(player_dialogue) + string(score)
+\par     life_check = "LEFT: " + string(lives)
+\par     shield_check = "SHIELD: " + string(global.shield)
+\par     bomb_check = bomb_stock
+\par     player_dialogue = "P1: "
+\par \}
+\par if player_check = 1
+\par \{
+\par     score_check = string(player_dialogue) + string(score)
+\par     life_check = cont_p1
+\par     shield_check = ""
+\par     bomb_check = ""
+\par     player_dialogue = "P1: "
+\par \}
+\par if player_check = 2
+\par \{
+\par     score_check = dialogue_check_p1
+\par     life_check = ""
+\par     shield_check = ""
+\par     bomb_check = ""
+\par     player_dialogue = ""
+\par \}
+\par if player_check = 3
+\par \{
+\par     score_check = dialogue_check_p1
+\par     life_check = ""
+\par     shield_check = ""
+\par     bomb_check = ""
+\par     player_dialogue = ""
+\par \}
+\par 
+\par if player_check_p2 = 0
+\par \{
+\par     score_check_p2 = string(player_dialogue_p2) + string(global.score_p2)
+\par     life_check_p2 = "LEFT: " + string(global.life_p2)
+\par     shield_check_p2 = "SHIELD: " + string(global.shield_p2)
+\par     bomb_check_p2 = bomb_stock_p2
+\par     player_dialogue_p2 = "P2: "
+\par \}
+\par if player_check_p2 = 1
+\par \{
+\par     score_check_p2 = string(player_dialogue_p2) + string(global.score_p2)
+\par     life_check_p2 = cont_p2
+\par     shield_check_p2 = ""
+\par     bomb_check_p2 = ""
+\par     player_dialogue_p2 = "P2: "
+\par \}
+\par if player_check_p2 = 2
+\par \{
+\par     score_check_p2 = dialogue_check_p2
+\par     life_check_p2 = ""
+\par     shield_check_p2 = ""
+\par     bomb_check_p2 = ""
+\par     player_dialogue_p2 = ""
+\par \}
+\par if player_check_p2 = 3
+\par \{
+\par     score_check_p2 = dialogue_check_p2
+\par     life_check_p2 = ""
+\par     shield_check_p2 = ""
+\par     bomb_check_p2 = ""
+\par     player_dialogue_p2 = ""
+\par \}
+\par 
+\par if contcheck == 1
+\par \{
+\par     if global.free = 1
+\par     \{
+\par         cred = "FREE PLAY";
+\par     \}
+\par \}
+\par 
+\par if instance_number(obj_player_ship) > 0
+\par \{
+\par     global.player_x = obj_player_ship.x
+\par \}
+\par if instance_number(obj_player_ship_fade) > 0
+\par \{
+\par     global.player_x = obj_player_ship_fade.x
+\par \}
+\par if instance_number(obj_player_ship_start) > 0
+\par \{
+\par     global.player_x = obj_player_ship_start.x
+\par \}
+\par 
+\par if instance_number(obj_player_2_ship) > 0
+\par \{
+\par     global.player_x_p2 = obj_player_2_ship.x
+\par \}
+\par if instance_number(obj_player_2_ship_fade) > 0
+\par \{
+\par     global.player_x_p2 = obj_player_2_ship_fade.x
+\par \}
+\par if instance_number(obj_player_2_ship_start) > 0
+\par \{
+\par     global.player_x_p2 = obj_player_2_ship_start.x
+\par \}
+\par 
+\par if dialogue > 1
+\par \{
+\par     if !(score > highscore_value(10))
+\par     \{
+\par         score_check = ""
+\par         life_check = ""
+\par         shield_check = ""
+\par         bomb_check = ""
+\par         player_dialogue = ""
+\par     \}
+\par \}
+\par if dialogue > 1
+\par \{
+\par     if !(global.score_p2 > highscore_value(10))
+\par     \{
+\par         score_check_p2 = ""
+\par         life_check_p2 = ""
+\par         shield_check_p2 = ""
+\par         bomb_check_p2 = ""
+\par         player_dialogue_p2 = ""
+\par     \}
+\par \}
+\par 
+\par if score = highscore_value(1) then score_place = "1ST."
+\par if score = highscore_value(2) then score_place = "2ND."
+\par if score = highscore_value(3) then score_place = "3RD."
+\par if score = highscore_value(4) then score_place = "4TH."
+\par if score = highscore_value(5) then score_place = "5TH."
+\par if score = highscore_value(6) then score_place = "6TH."
+\par if score = highscore_value(7) then score_place = "7TH."
+\par if score = highscore_value(8) then score_place = "8TH."
+\par if score = highscore_value(9) then score_place = "9TH."
+\par if score = highscore_value(10) then score_place = "10TH."
+\par 
+\par if global.score_p2 = highscore_value(1) then score_place_p2 = "1ST."
+\par if global.score_p2 = highscore_value(2) then score_place_p2 = "2ND."
+\par if global.score_p2 = highscore_value(3) then score_place_p2 = "3RD."
+\par if global.score_p2 = highscore_value(4) then score_place_p2 = "4TH."
+\par if global.score_p2 = highscore_value(5) then score_place_p2 = "5TH."
+\par if global.score_p2 = highscore_value(6) then score_place_p2 = "6TH."
+\par if global.score_p2 = highscore_value(7) then score_place_p2 = "7TH."
+\par if global.score_p2 = highscore_value(8) then score_place_p2 = "8TH."
+\par if global.score_p2 = highscore_value(9) then score_place_p2 = "9TH."
+\par if global.score_p2 = highscore_value(10) then score_place_p2 = "10TH."
+\par 
+\par if player_board_entry = 1
+\par \{
+\par     if dialogue = 4
+\par     \{
+\par         score_place_entry = score_place
+\par         score_place_entry_p2 = score_place_p2
+\par     \}
+\par     else
+\par     \{
+\par         score_place_entry = ""
+\par         score_place_entry_p2 = ""
+\par     \}
+\par \}
+\par 
+\par if highscore_entry_end = 1
+\par \{
+\par     if highscore_entry = 1
+\par     if highscore_enter_end = 1
+\par     if dialogue = 4
+\par     \{
+\par         score_place_appear = string(score_place_entry)
+\par     \}
+\par     else
+\par     \{
+\par         score_place_appear = ""
+\par     \}
+\par \}
+\par if dialogue = 5
+\par \{
+\par     score_place_appear = ""
+\par     score_place_appear_p2 = ""
+\par \}
+\par 
+\par if highscore_entry_end_p2 = 1
+\par \{
+\par     if highscore_entry_p2 = 1
+\par     if highscore_enter_end = 1
+\par     if dialogue = 4
+\par     \{
+\par         score_place_appear_p2 = string(score_place_entry_p2)
+\par     \}
+\par \}
+\par 
+\par if global.combo < 2
+\par \{
+\par     combo_p1 = ""
+\par \}
+\par if global.combo_p2 < 2
+\par \{
+\par     combo_p2 = ""
+\par \}
+\par 
+\par if global.point_combo < 2
+\par \{
+\par     medal_combo_p1 = ""
+\par \}
+\par if global.point_combo_p2 < 2
+\par \{
+\par     medal_combo_p2 = ""
+\par \}
+\par 
+\par if global.combo > 1 then combo_p1 = "x" + string(global.combo) + " COMBO"
+\par if global.combo_p2 > 1 then combo_p2 = "x" + string(global.combo_p2) + " COMBO"
+\par 
+\par if global.point_combo > 1 then medal_combo_p1 = "x" + string(global.point_combo) + " MEDAL CHAIN"
+\par if global.point_combo_p2 > 1 then medal_combo_p2 = "x" + string(global.point_combo_p2) + " MEDAL CHAIN"
+\par 
+\par if player_word_value = 0 then player_word = "A"
+\par if player_word_value = 1 then player_word = "B"
+\par if player_word_value = 2 then player_word = "C"
+\par if player_word_value = 3 then player_word = "D"
+\par if player_word_value = 4 then player_word = "E"
+\par if player_word_value = 5 then player_word = "F"
+\par if player_word_value = 6 then player_word = "G"
+\par if player_word_value = 7 then player_word = "H"
+\par if player_word_value = 8 then player_word = "I"
+\par if player_word_value = 9 then player_word = "J"
+\par if player_word_value = 10 then player_word = "K"
+\par if player_word_value = 11 then player_word = "L"
+\par if player_word_value = 12 then player_word = "M"
+\par if player_word_value = 13 then player_word = "N"
+\par if player_word_value = 14 then player_word = "O"
+\par if player_word_value = 15 then player_word = "P"
+\par if player_word_value = 16 then player_word = "Q"
+\par if player_word_value = 17 then player_word = "R"
+\par if player_word_value = 18 then player_word = "S"
+\par if player_word_value = 19 then player_word = "T"
+\par if player_word_value = 20 then player_word = "U"
+\par if player_word_value = 21 then player_word = "V"
+\par if player_word_value = 22 then player_word = "W"
+\par if player_word_value = 23 then player_word = "X"
+\par if player_word_value = 24 then player_word = "Y"
+\par if player_word_value = 25 then player_word = "Z"
+\par if player_word_value = 26 then player_word = "a"
+\par if player_word_value = 27 then player_word = "b"
+\par if player_word_value = 28 then player_word = "c"
+\par if player_word_value = 29 then player_word = "d"
+\par if player_word_value = 30 then player_word = "e"
+\par if player_word_value = 31 then player_word = "f"
+\par if player_word_value = 32 then player_word = "g"
+\par if player_word_value = 33 then player_word = "h"
+\par if player_word_value = 34 then player_word = "i"
+\par if player_word_value = 35 then player_word = "j"
+\par if player_word_value = 36 then player_word = "k"
+\par if player_word_value = 37 then player_word = "l"
+\par if player_word_value = 38 then player_word = "m"
+\par if player_word_value = 39 then player_word = "n"
+\par if player_word_value = 40 then player_word = "o"
+\par if player_word_value = 41 then player_word = "p"
+\par if player_word_value = 42 then player_word = "q"
+\par if player_word_value = 43 then player_word = "r"
+\par if player_word_value = 44 then player_word = "s"
+\par if player_word_value = 45 then player_word = "t"
+\par if player_word_value = 46 then player_word = "u"
+\par if player_word_value = 47 then player_word = "v"
+\par if player_word_value = 48 then player_word = "w"
+\par if player_word_value = 49 then player_word = "x"
+\par if player_word_value = 50 then player_word = "y"
+\par if player_word_value = 51 then player_word = "z"
+\par if player_word_value = 52 then player_word = "!"
+\par if player_word_value = 53 then player_word = "?"
+\par if player_word_value = 54 then player_word = "`"
+\par if player_word_value = 55 then player_word = "$"
+\par if player_word_value = 56 then player_word = "*"
+\par if player_word_value = 57 then player_word = "%"
+\par if player_word_value = 58 then player_word = "&"
+\par if player_word_value = 59 then player_word = "("
+\par if player_word_value = 60 then player_word = ")"
+\par if player_word_value = 61 then player_word = "/"
+\par if player_word_value = 62 then player_word = "\\"
+\par if player_word_value = 63 then player_word = "^"
+\par if player_word_value = 64 then player_word = ","
+\par if player_word_value = 65 then player_word = "."
+\par if player_word_value = 66 then player_word = "0"
+\par if player_word_value = 67 then player_word = "1"
+\par if player_word_value = 68 then player_word = "2"
+\par if player_word_value = 69 then player_word = "3"
+\par if player_word_value = 70 then player_word = "4"
+\par if player_word_value = 71 then player_word = "5"
+\par if player_word_value = 72 then player_word = "6"
+\par if player_word_value = 73 then player_word = "7"
+\par if player_word_value = 74 then player_word = "8"
+\par if player_word_value = 75 then player_word = "9"
+\par if player_word_value = 76 then player_word = "<"
+\par if player_word_value = 77 then player_word = ">"
+\par if player_word_value = 78 then player_word = "+"
+\par if player_word_value = 79 then player_word = "-"
+\par if player_word_value = 80 then player_word = "="
+\par if player_word_value = 81 then player_word = ":"
+\par if player_word_value = 82 then player_word = ";"
+\par if player_word_value = 83 then player_word = " "
+\par if player_word_value = 84 then player_word = "Bk"
+\par if player_word_value = 85 then player_word = "Ed"
+\par 
+\par if player_word_value_p2 = 0 then player_word_p2 = "A"
+\par if player_word_value_p2 = 1 then player_word_p2 = "B"
+\par if player_word_value_p2 = 2 then player_word_p2 = "C"
+\par if player_word_value_p2 = 3 then player_word_p2 = "D"
+\par if player_word_value_p2 = 4 then player_word_p2 = "E"
+\par if player_word_value_p2 = 5 then player_word_p2 = "F"
+\par if player_word_value_p2 = 6 then player_word_p2 = "G"
+\par if player_word_value_p2 = 7 then player_word_p2 = "H"
+\par if player_word_value_p2 = 8 then player_word_p2 = "I"
+\par if player_word_value_p2 = 9 then player_word_p2 = "J"
+\par if player_word_value_p2 = 10 then player_word_p2 = "K"
+\par if player_word_value_p2 = 11 then player_word_p2 = "L"
+\par if player_word_value_p2 = 12 then player_word_p2 = "M"
+\par if player_word_value_p2 = 13 then player_word_p2 = "N"
+\par if player_word_value_p2 = 14 then player_word_p2 = "O"
+\par if player_word_value_p2 = 15 then player_word_p2 = "P"
+\par if player_word_value_p2 = 16 then player_word_p2 = "Q"
+\par if player_word_value_p2 = 17 then player_word_p2 = "R"
+\par if player_word_value_p2 = 18 then player_word_p2 = "S"
+\par if player_word_value_p2 = 19 then player_word_p2 = "T"
+\par if player_word_value_p2 = 20 then player_word_p2 = "U"
+\par if player_word_value_p2 = 21 then player_word_p2 = "V"
+\par if player_word_value_p2 = 22 then player_word_p2 = "W"
+\par if player_word_value_p2 = 23 then player_word_p2 = "X"
+\par if player_word_value_p2 = 24 then player_word_p2 = "Y"
+\par if player_word_value_p2 = 25 then player_word_p2 = "Z"
+\par if player_word_value_p2 = 26 then player_word_p2 = "a"
+\par if player_word_value_p2 = 27 then player_word_p2 = "b"
+\par if player_word_value_p2 = 28 then player_word_p2 = "c"
+\par if player_word_value_p2 = 29 then player_word_p2 = "d"
+\par if player_word_value_p2 = 30 then player_word_p2 = "e"
+\par if player_word_value_p2 = 31 then player_word_p2 = "f"
+\par if player_word_value_p2 = 32 then player_word_p2 = "g"
+\par if player_word_value_p2 = 33 then player_word_p2 = "h"
+\par if player_word_value_p2 = 34 then player_word_p2 = "i"
+\par if player_word_value_p2 = 35 then player_word_p2 = "j"
+\par if player_word_value_p2 = 36 then player_word_p2 = "k"
+\par if player_word_value_p2 = 37 then player_word_p2 = "l"
+\par if player_word_value_p2 = 38 then player_word_p2 = "m"
+\par if player_word_value_p2 = 39 then player_word_p2 = "n"
+\par if player_word_value_p2 = 40 then player_word_p2 = "o"
+\par if player_word_value_p2 = 41 then player_word_p2 = "p"
+\par if player_word_value_p2 = 42 then player_word_p2 = "q"
+\par if player_word_value_p2 = 43 then player_word_p2 = "r"
+\par if player_word_value_p2 = 44 then player_word_p2 = "s"
+\par if player_word_value_p2 = 45 then player_word_p2 = "t"
+\par if player_word_value_p2 = 46 then player_word_p2 = "u"
+\par if player_word_value_p2 = 47 then player_word_p2 = "v"
+\par if player_word_value_p2 = 48 then player_word_p2 = "w"
+\par if player_word_value_p2 = 49 then player_word_p2 = "x"
+\par if player_word_value_p2 = 50 then player_word_p2 = "y"
+\par if player_word_value_p2 = 51 then player_word_p2 = "z"
+\par if player_word_value_p2 = 52 then player_word_p2 = "!"
+\par if player_word_value_p2 = 53 then player_word_p2 = "?"
+\par if player_word_value_p2 = 54 then player_word_p2 = "`"
+\par if player_word_value_p2 = 55 then player_word_p2 = "$"
+\par if player_word_value_p2 = 56 then player_word_p2 = "*"
+\par if player_word_value_p2 = 57 then player_word_p2 = "%"
+\par if player_word_value_p2 = 58 then player_word_p2 = "&"
+\par if player_word_value_p2 = 59 then player_word_p2 = "("
+\par if player_word_value_p2 = 60 then player_word_p2 = ")"
+\par if player_word_value_p2 = 61 then player_word_p2 = "/"
+\par if player_word_value_p2 = 62 then player_word_p2 = "\\"
+\par if player_word_value_p2 = 63 then player_word_p2 = "^"
+\par if player_word_value_p2 = 64 then player_word_p2 = ","
+\par if player_word_value_p2 = 65 then player_word_p2 = "."
+\par if player_word_value_p2 = 66 then player_word_p2 = "0"
+\par if player_word_value_p2 = 67 then player_word_p2 = "1"
+\par if player_word_value_p2 = 68 then player_word_p2 = "2"
+\par if player_word_value_p2 = 69 then player_word_p2 = "3"
+\par if player_word_value_p2 = 70 then player_word_p2 = "4"
+\par if player_word_value_p2 = 71 then player_word_p2 = "5"
+\par if player_word_value_p2 = 72 then player_word_p2 = "6"
+\par if player_word_value_p2 = 73 then player_word_p2 = "7"
+\par if player_word_value_p2 = 74 then player_word_p2 = "8"
+\par if player_word_value_p2 = 75 then player_word_p2 = "9"
+\par if player_word_value_p2 = 76 then player_word_p2 = "<"
+\par if player_word_value_p2 = 77 then player_word_p2 = ">"
+\par if player_word_value_p2 = 78 then player_word_p2 = "+"
+\par if player_word_value_p2 = 79 then player_word_p2 = "-"
+\par if player_word_value_p2 = 80 then player_word_p2 = "="
+\par if player_word_value_p2 = 81 then player_word_p2 = ":"
+\par if player_word_value_p2 = 82 then player_word_p2 = ";"
+\par if player_word_value_p2 = 83 then player_word_p2 = " "
+\par if player_word_value_p2 = 84 then player_word_p2 = "Bk"
+\par if player_word_value_p2 = 85 then player_word_p2 = "Ed"
+\par 
+\par if player_key_appear = 0 
+\par \{
+\par     if input_cursor_change >= 0
+\par     \{
+\par         player_name_input = string(player_word)
+\par     \}
+\par \}
+\par if player_key_appear_p2 = 0
+\par \{
+\par     if input_cursor_change_p2 >= 0
+\par     \{
+\par         player_name_input_p2 = string(player_word_p2)
+\par     \}
+\par \}
+\par 
+\par if player_key_appear = 1
+\par \{
+\par     if input_cursor_change = 0
+\par     \{
+\par         player_name_input = "_"
+\par     \}
+\par \}
+\par if player_key_appear_p2 = 1
+\par \{
+\par     if input_cursor_change_p2 = 0
+\par     \{
+\par         player_name_input_p2 = "_"
+\par     \}
+\par \}
+\par 
+\par if player_key_appear = 1
+\par \{
+\par     if input_cursor_change > 0
+\par     \{
+\par         player_name_input = string(player_word)
+\par     \}
+\par \}
+\par if player_key_appear_p2 = 1
+\par \{
+\par     if input_cursor_change_p2 > 0
+\par     \{
+\par         player_name_input_p2 = string(player_word_p2)
+\par     \}
+\par \}
+\par 
+\par If lives are smaller than 0
+\par       if global.credit is equal to 0
+\par             if global.player_over is equal to 1
+\par             if global.co_op is equal to 0
+\par             if global.player_one is equal to 1
+\par             if dialogue is equal to 0
+\par             set variable dialogue to 3
+\par             set variable global.credit to -1
+\par if global.life_p2 is smaller than 0
+\par       if global.credit is equal to 0
+\par             if global.player_over_p2 is equal to 1
+\par             if global.co_op is equal to 0
+\par             if global.player_two is equal to 1
+\par             if dialogue is equal to 0
+\par             set variable dialogue to 3
+\par             set variable global.credit to -1
+\par If lives are smaller than 0
+\par       if global.life_p2 is smaller than 0
+\par             if global.credit is equal to 0
+\par             if global.co_op is equal to 1
+\par             if global.player_over is equal to 1
+\par             if global.player_over_p2 is equal to 1
+\par             if global.player_one is equal to 1
+\par             if global.player_two is equal to 1
+\par             if dialogue is equal to 0
+\par             set variable dialogue to 3
+\par             set variable global.credit to -1
+\par If lives are smaller than 0
+\par       if global.credit is larger than 0
+\par             if global.co_op is equal to 0
+\par             if global.player_one is equal to 1
+\par             if dialogue is equal to 0
+\par             set variable contcheck to 1
+\par             set variable dialogue to 1
+\par             set variable countdown_p1 to 9
+\par             set variable countdown_p2 to 9
+\par             execute code:
+\par 
+\par player_name_countdown = 1801
+\par player_name_countdown_p2 = 1801
+\par 
+\par if global.life_p2 is smaller than 0
+\par       if global.credit is larger than 0
+\par             if global.co_op is equal to 0
+\par             if global.player_two is equal to 1
+\par             if dialogue is equal to 0
+\par             set variable contcheck to 1
+\par             set variable dialogue to 1
+\par             set variable countdown_p1 to 9
+\par             set variable countdown_p2 to 9
+\par             execute code:
+\par 
+\par player_name_countdown = 1801
+\par player_name_countdown_p2 = 1801
+\par 
+\par If lives are smaller than 0
+\par       if global.life_p2 is smaller than 0
+\par             if global.credit is larger than 0
+\par             if global.co_op is equal to 1
+\par             if global.player_one is equal to 1
+\par             if global.player_two is equal to 1
+\par             if dialogue is equal to 0
+\par             set variable contcheck to 1
+\par             set variable dialogue to 1
+\par             set variable countdown_p1 to 9
+\par             set variable countdown_p2 to 9
+\par             execute code:
+\par 
+\par player_name_countdown = 1801
+\par player_name_countdown_p2 = 1801
+\par 
+\par if score is larger than global.hi_score
+\par       set variable global.hi_score to score
+\par if global.score_p2 is larger than global.hi_score
+\par       set variable global.hi_score to global.score_p2
+\par if global.powerup is equal to 0
+\par       set variable global.missile_powerup to 0
+\par if global.powerup is equal to 1
+\par       set variable global.missile_powerup to 0
+\par if global.powerup is equal to 2
+\par       set variable global.missile_powerup to 1
+\par if global.powerup is equal to 3
+\par       set variable global.missile_powerup to 1
+\par if global.powerup is equal to 4
+\par       set variable global.missile_powerup to 2
+\par if global.powerup is equal to 5
+\par       set variable global.missile_powerup to 2
+\par if global.powerup_p2 is equal to 0
+\par       set variable global.missile_powerup_p2 to 0
+\par if global.powerup_p2 is equal to 1
+\par       set variable global.missile_powerup_p2 to 0
+\par if global.powerup_p2 is equal to 2
+\par       set variable global.missile_powerup_p2 to 1
+\par if global.powerup_p2 is equal to 3
+\par       set variable global.missile_powerup_p2 to 1
+\par if global.powerup_p2 is equal to 4
+\par       set variable global.missile_powerup_p2 to 2
+\par if global.powerup_p2 is equal to 5
+\par       set variable global.missile_powerup_p2 to 2
+\par 
+\par \b Keyboard Event for <Left> Key:
+\par \b0 execute code:
+\par 
+\par if right = 0
+\par \{
+\par     if highscore_entry = 1
+\par     if player_board_entry = 1
+\par     \{
+\par         left = 1
+\par     \}
+\par \}
+\par if input_cursor_change = 0
+\par \{
+\par     if left = 1
+\par     if highscore_entry = 1
+\par     if player_board_entry = 1
+\par     if player_name_end = 0
+\par     \{
+\par         player_word_value += -1
+\par         player_board_countdown = 1801
+\par     \}
+\par \}
+\par if highscore_entry = 1
+\par \{
+\par     if player_board_entry = 1
+\par     if left = 1
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if input_cursor_change > 6
+\par \{
+\par     if player_board_entry = 1
+\par     if highscore_entry = 1
+\par     if player_name_end = 0
+\par     \{
+\par         player_word_value += -1
+\par         input_cursor_change = 3
+\par         player_board_countdown = 1801
+\par     \}
+\par \}
+\par if player_word_value < 0
+\par \{
+\par     if left = 1
+\par     \{
+\par         player_word_value = 85
+\par     \}
+\par \}
+\par 
+\par if right is equal to 0
+\par       if player_entry is equal to 1
+\par             if cont_p1 is equal to dialogue_check_p1
+\par             if dialogue_p1 is equal to 7
+\par             set variable left to 1
+\par if input_cursor_change is equal to 0
+\par       if left is equal to 1
+\par             if player_entry is equal to 1
+\par             if cont_p1 is equal to dialogue_check_p1
+\par             if dialogue_p1 is equal to 7
+\par             if player_name_end is equal to 0
+\par             set variable player_word_value relative to -1
+\par             set variable player_name_countdown to 1801
+\par if player_entry is equal to 1
+\par       if cont_p1 is equal to dialogue_check_p1
+\par             if dialogue_p1 is equal to 7
+\par             if left is equal to 1
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if player_entry is equal to 1
+\par             if cont_p1 is equal to dialogue_check_p1
+\par             if dialogue_p1 is equal to 7
+\par             if player_name_end is equal to 0
+\par             set variable player_word_value relative to -1
+\par             set variable input_cursor_change to 3
+\par             set variable player_name_countdown to 1801
+\par if player_word_value is smaller than 0
+\par       if left is equal to 1
+\par             set variable player_word_value to 85
+\par 
+\par \b Keyboard Event for <Right> Key:
+\par \b0 execute code:
+\par 
+\par if left = 0
+\par \{
+\par     if highscore_entry = 1
+\par     if player_board_entry = 1
+\par     \{
+\par         right = 1
+\par     \}
+\par \}
+\par if input_cursor_change = 0
+\par \{
+\par     if right = 1
+\par     if highscore_entry = 1
+\par     if player_board_entry = 1
+\par     if player_name_end = 0
+\par     \{
+\par         player_word_value += 1
+\par         player_board_countdown = 1801
+\par     \}
+\par \}
+\par if highscore_entry = 1
+\par \{
+\par     if player_board_entry = 1
+\par     if right = 1
+\par     \{
+\par         input_cursor_change += 1
+\par     \}
+\par \}
+\par if input_cursor_change > 6
+\par \{
+\par     if player_board_entry = 1
+\par     if highscore_entry = 1
+\par     if player_name_end = 0
+\par     \{
+\par         player_word_value += 1
+\par         input_cursor_change = 3
+\par         player_board_countdown = 1801
+\par     \}
+\par \}
+\par if player_word_value > 85
+\par \{
+\par     if right = 1
+\par     \{
+\par         player_word_value = 0
+\par     \}
+\par \}
+\par 
+\par if left is equal to 0
+\par       if player_entry is equal to 1
+\par             if cont_p1 is equal to dialogue_check_p1
+\par             if dialogue_p1 is equal to 7
+\par             set variable right to 1
+\par if input_cursor_change is equal to 0
+\par       if right is equal to 1
+\par             if player_entry is equal to 1
+\par             if cont_p1 is equal to dialogue_check_p1
+\par             if dialogue_p1 is equal to 7
+\par             if player_name_end is equal to 0
+\par             set variable player_word_value relative to 1
+\par             set variable player_name_countdown to 1801
+\par if player_entry is equal to 1
+\par       if cont_p1 is equal to dialogue_check_p1
+\par             if dialogue_p1 is equal to 7
+\par             if right is equal to 1
+\par             set variable input_cursor_change relative to 1
+\par if input_cursor_change is larger than 6
+\par       if player_entry is equal to 1
+\par             if cont_p1 is equal to dialogue_check_p1
+\par             if dialogue_p1 is equal to 7
+\par             if player_name_end is equal to 0
+\par             set variable player_word_value relative to 1
+\par             set variable input_cursor_change to 3
+\par             set variable player_name_countdown to 1801
+\par if player_word_value is larger than 85
+\par       if right is equal to 1
+\par             set variable player_word_value to 0
+\par 
+\par \b Keyboard Event for A-key Key:
+\par \b0 execute code:
+\par 
+\par if right_p2 = 0
+\par \{
+\par     if highscore_entry_p2 = 1
+\par     if player_board_entry = 1
+\par     \{
+\par         left_p2 = 1
+\par     \}
+\par \}
+\par if input_cursor_change_p2 = 0
+\par \{
+\par     if left_p2 = 1
+\par     if highscore_entry_p2 = 1
+\par     if player_board_entry = 1
+\par     if player_name_end_p2 = 0
+\par     \{
+\par         player_word_value_p2 += -1
+\par         player_board_countdown = 1801
+\par     \}
+\par \}
+\par if highscore_entry_p2 = 1
+\par \{
+\par     if player_board_entry = 1
+\par     if left_p2 = 1
+\par     \{
+\par         input_cursor_change_p2 += 1
+\par     \}
+\par \}
+\par if input_cursor_change_p2 > 6
+\par \{
+\par     if player_board_entry = 1
+\par     if highscore_entry_p2 = 1
+\par     if player_name_end_p2 = 0
+\par     \{
+\par         player_word_value_p2 += -1
+\par         input_cursor_change_p2 = 3
+\par         player_board_countdown = 1801
+\par     \}
+\par \}
+\par if player_word_value_p2 < 0
+\par \{
+\par     if left_p2 = 1
+\par     \{
+\par         player_word_value_p2 = 85
+\par     \}
+\par \}
+\par 
+\par if right_p2 is equal to 0
+\par       if player_entry_p2 is equal to 1
+\par             if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             set variable left_p2 to 1
+\par if input_cursor_change_p2 is equal to 0
+\par       if left_p2 is equal to 1
+\par             if player_entry_p2 is equal to 1
+\par             if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             if player_name_end_p2 is equal to 0
+\par             set variable player_word_value_p2 relative to -1
+\par             set variable player_name_countdown_p2 to 1801
+\par if player_entry_p2 is equal to 1
+\par       if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             if left_p2 is equal to 1
+\par             set variable input_cursor_change_p2 relative to 1
+\par if input_cursor_change_p2 is larger than 6
+\par       if player_entry_p2 is equal to 1
+\par             if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             if player_name_end_p2 is equal to 0
+\par             set variable player_word_value_p2 relative to -1
+\par             set variable input_cursor_change_p2 to 3
+\par             set variable player_name_countdown_p2 to 1801
+\par if player_word_value_p2 is smaller than 0
+\par       if left_p2 is equal to 1
+\par             set variable player_word_value_p2 to 85
+\par 
+\par \b Keyboard Event for D-key Key:
+\par \b0 execute code:
+\par 
+\par if left_p2 = 0
+\par \{
+\par     if highscore_entry_p2 = 1
+\par     if player_board_entry = 1
+\par     \{
+\par         right_p2 = 1
+\par     \}
+\par \}
+\par if input_cursor_change_p2 = 0
+\par \{
+\par     if right_p2 = 1
+\par     if highscore_entry_p2 = 1
+\par     if player_board_entry = 1
+\par     if player_name_end_p2 = 0
+\par     \{
+\par         player_word_value_p2 += 1
+\par         player_board_countdown = 1801
+\par     \}
+\par \}
+\par if highscore_entry_p2 = 1
+\par \{
+\par     if player_board_entry = 1
+\par     if right_p2 = 1
+\par     \{
+\par         input_cursor_change_p2 += 1
+\par     \}
+\par \}
+\par if input_cursor_change_p2 > 6
+\par \{
+\par     if player_board_entry = 1
+\par     if highscore_entry_p2 = 1
+\par     if player_name_end_p2 = 0
+\par     \{
+\par         player_word_value_p2 += 1
+\par         input_cursor_change_p2 = 3
+\par         player_board_countdown = 1801
+\par     \}
+\par \}
+\par if player_word_value_p2 > 85
+\par \{
+\par     if right_p2 = 1
+\par     \{
+\par         player_word_value_p2 = 0
+\par     \}
+\par \}
+\par 
+\par if left_p2 is equal to 0
+\par       if player_entry_p2 is equal to 1
+\par             if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             set variable right_p2 to 1
+\par if input_cursor_change_p2 is equal to 0
+\par       if right_p2 is equal to 1
+\par             if player_entry_p2 is equal to 1
+\par             if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             if player_name_end_p2 is equal to 0
+\par             set variable player_word_value_p2 relative to 1
+\par             set variable player_name_countdown_p2 to 1801
+\par if player_entry_p2 is equal to 1
+\par       if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             if right_p2 is equal to 1
+\par             set variable input_cursor_change_p2 relative to 1
+\par if input_cursor_change_p2 is larger than 6
+\par       if player_entry_p2 is equal to 1
+\par             if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             if player_name_end_p2 is equal to 0
+\par             set variable player_word_value_p2 relative to 1
+\par             set variable input_cursor_change_p2 to 3
+\par             set variable player_name_countdown_p2 to 1801
+\par if player_word_value_p2 is larger than 85
+\par       if right_p2 is equal to 1
+\par             set variable player_word_value_p2 to 0
+\par 
+\par \b Keyboard Event for Keypad 4 Key:
+\par \b0 execute code:
+\par 
+\par if right_p2 = 0
+\par \{
+\par     if highscore_entry_p2 = 1
+\par     if player_board_entry = 1
+\par     \{
+\par         left_p2 = 1
+\par     \}
+\par \}
+\par if input_cursor_change_p2 = 0
+\par \{
+\par     if left_p2 = 1
+\par     if highscore_entry_p2 = 1
+\par     if player_board_entry = 1
+\par     if player_name_end_p2 = 0
+\par     \{
+\par         player_word_value_p2 += -1
+\par         player_board_countdown = 1801
+\par     \}
+\par \}
+\par if highscore_entry_p2 = 1
+\par \{
+\par     if player_board_entry = 1
+\par     if left_p2 = 1
+\par     \{
+\par         input_cursor_change_p2 += 1
+\par     \}
+\par \}
+\par if input_cursor_change_p2 > 6
+\par \{
+\par     if player_board_entry = 1
+\par     if highscore_entry_p2 = 1
+\par     if player_name_end_p2 = 0
+\par     \{
+\par         player_word_value_p2 += -1
+\par         input_cursor_change_p2 = 3
+\par         player_board_countdown = 1801
+\par     \}
+\par \}
+\par if player_word_value_p2 < 0
+\par \{
+\par     if left_p2 = 1
+\par     \{
+\par         player_word_value_p2 = 85
+\par     \}
+\par \}
+\par 
+\par if right_p2 is equal to 0
+\par       if player_entry_p2 is equal to 1
+\par             if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             set variable left_p2 to 1
+\par if input_cursor_change_p2 is equal to 0
+\par       if left_p2 is equal to 1
+\par             if player_entry_p2 is equal to 1
+\par             if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             if player_name_end_p2 is equal to 0
+\par             set variable player_word_value_p2 relative to -1
+\par             set variable player_name_countdown_p2 to 1801
+\par if player_entry_p2 is equal to 1
+\par       if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             if left_p2 is equal to 1
+\par             set variable input_cursor_change_p2 relative to 1
+\par if input_cursor_change_p2 is larger than 6
+\par       if player_entry_p2 is equal to 1
+\par             if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             if player_name_end_p2 is equal to 0
+\par             set variable player_word_value_p2 relative to -1
+\par             set variable input_cursor_change_p2 to 3
+\par             set variable player_name_countdown_p2 to 1801
+\par if player_word_value_p2 is smaller than 0
+\par       if left_p2 is equal to 1
+\par             set variable player_word_value_p2 to 85
+\par 
+\par \b Keyboard Event for Keypad 6 Key:
+\par \b0 execute code:
+\par 
+\par if left_p2 = 0
+\par \{
+\par     if highscore_entry_p2 = 1
+\par     if player_board_entry = 1
+\par     \{
+\par         right_p2 = 1
+\par     \}
+\par \}
+\par if input_cursor_change_p2 = 0
+\par \{
+\par     if right_p2 = 1
+\par     if highscore_entry_p2 = 1
+\par     if player_board_entry = 1
+\par     if player_name_end_p2 = 0
+\par     \{
+\par         player_word_value_p2 += 1
+\par         player_board_countdown = 1801
+\par     \}
+\par \}
+\par if highscore_entry_p2 = 1
+\par \{
+\par     if player_board_entry = 1
+\par     if right_p2 = 1
+\par     \{
+\par         input_cursor_change_p2 += 1
+\par     \}
+\par \}
+\par if input_cursor_change_p2 > 6
+\par \{
+\par     if player_board_entry = 1
+\par     if highscore_entry_p2 = 1
+\par     if player_name_end_p2 = 0
+\par     \{
+\par         player_word_value_p2 += 1
+\par         input_cursor_change_p2 = 3
+\par         player_board_countdown = 1801
+\par     \}
+\par \}
+\par if player_word_value_p2 > 85
+\par \{
+\par     if right_p2 = 1
+\par     \{
+\par         player_word_value_p2 = 0
+\par     \}
+\par \}
+\par 
+\par if left_p2 is equal to 0
+\par       if player_entry_p2 is equal to 1
+\par             if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             set variable right_p2 to 1
+\par if input_cursor_change_p2 is equal to 0
+\par       if right_p2 is equal to 1
+\par             if player_entry_p2 is equal to 1
+\par             if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             if player_name_end_p2 is equal to 0
+\par             set variable player_word_value_p2 relative to 1
+\par             set variable player_name_countdown_p2 to 1801
+\par if player_entry_p2 is equal to 1
+\par       if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             if right_p2 is equal to 1
+\par             set variable input_cursor_change_p2 relative to 1
+\par if input_cursor_change_p2 is larger than 6
+\par       if player_entry_p2 is equal to 1
+\par             if cont_p2 is equal to dialogue_check_p2
+\par             if dialogue_p2 is equal to 7
+\par             if player_name_end_p2 is equal to 0
+\par             set variable player_word_value_p2 relative to 1
+\par             set variable input_cursor_change_p2 to 3
+\par             set variable player_name_countdown_p2 to 1801
+\par if player_word_value_p2 is larger than 85
+\par       if right_p2 is equal to 1
+\par             set variable player_word_value_p2 to 0
+\par 
+\par \b Draw Event:
+\par \b0 set the font for drawing text to font_small_fonts_2 and align center
+\par set the drawing color to 8404992
+\par execute code:
+\par 
+\par draw_text(view_xview + 129, view_yview + 33, string(global.number_of_bombs));
+\par 
+\par set the drawing color to 16777215
+\par execute code:
+\par 
+\par draw_text(view_xview + 128, view_yview + 32, string(global.number_of_bombs));
+\par 
+\par set the font for drawing text to font_small_fonts_2 and align left
+\par set the drawing color to 8404992
+\par at position (view_xview + 5,view_yview + 3) draw text: "" + string(score_check) + ""
+\par at position (view_xview + 89,view_yview + 3) draw text: "TOP: " + string(global.hi_score)
+\par set the drawing color to 16744448
+\par at position (view_xview + 5,view_yview + 3) draw text: "" + string(player_dialogue) + ""
+\par set the drawing color to 8404992
+\par at position (view_xview + 5,view_yview + 13) draw text: "" + string(life_check) + ""
+\par at position (view_xview + 5,view_yview + 23) draw text: "" + string(combo_p1) + ""
+\par at position (view_xview + 5,view_yview + 33) draw text: "" + string(medal_combo_p1) + ""
+\par at position (view_xview + 5,view_yview + 215) draw text: "" + string(shield_check) + ""
+\par set the font for drawing text to font_small_fonts_2 and align right
+\par set the drawing color to 255
+\par at position (view_xview + 117,view_yview + 215) draw text: "" + string(bomb_check) + ""
+\par set the font for drawing text to font_small_fonts_2 and align left
+\par set the drawing color to 8404992
+\par at position (view_xview + 177,view_yview + 3) draw text: "" + string(score_check_p2) + ""
+\par set the drawing color to 33023
+\par at position (view_xview + 177,view_yview + 3) draw text: "" + string(player_dialogue_p2) + ""
+\par set the font for drawing text to font_small_fonts_2 and align right
+\par set the drawing color to 8404992
+\par at position (view_xview + 251,view_yview + 13) draw text: "" + string(life_check_p2) + ""
+\par at position (view_xview + 251,view_yview + 23) draw text: "" + string(combo_p2) + ""
+\par at position (view_xview + 251,view_yview + 33) draw text: "" + string(medal_combo_p2) + ""
+\par at position (view_xview + 251,view_yview + 215) draw text: "" + string(shield_check_p2) + ""
+\par set the font for drawing text to font_small_fonts_2 and align left
+\par set the drawing color to 255
+\par at position (view_xview + 139,view_yview + 215) draw text: "" + string(bomb_check_p2) + ""
+\par set the font for drawing text to font_small_fonts and align center
+\par set the drawing color to 8404992
+\par at position (view_xview + 129,view_yview + 113) draw text: "" + string(cont) + ""
+\par at position (view_xview + 129,view_yview + 189) draw text: "" + string(cred) + ""
+\par set the drawing color to 16777215
+\par at position (view_xview + 128,view_yview + 112) draw text: "" + string(cont) + ""
+\par at position (view_xview + 128,view_yview + 188) draw text: "" + string(cred) + ""
+\par set the font for drawing text to font_small_fonts_2 and align left
+\par at position (view_xview + 4,view_yview + 2) draw text: "" + string(score_check) + ""
+\par at position (view_xview + 4,view_yview + 2) draw text: "" + string(player_dialogue) + ""
+\par at position (view_xview + 88,view_yview + 2) draw text: "TOP: " + string(global.hi_score)
+\par at position (view_xview + 4,view_yview + 12) draw text: "" + string(life_check) + ""
+\par at position (view_xview + 4,view_yview + 22) draw text: "" + string(combo_p1) + ""
+\par at position (view_xview + 4,view_yview + 32) draw text: "" + string(medal_combo_p1) + ""
+\par at position (view_xview + 4,view_yview + 214) draw text: "" + string(shield_check) + ""
+\par set the font for drawing text to font_small_fonts_2 and align right
+\par at position (view_xview + 116,view_yview + 214) draw text: "" + string(bomb_check) + ""
+\par set the font for drawing text to font_small_fonts_2 and align left
+\par at position (view_xview + 176,view_yview + 2) draw text: "" + string(score_check_p2) + ""
+\par at position (view_xview + 176,view_yview + 2) draw text: "" + string(player_dialogue_p2) + ""
+\par set the font for drawing text to font_small_fonts_2 and align right
+\par at position (view_xview + 250,view_yview + 12) draw text: "" + string(life_check_p2) + ""
+\par at position (view_xview + 250,view_yview + 22) draw text: "" + string(combo_p2) + ""
+\par at position (view_xview + 250,view_yview + 32) draw text: "" + string(medal_combo_p2) + ""
+\par at position (view_xview + 250,view_yview + 214) draw text: "" + string(shield_check_p2) + ""
+\par set the font for drawing text to font_small_fonts_2 and align left
+\par at position (view_xview + 138,view_yview + 214) draw text: "" + string(bomb_check_p2) + ""
+\par set the drawing color to 16744448
+\par set the font for drawing text to font_small_font_big and align center
+\par execute code:
+\par 
+\par draw_text(view_xview + 129, view_yview + 25, string(player_title));
+\par 
+\par set the drawing color to 33023
+\par execute code:
+\par 
+\par draw_text(view_xview + 129, view_yview + 107, string(player_title_p2));
+\par 
+\par set the drawing color to 8404992
+\par set the font for drawing text to font_small_fonts_2 and align center
+\par execute code:
+\par 
+\par draw_text(view_xview + 129, view_yview + 49, string(player_score_message));
+\par draw_text(view_xview + 129, view_yview + 73, string(player_entry_message));
+\par draw_text(view_xview + 129, view_yview + 143, string(player_score_message_p2));
+\par draw_text(view_xview + 129, view_yview + 167, string(player_entry_message_p2));
+\par 
+\par set the font for drawing text to font_small_fonts_2 and align left
+\par execute code:
+\par 
+\par draw_text(view_xview + 56, view_yview + 97, string(player_entry_screen));
+\par draw_text(view_xview + 56, view_yview + 191, string(player_entry_screen_p2));
+\par 
+\par set the font for drawing text to font_small_fonts_2 and align right
+\par execute code:
+\par 
+\par draw_text(view_xview + 52, view_yview + 97, string(score_place_appear));
+\par draw_text(view_xview + 52, view_yview + 191, string(score_place_appear_p2));
+\par 
+\par set the drawing color to 16777215
+\par set the font for drawing text to font_small_font_big and align center
+\par execute code:
+\par 
+\par draw_text(view_xview + 128, view_yview + 24, string(player_title));
+\par draw_text(view_xview + 128, view_yview + 106, string(player_title_p2));
+\par 
+\par set the font for drawing text to font_small_fonts_2 and align center
+\par execute code:
+\par 
+\par draw_text(view_xview + 128, view_yview + 48, string(player_score_message));
+\par draw_text(view_xview + 128, view_yview + 72, string(player_entry_message));
+\par draw_text(view_xview + 128, view_yview + 142, string(player_score_message_p2));
+\par draw_text(view_xview + 128, view_yview + 166, string(player_entry_message_p2));
+\par 
+\par set the font for drawing text to font_small_fonts_2 and align left
+\par execute code:
+\par 
+\par draw_text(view_xview + 55, view_yview + 96, string(player_entry_screen));
+\par draw_text(view_xview + 55, view_yview + 190, string(player_entry_screen_p2));
+\par 
+\par set the font for drawing text to font_small_fonts_2 and align right
+\par execute code:
+\par 
+\par draw_text(view_xview + 51, view_yview + 96, string(score_place_appear));
+\par draw_text(view_xview + 51, view_yview + 190, string(score_place_appear_p2));
+\par 
+\par if dialogue is equal to 5
+\par       if player_board_entry is equal to 0
+\par             set the font for drawing text to font_small_font_big and align center
+\par             set the drawing color to 8404992
+\par             at position (view_xview + 129,view_yview + 25) draw text: "BEST SPACE FIGHTER PILOTS"
+\par             set the drawing color to 16777215
+\par             at position (view_xview + 128,view_yview + 24) draw text: "BEST SPACE FIGHTER PILOTS"
+\par             set the font for drawing text to font_small_fonts_2 and align right
+\par             set the drawing color to 8404992
+\par             execute code:
+\par 
+\par draw_text(view_xview + 253, view_yview + 49, "SCORE");
+\par draw_text(view_xview + 28, view_yview + 61, "1ST.");
+\par draw_text(view_xview + 28, view_yview + 73, "2ND.");
+\par draw_text(view_xview + 28, view_yview + 85, "3RD.");
+\par draw_text(view_xview + 28, view_yview + 97, "4TH.");
+\par draw_text(view_xview + 28, view_yview + 109, "5TH.");
+\par draw_text(view_xview + 28, view_yview + 121, "6TH.");
+\par draw_text(view_xview + 28, view_yview + 133, "7TH.");
+\par draw_text(view_xview + 28, view_yview + 145, "8TH.");
+\par draw_text(view_xview + 28, view_yview + 157, "9TH.");
+\par draw_text(view_xview + 28, view_yview + 169, "10TH.");
+\par 
+\par             set the drawing color to 16777215
+\par             execute code:
+\par 
+\par draw_text(view_xview + 252, view_yview + 48, "SCORE");
+\par draw_text(view_xview + 27, view_yview + 60, "1ST.");
+\par draw_text(view_xview + 27, view_yview + 72, "2ND.");
+\par draw_text(view_xview + 27, view_yview + 84, "3RD.");
+\par draw_text(view_xview + 27, view_yview + 96, "4TH.");
+\par draw_text(view_xview + 27, view_yview + 108, "5TH.");
+\par draw_text(view_xview + 27, view_yview + 120, "6TH.");
+\par draw_text(view_xview + 27, view_yview + 132, "7TH.");
+\par draw_text(view_xview + 27, view_yview + 144, "8TH.");
+\par draw_text(view_xview + 27, view_yview + 156, "9TH.");
+\par draw_text(view_xview + 27, view_yview + 168, "10TH.");
+\par 
+\par             set the font for drawing text to font_small_fonts_2 and align left
+\par             set the drawing color to 8404992
+\par             execute code:
+\par 
+\par draw_highscore(view_xview + 32, view_yview + 61, view_xview + 253, view_yview + 185)
+\par draw_text(view_xview + 5, view_yview + 49, "RANK");
+\par draw_text(view_xview + 32, view_yview + 49, "NAME");
+\par 
+\par             set the drawing color to 16777215
+\par             execute code:
+\par 
+\par draw_highscore(view_xview + 31, view_yview + 60, view_xview + 252, view_yview + 184)
+\par draw_text(view_xview + 4, view_yview + 48, "RANK");
+\par draw_text(view_xview + 31, view_yview + 48, "NAME");
+\par 
+\par             set the font for drawing text to font_small_fonts_2 and align center
+\par             set the drawing color to 32896
+\par             execute code:
+\par 
+\par draw_text(view_xview + 129, view_yview + 193, "Top 10 on record");
+\par 
+\par             set the drawing color to 65535
+\par             execute code:
+\par 
+\par draw_text(view_xview + 128, view_yview + 192, "Top 10 on record");
+\par 
+\par 
+\par \b Key Press Event for <Enter> Key:
+\par \b0 execute code:
+\par 
+\par //For player entry screen
+\par if highscore_entry = 1
+\par \{
+\par    if player_name_end = 0
+\par    if player_name_length < 24
+\par    if player_board_entry = 1
+\par    \{
+\par       player_name_enter = 1
+\par       highscore_enter = 1
+\par    \}
+\par \}
+\par //For in-game score entry
+\par if player_entry = 1
+\par \{
+\par    if player_name_end = 0
+\par    if player_name_length < 24
+\par    if cont_p1 = dialogue_check_p1
+\par    if dialogue_p1 = 7
+\par    \{
+\par       player_name_enter = 1
+\par       player_name_countdown = -1
+\par    \}
+\par \}
+\par 
+\par if dialogue is equal to 5
+\par       if game_over_value is equal to 0
+\par             if press_once is equal to 0
+\par             set time line tl_highscore_fade_pressed at position 0, Start Immediately and Don't Loop
+\par             set variable press_once to 1
+\par if player_entry is equal to 0
+\par       if game_over_p1 is equal to 0
+\par             if global.complete is equal to 0
+\par             if global.game_over_name_entered is equal to 0
+\par             set variable dialogue_p1 to 0
+\par if global.player_one is equal to 0
+\par       if game_over is equal to 0
+\par             if player_entry is equal to 0
+\par             if player_name_halt is equal to 0
+\par             if game_over_p1 is equal to 0
+\par             if global.complete is equal to 0
+\par             if global.game_over_name_entered is equal to 0
+\par             set variable global.player_one to 1
+\par if global.player_one is equal to 1
+\par       if continue_play_p1 is equal to 1
+\par             if player_entry is equal to 0
+\par             if player_name_halt is equal to 0
+\par             if game_over_p1 is equal to 0
+\par             if global.complete is equal to 0
+\par             if global.game_over_name_entered is equal to 0
+\par             set variable global.continue_count relative to 1
+\par             set variable continue_play_p1 to 0
+\par             set variable global.no_continue to 1
+\par             create instance of object obj_continue_checker at relative position (0,0)
+\par if global.co_op is equal to 0
+\par       if global.player_one is equal to 1
+\par             if global.player_two is equal to 1
+\par             if game_over is equal to 0
+\par             if player_entry is equal to 0
+\par             if player_name_halt is equal to 0
+\par             if game_over_p1 is equal to 0
+\par             if global.complete is equal to 0
+\par             if global.game_over_name_entered is equal to 0
+\par             set variable global.co_op to 1
+\par if global.player_one_active is equal to 0
+\par       if player_one_button is equal to 0
+\par             if global.credit is larger than 0
+\par             if global.free is equal to 0
+\par             if game_over is equal to 0
+\par             if player_entry is equal to 0
+\par             if player_name_halt is equal to 0
+\par             if game_over_p1 is equal to 0
+\par             if global.complete is equal to 0
+\par             if global.game_over_name_entered is equal to 0
+\par             set Alarm 3 to 1
+\par             set variable out_of_life to 0
+\par             set variable dialogue to 0
+\par             set variable player_one_button to 1
+\par             set variable global.player_one_active to 1
+\par             set variable global.credit relative to -1
+\par             set variable countdown to 9
+\par             set variable countdown_p1 to 9
+\par             set variable contcheck to 0
+\par             set variable contcheck_p1 to 0
+\par             set variable contcheck_p2 to 0
+\par             set variable player_left_p1 to 0
+\par             set variable game_over_p1 to 0
+\par             set variable global.player_start to 1
+\par             execute code:
+\par 
+\par player_name_countdown = 1801
+\par player_name_countdown_p2 = 1801
+\par 
+\par             execute code:
+\par 
+\par global.bomb = global.number_of_bombs
+\par global.shield = 100
+\par lives = global.life
+\par 
+\par             set Alarm 5 to 3
+\par             set Alarm 11 to -1
+\par if global.player_one_active is equal to 0
+\par       if player_one_button is equal to 0
+\par             if global.free is equal to 1
+\par             if game_over is equal to 0
+\par             if player_entry is equal to 0
+\par             if player_name_halt is equal to 0
+\par             if game_over_p1 is equal to 0
+\par             if global.complete is equal to 0
+\par             if global.game_over_name_entered is equal to 0
+\par             set Alarm 3 to 1
+\par             set variable out_of_life to 0
+\par             set variable dialogue to 0
+\par             set variable player_one_button to 1
+\par             set variable global.player_one_active to 1
+\par             set variable countdown to 9
+\par             set variable countdown_p1 to 9
+\par             set variable contcheck to 0
+\par             set variable contcheck_p1 to 0
+\par             set variable contcheck_p2 to 0
+\par             set variable player_left_p1 to 0
+\par             set variable game_over_p1 to 0
+\par             set variable global.player_start to 1
+\par             execute code:
+\par 
+\par player_name_countdown = 1801
+\par player_name_countdown_p2 = 1801
+\par 
+\par             execute code:
+\par 
+\par global.bomb = global.number_of_bombs
+\par global.shield = 100
+\par lives = global.life
+\par 
+\par             set Alarm 5 to 3
+\par             set Alarm 11 to -1
+\par 
+\par \b Key Press Event for <Space> Key:
+\par \b0 execute code:
+\par 
+\par //For player entry screen
+\par if highscore_entry_p2 = 1
+\par \{
+\par    if player_name_end_p2 = 0
+\par    if player_name_length_p2 < 24
+\par    if player_board_entry = 1
+\par    \{
+\par       player_name_enter_p2 = 1
+\par       highscore_enter_p2 = 1
+\par    \}
+\par \}
+\par //For in-game score entry
+\par if player_entry_p2 = 1
+\par \{
+\par    if player_name_end_p2 = 0
+\par    if player_name_length_p2 < 24
+\par    if cont_p2 = dialogue_check_p2
+\par    if dialogue_p2 = 7
+\par    \{
+\par       player_name_enter_p2 = 1
+\par       player_name_countdown_p2 = -1
+\par    \}
+\par \}
+\par 
+\par if dialogue is equal to 5
+\par       if game_over_value is equal to 0
+\par             if press_once is equal to 0
+\par             set time line tl_highscore_fade_pressed at position 0, Start Immediately and Don't Loop
+\par             set variable press_once to 1
+\par if player_entry_p2 is equal to 0
+\par       if game_over_p2 is equal to 0
+\par             if global.complete is equal to 0
+\par             if global.game_over_name_entered_p2 is equal to 0
+\par             set variable dialogue_p2 to 0
+\par if global.player_two is equal to 0
+\par       if game_over is equal to 0
+\par             if player_entry_p2 is equal to 0
+\par             if player_name_halt_p2 is equal to 0
+\par             if game_over_p2 is equal to 0
+\par             if global.complete is equal to 0
+\par             if global.game_over_name_entered_p2 is equal to 0
+\par             set variable global.player_two to 1
+\par if global.player_two is equal to 1
+\par       if continue_play_p2 is equal to 1
+\par             if player_entry_p2 is equal to 0
+\par             if player_name_halt_p2 is equal to 0
+\par             if game_over_p2 is equal to 0
+\par             if global.complete is equal to 0
+\par             if global.game_over_name_entered_p2 is equal to 0
+\par             set variable global.continue_count_p2 relative to 1
+\par             set variable continue_play_p2 to 0
+\par             set variable global.no_continue_p2 to 1
+\par             create instance of object obj_continue_checker_p2 at relative position (0,0)
+\par if global.co_op is equal to 0
+\par       if global.player_one is equal to 1
+\par             if global.player_two is equal to 1
+\par             if game_over is equal to 0
+\par             if player_entry_p2 is equal to 0
+\par             if player_name_halt_p2 is equal to 0
+\par             if game_over_p2 is equal to 0
+\par             if global.complete is equal to 0
+\par             if global.game_over_name_entered_p2 is equal to 0
+\par             set variable global.co_op to 1
+\par if global.player_two_active is equal to 0
+\par       if player_two_button is equal to 0
+\par             if global.credit is larger than 0
+\par             if global.free is equal to 0
+\par             if game_over is equal to 0
+\par             if player_entry_p2 is equal to 0
+\par             if player_name_halt_p2 is equal to 0
+\par             if game_over_p2 is equal to 0
+\par             if global.complete is equal to 0
+\par             if global.game_over_name_entered_p2 is equal to 0
+\par             set Alarm 4 to 1
+\par             set variable out_of_life to 0
+\par             set variable dialogue to 0
+\par             set variable player_two_button to 1
+\par             set variable global.player_two_active to 1
+\par             set variable global.credit relative to -1
+\par             set variable countdown to 9
+\par             set variable countdown_p2 to 9
+\par             set variable contcheck to 0
+\par             set variable contcheck_p1 to 0
+\par             set variable contcheck_p2 to 0
+\par             set variable player_left_p2 to 0
+\par             set variable game_over_p2 to 0
+\par             set variable global.player_start_p2 to 1
+\par             execute code:
+\par 
+\par player_name_countdown = 1801
+\par player_name_countdown_p2 = 1801
+\par 
+\par             execute code:
+\par 
+\par global.bomb_p2 = global.number_of_bombs
+\par global.shield_p2 = 100
+\par global.life_p2 = global.life
+\par 
+\par             set Alarm 5 to 3
+\par             set Alarm 11 to -1
+\par if global.player_two_active is equal to 0
+\par       if player_two_button is equal to 0
+\par             if global.free is equal to 1
+\par             if game_over is equal to 0
+\par             if player_entry_p2 is equal to 0
+\par             if player_name_halt_p2 is equal to 0
+\par             if game_over_p2 is equal to 0
+\par             if global.complete is equal to 0
+\par             if global.game_over_name_entered_p2 is equal to 0
+\par             set Alarm 4 to 1
+\par             set variable out_of_life to 0
+\par             set variable player_two_button to 1
+\par             set variable global.player_two_active to 1
+\par             set variable countdown to 9
+\par             set variable countdown_p2 to 9
+\par             set variable contcheck to 0
+\par             set variable contcheck_p1 to 0
+\par             set variable contcheck_p2 to 0
+\par             set variable player_left_p2 to 0
+\par             set variable game_over_p2 to 0
+\par             set variable global.player_start_p2 to 1
+\par             execute code:
+\par 
+\par player_name_countdown = 1801
+\par player_name_countdown_p2 = 1801
+\par 
+\par             execute code:
+\par 
+\par global.bomb_p2 = global.number_of_bombs
+\par global.shield_p2 = 100
+\par global.life_p2 = global.life
+\par 
+\par             set Alarm 5 to 3
+\par             set Alarm 11 to -1
+\par 
+\par \b Key Press Event for K-key Key:
+\par \b0 execute code:
+\par 
+\par //For player entry screen
+\par if highscore_entry_p2 = 1
+\par \{
+\par     if player_name_end_p2 = 0
+\par     if player_word_value_p2 < 84
+\par     if player_name_length_p2 < 24
+\par     if player_board_entry = 1
+\par    \{
+\par       player_name_length_p2 += 1
+\par       player_name_p2 += player_word_p2
+\par       player_name_delete_p2 = player_name_p2
+\par       player_board_countdown = 1801
+\par    \}
+\par \}
+\par if highscore_entry_p2 = 1
+\par \{
+\par    if player_name_end_p2 = 0
+\par    if player_word_value_p2 = 84
+\par    if player_name_length_p2 > 0
+\par    if player_board_entry = 1
+\par    \{
+\par       player_name_p2 = string_delete(player_name_delete_p2, player_name_length_p2, 1)
+\par       player_name_length_p2 -= 1
+\par       player_name_delete_p2 = player_name_p2
+\par       player_board_countdown = 1801
+\par    \}
+\par \}
+\par if highscore_entry_p2 = 1
+\par \{
+\par    if player_name_end_p2 = 0
+\par    if player_name_length_p2 > 23
+\par    if player_board_entry = 1
+\par    \{
+\par       player_name_enter_p2 = 1
+\par       highscore_enter_p2 = 1
+\par    \}
+\par \}
+\par if highscore_entry_p2 = 1
+\par \{
+\par    if player_name_end_p2 = 0
+\par    if player_word_value_p2 = 85
+\par    if player_name_length_p2 < 24
+\par    if player_board_entry = 1
+\par    \{
+\par       player_name_enter_p2 = 1
+\par       highscore_enter_p2 = 1
+\par    \}
+\par \}
+\par //For in-game score entry
+\par if player_entry_p2 = 1
+\par \{
+\par    if player_name_end_p2 = 0
+\par    if player_word_value_p2 < 84
+\par    if player_name_length_p2 < 24
+\par    if cont_p2 = dialogue_check_p2
+\par    if dialogue_p2 = 7
+\par    \{
+\par       player_name_length_p2 += 1
+\par       player_name_p2 += player_word_p2
+\par       player_name_delete_p2 = player_name_p2
+\par       player_name_countdown_p2 = 1801
+\par    \}
+\par \}
+\par if player_entry_p2 = 1
+\par \{
+\par    if player_name_end_p2 = 0
+\par    if player_word_value_p2 = 84
+\par    if player_name_length_p2 > 0
+\par    if cont_p2 = dialogue_check_p2
+\par    if dialogue_p2 = 7
+\par    \{
+\par       player_name_p2 = string_delete(player_name_delete_p2, player_name_length_p2, 1)
+\par       player_name_length_p2 -= 1
+\par       player_name_delete_p2 = player_name_p2
+\par       player_name_countdown_p2 = 1801
+\par    \}
+\par \}
+\par if player_entry_p2 = 1
+\par \{
+\par    if player_name_end_p2 = 0
+\par    if player_name_length_p2 > 23
+\par    if cont_p2 = dialogue_check_p2
+\par    if dialogue_p2 = 7
+\par    \{
+\par       player_name_enter_p2 = 1
+\par       player_name_countdown_p2 = -1
+\par    \}
+\par \}
+\par if player_entry_p2 = 1
+\par \{
+\par    if player_name_end_p2 = 0
+\par    if player_word_value_p2 = 85
+\par    if player_name_length_p2 < 24
+\par    if cont_p2 = dialogue_check_p2
+\par    if dialogue_p2 = 7
+\par    \{
+\par       player_name_enter_p2 = 1
+\par       player_name_countdown_p2 = -1
+\par    \}
+\par \}
+\par 
+\par if dialogue is equal to 5
+\par       if game_over_value is equal to 0
+\par             if press_once is equal to 0
+\par             set time line tl_highscore_fade_pressed at position 0, Start Immediately and Don't Loop
+\par             set variable press_once to 1
+\par if global.life_p2 is smaller than 0
+\par       if global.player_two_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if countdown_p2 is smaller than 8
+\par             if player_entry_p2 is equal to 0
+\par             if global.complete is equal to 0
+\par             set variable countdown_p2 relative to -1
+\par             set Alarm 6 to 30
+\par if global.life_p2 is smaller than 0
+\par       if countdown_p2 is smaller than 0
+\par             if global.player_two_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if game_over_p2 is equal to 0
+\par             if global.score_p2 is larger than highscore_value(10)
+\par             if player_entry_p2 is equal to 0
+\par             set Alarm 6 to 1
+\par if global.life_p2 is smaller than 0
+\par       if countdown_p2 is smaller than 0
+\par             if global.player_two_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if game_over_p2 is equal to 0
+\par             if global.score_p2 is not larger than highscore_value(10)
+\par             if player_entry_p2 is equal to 0
+\par             set variable contcheck_p2 to 0
+\par             set variable game_over_p2 to 1
+\par             set variable player_check_p2 to 3
+\par             set variable global.co_op to 0
+\par             set variable continue_play_p2 to 0
+\par             execute code:
+\par 
+\par global.powerup_p2 = 0
+\par global.missile_powerup_p2 = 0
+\par global.weapon_p2 = 0
+\par global.shield_p2 = 100
+\par global.missile_p2 = 0
+\par global.missile_type_p2 = 0
+\par global.missile_side_p2 = 0
+\par global.ammo_p2 = 2
+\par global.subweapon_p2 = 0
+\par global.bomb_p2 = global.number_of_bombs
+\par global.bomb_total_p2 = 0
+\par global.combo_p2 = 0
+\par global.last_combo_p2 = 0
+\par global.point_combo_p2 = 0
+\par global.last_point_combo_p2 = 0
+\par global.bomb_drop_p2 = 0
+\par global.max_combo_p2 = 0
+\par global.max_point_combo_p2 = 0
+\par global.silver_medal_p2 = 0
+\par global.gold_medal_p2 = 0
+\par global.star_medal_p2 = 0
+\par global.enemy_destroyed_p2 = 0
+\par global.item_collect_p2 = 0
+\par global.medal_p2 = 0
+\par global.total_p2 = 0
+\par global.player_over_p2 = 0
+\par global.score_p2 = 0
+\par global.life_p2 = global.life
+\par player_name_p2 = ""
+\par player_name_entry_p2 = ""
+\par player_name_countdown_p2 = 1801
+\par player_name_end_p2 = 0
+\par 
+\par             set Alarm 11 to 1
+\par if dialogue is equal to 1
+\par       if global.player_two is equal to 1
+\par             if countdown is smaller than 8
+\par             if player_entry_p2 is equal to 0
+\par             set Alarm 1 to 30
+\par             set variable countdown relative to -1
+\par if countdown is smaller than 0
+\par       if game_over is equal to 0
+\par             if end_game is equal to 0
+\par             set variable contcheck to 0
+\par             set variable dialogue to 3
+\par             set variable global.over to 1
+\par             set variable game_over to 1
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for L-key Key:
+\par \b0 execute code:
+\par 
+\par //For player entry screen
+\par if highscore_entry_p2 = 1
+\par \{
+\par    if player_name_end_p2 = 0
+\par    if player_name_length_p2 > 0
+\par    if player_board_entry = 1
+\par    \{
+\par       player_name_p2 = string_delete(player_name_delete_p2, player_name_length_p2, 1)
+\par       player_name_length_p2 -= 1
+\par       player_name_delete_p2 = player_name_p2
+\par       player_board_countdown = 1801
+\par    \}
+\par \}
+\par //For in-game score entry
+\par if player_entry_p2 = 1
+\par \{
+\par    if player_name_end_p2 = 0
+\par    if player_name_length_p2 > 0
+\par    if cont_p2 = dialogue_check_p2
+\par    if dialogue_p2 = 7
+\par    \{
+\par       player_name_p2 = string_delete(player_name_delete_p2, player_name_length_p2, 1)
+\par       player_name_length_p2 -= 1
+\par       player_name_delete_p2 = player_name_p2
+\par       player_name_countdown_p2 = 1801
+\par    \}
+\par \}
+\par 
+\par if dialogue is equal to 5
+\par       if game_over_value is equal to 0
+\par             if press_once is equal to 0
+\par             set time line tl_highscore_fade_pressed at position 0, Start Immediately and Don't Loop
+\par             set variable press_once to 1
+\par if global.life_p2 is smaller than 0
+\par       if global.player_two_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if countdown_p2 is smaller than 8
+\par             if player_entry_p2 is equal to 0
+\par             if global.complete is equal to 0
+\par             set variable countdown_p2 relative to -1
+\par             set Alarm 6 to 30
+\par if global.life_p2 is smaller than 0
+\par       if countdown_p2 is smaller than 0
+\par             if global.player_two_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if game_over_p2 is equal to 0
+\par             if global.score_p2 is larger than highscore_value(10)
+\par             if player_entry_p2 is equal to 0
+\par             set Alarm 6 to 1
+\par if global.life_p2 is smaller than 0
+\par       if countdown_p2 is smaller than 0
+\par             if global.player_two_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if game_over_p2 is equal to 0
+\par             if global.score_p2 is not larger than highscore_value(10)
+\par             if player_entry_p2 is equal to 0
+\par             set variable contcheck_p2 to 0
+\par             set variable game_over_p2 to 1
+\par             set variable player_check_p2 to 3
+\par             set variable global.co_op to 0
+\par             set variable continue_play_p2 to 0
+\par             execute code:
+\par 
+\par global.powerup_p2 = 0
+\par global.missile_powerup_p2 = 0
+\par global.weapon_p2 = 0
+\par global.shield_p2 = 100
+\par global.missile_p2 = 0
+\par global.missile_type_p2 = 0
+\par global.missile_side_p2 = 0
+\par global.ammo_p2 = 2
+\par global.subweapon_p2 = 0
+\par global.bomb_p2 = global.number_of_bombs
+\par global.bomb_total_p2 = 0
+\par global.combo_p2 = 0
+\par global.last_combo_p2 = 0
+\par global.point_combo_p2 = 0
+\par global.last_point_combo_p2 = 0
+\par global.bomb_drop_p2 = 0
+\par global.max_combo_p2 = 0
+\par global.max_point_combo_p2 = 0
+\par global.silver_medal_p2 = 0
+\par global.gold_medal_p2 = 0
+\par global.star_medal_p2 = 0
+\par global.enemy_destroyed_p2 = 0
+\par global.item_collect_p2 = 0
+\par global.medal_p2 = 0
+\par global.total_p2 = 0
+\par global.player_over_p2 = 0
+\par global.score_p2 = 0
+\par global.life_p2 = global.life
+\par player_name_p2 = ""
+\par player_name_entry_p2 = ""
+\par player_name_countdown_p2 = 1801
+\par player_name_end_p2 = 0
+\par 
+\par             set Alarm 11 to 1
+\par if dialogue is equal to 1
+\par       if global.player_two is equal to 1
+\par             if countdown is smaller than 8
+\par             if player_entry_p2 is equal to 0
+\par             set Alarm 1 to 30
+\par             set variable countdown relative to -1
+\par if countdown is smaller than 0
+\par       if game_over is equal to 0
+\par             if end_game is equal to 0
+\par             set variable contcheck to 0
+\par             set variable dialogue to 3
+\par             set variable global.over to 1
+\par             set variable game_over to 1
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for X-key Key:
+\par \b0 execute code:
+\par 
+\par //For player entry screen
+\par if highscore_entry = 1
+\par \{
+\par    if player_name_end = 0
+\par    if player_name_length > 0
+\par    if player_board_entry = 1
+\par    \{
+\par       player_name = string_delete(player_name_delete, player_name_length, 1)
+\par       player_name_length -= 1
+\par       player_name_delete = player_name
+\par       player_board_countdown = 1801
+\par    \}
+\par \}
+\par //For in-game score entry
+\par if player_entry = 1
+\par \{
+\par    if player_name_end = 0
+\par    if player_name_length > 0
+\par    if cont_p1 = dialogue_check_p1
+\par    if dialogue_p1 = 7
+\par    \{
+\par       player_name = string_delete(player_name_delete, player_name_length, 1)
+\par       player_name_length -= 1
+\par       player_name_delete = player_name
+\par       player_name_countdown = 1801
+\par    \}
+\par \}
+\par 
+\par if dialogue is equal to 5
+\par       if game_over_value is equal to 0
+\par             if press_once is equal to 0
+\par             set time line tl_highscore_fade_pressed at position 0, Start Immediately and Don't Loop
+\par             set variable press_once to 1
+\par If lives are smaller than 0
+\par       if global.player_one_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if countdown_p1 is smaller than 8
+\par             if player_entry is equal to 0
+\par             if global.complete is equal to 0
+\par             set variable countdown_p1 relative to -1
+\par             set Alarm 6 to 30
+\par If lives are smaller than 0
+\par       if countdown_p1 is smaller than 0
+\par             if global.player_one_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if game_over_p1 is equal to 0
+\par             if score is larger than highscore_value(10)
+\par             if player_entry is equal to 0
+\par             set Alarm 6 to 1
+\par If lives are smaller than 0
+\par       if countdown_p1 is smaller than 0
+\par             if global.player_one_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if game_over_p1 is equal to 0
+\par             if score is not larger than highscore_value(10)
+\par             if player_entry is equal to 0
+\par             set variable contcheck_p1 to 0
+\par             set variable game_over_p1 to 1
+\par             set variable player_check to 3
+\par             set variable global.co_op to 0
+\par             set variable continue_play_p1 to 0
+\par             execute code:
+\par 
+\par global.powerup = 0
+\par global.missile_powerup = 0
+\par global.weapon = 0
+\par global.shield = 100
+\par global.missile = 0
+\par global.missile_type = 0
+\par global.missile_side = 0
+\par global.ammo = 2
+\par global.subweapon = 0
+\par global.bomb = global.number_of_bombs
+\par global.bomb_total = 0
+\par global.combo = 0
+\par global.last_combo = 0
+\par global.point_combo = 0
+\par global.last_point_combo = 0
+\par global.bomb_drop = 0
+\par global.max_combo = 0
+\par global.max_point_combo = 0
+\par global.silver_medal = 0
+\par global.gold_medal = 0
+\par global.star_medal = 0
+\par global.enemy_destroyed = 0
+\par global.item_collect = 0
+\par global.medal = 0
+\par global.total = 0
+\par global.player_over = 0
+\par score = 0
+\par lives = global.life
+\par player_name = ""
+\par player_name_entry = ""
+\par player_name_countdown = 1801
+\par player_name_end = 0
+\par 
+\par             set Alarm 11 to 1
+\par if dialogue is equal to 1
+\par       if global.player_one is equal to 1
+\par             if countdown is smaller than 8
+\par             if player_entry is equal to 0
+\par             set Alarm 1 to 30
+\par             set variable countdown relative to -1
+\par if countdown is smaller than 0
+\par       if game_over is equal to 0
+\par             if end_game is equal to 0
+\par             set variable contcheck to 0
+\par             set variable dialogue to 3
+\par             set variable global.over to 1
+\par             set variable game_over to 1
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for Z-key Key:
+\par \b0 execute code:
+\par 
+\par //For player entry screen
+\par if highscore_entry = 1
+\par \{
+\par     if player_name_end = 0
+\par     if player_word_value < 84
+\par     if player_name_length < 24
+\par     if player_board_entry = 1
+\par    \{
+\par       player_name_length += 1
+\par       player_name += player_word
+\par       player_name_delete = player_name
+\par       player_board_countdown = 1801
+\par    \}
+\par \}
+\par if highscore_entry = 1
+\par \{
+\par    if player_name_end = 0
+\par    if player_word_value = 84
+\par    if player_name_length > 0
+\par    if player_board_entry = 1
+\par    \{
+\par       player_name = string_delete(player_name_delete, player_name_length, 1)
+\par       player_name_length -= 1
+\par       player_name_delete = player_name
+\par       player_board_countdown = 1801
+\par    \}
+\par \}
+\par if highscore_entry = 1
+\par \{
+\par    if player_name_end = 0
+\par    if player_name_length > 23
+\par    if player_board_entry = 1
+\par    \{
+\par       player_name_enter = 1
+\par       highscore_enter = 1
+\par    \}
+\par \}
+\par if highscore_entry = 1
+\par \{
+\par    if player_name_end = 0
+\par    if player_word_value = 85
+\par    if player_name_length < 24
+\par    if player_board_entry = 1
+\par    \{
+\par       player_name_enter = 1
+\par       highscore_enter = 1
+\par    \}
+\par \}
+\par //For in-game score entry
+\par if player_entry = 1
+\par \{
+\par     if player_name_end = 0
+\par     if player_word_value < 84
+\par     if player_name_length < 24
+\par     if cont_p1 = dialogue_check_p1
+\par     if dialogue_p1 = 7
+\par    \{
+\par       player_name_length += 1
+\par       player_name += player_word
+\par       player_name_delete = player_name
+\par       player_name_countdown = 1801
+\par    \}
+\par \}
+\par if player_entry = 1
+\par \{
+\par    if player_name_end = 0
+\par    if player_word_value = 84
+\par    if player_name_length > 0
+\par    if cont_p1 = dialogue_check_p1
+\par    if dialogue_p1 = 7
+\par    \{
+\par       player_name = string_delete(player_name_delete, player_name_length, 1)
+\par       player_name_length -= 1
+\par       player_name_delete = player_name
+\par       player_name_countdown = 1801
+\par    \}
+\par \}
+\par if player_entry = 1
+\par \{
+\par    if player_name_end = 0
+\par    if player_name_length > 23
+\par    if cont_p1 = dialogue_check_p1
+\par    if dialogue_p1 = 7
+\par    \{
+\par       player_name_enter = 1
+\par       player_name_countdown = -1
+\par    \}
+\par \}
+\par if player_entry = 1
+\par \{
+\par    if player_name_end = 0
+\par    if player_word_value = 85
+\par    if player_name_length < 24
+\par    if cont_p1 = dialogue_check_p1
+\par    if dialogue_p1 = 7
+\par    \{
+\par       player_name_enter = 1
+\par       player_name_countdown = -1
+\par    \}
+\par \}
+\par 
+\par if dialogue is equal to 5
+\par       if game_over_value is equal to 0
+\par             if press_once is equal to 0
+\par             set time line tl_highscore_fade_pressed at position 0, Start Immediately and Don't Loop
+\par             set variable press_once to 1
+\par If lives are smaller than 0
+\par       if global.player_one_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if countdown_p1 is smaller than 8
+\par             if player_entry is equal to 0
+\par             if global.complete is equal to 0
+\par             set variable countdown_p1 relative to -1
+\par             set Alarm 6 to 30
+\par If lives are smaller than 0
+\par       if countdown_p1 is smaller than 0
+\par             if global.player_one_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if game_over_p1 is equal to 0
+\par             if score is larger than highscore_value(10)
+\par             if player_entry is equal to 0
+\par             set Alarm 6 to 1
+\par If lives are smaller than 0
+\par       if countdown_p1 is smaller than 0
+\par             if global.player_one_active is equal to 0
+\par             if dialogue is equal to 0
+\par             if game_over_p1 is equal to 0
+\par             if score is not larger than highscore_value(10)
+\par             if player_entry is equal to 0
+\par             set variable contcheck_p1 to 0
+\par             set variable game_over_p1 to 1
+\par             set variable player_check to 3
+\par             set variable global.co_op to 0
+\par             set variable continue_play_p1 to 0
+\par             execute code:
+\par 
+\par global.powerup = 0
+\par global.missile_powerup = 0
+\par global.weapon = 0
+\par global.shield = 100
+\par global.missile = 0
+\par global.missile_type = 0
+\par global.missile_side = 0
+\par global.ammo = 2
+\par global.subweapon = 0
+\par global.bomb = global.number_of_bombs
+\par global.bomb_total = 0
+\par global.combo = 0
+\par global.last_combo = 0
+\par global.point_combo = 0
+\par global.last_point_combo = 0
+\par global.bomb_drop = 0
+\par global.max_combo = 0
+\par global.max_point_combo = 0
+\par global.silver_medal = 0
+\par global.gold_medal = 0
+\par global.star_medal = 0
+\par global.enemy_destroyed = 0
+\par global.item_collect = 0
+\par global.medal = 0
+\par global.total = 0
+\par global.player_over = 0
+\par score = 0
+\par lives = global.life
+\par player_name = ""
+\par player_name_entry = ""
+\par player_name_countdown = 1801
+\par player_name_end = 0
+\par 
+\par             set Alarm 11 to 1
+\par if dialogue is equal to 1
+\par       if global.player_one is equal to 1
+\par             if countdown is smaller than 8
+\par             if player_entry is equal to 0
+\par             set Alarm 1 to 30
+\par             set variable countdown relative to -1
+\par if countdown is smaller than 0
+\par       if game_over is equal to 0
+\par             if end_game is equal to 0
+\par             set variable contcheck to 0
+\par             set variable dialogue to 3
+\par             set variable global.over to 1
+\par             set variable game_over to 1
+\par             set Alarm 1 to 1
+\par 
+\par \b Key Press Event for F3 Key:
+\par \b0 restart the game
+\par 
+\par \b Key Press Event for F7 Key:
+\par \b0 create instance of object obj_stage_complete at relative position (0,0)
+\par 
+\par \b Key Release Event for <Left> Key:
+\par \b0 set variable left to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for <Right> Key:
+\par \b0 set variable right to 0
+\par set variable input_cursor_change to 0
+\par 
+\par \b Key Release Event for A-key Key:
+\par \b0 set variable left_p2 to 0
+\par set variable input_cursor_change_p2 to 0
+\par 
+\par \b Key Release Event for D-key Key:
+\par \b0 set variable right_p2 to 0
+\par set variable input_cursor_change_p2 to 0
+\par 
+\par \b Key Release Event for Keypad 4 Key:
+\par \b0 set variable left_p2 to 0
+\par set variable input_cursor_change_p2 to 0
+\par 
+\par \b Key Release Event for Keypad 6 Key:
+\par \b0 set variable right_p2 to 0
+\par set variable input_cursor_change_p2 to 0
+\par 
+\par }
+ 
